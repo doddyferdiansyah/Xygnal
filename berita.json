@@ -1,6 +1,20 @@
 {
-    "lastUpdatedUTC": "2026-11-28T12:45:32.567832+00:00",
+    "lastUpdatedUTC": "2026-11-28T20:46:29.700588+00:00",
     "articles": [
+        {
+            "source": "BleepingComputer",
+            "title": "College Board confirms data breach after unauthorized password changes",
+            "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+            "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said t...",
+            "published_utc": "2026-11-28T17:45:59+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+            "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+            "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based...",
+            "published_utc": "2026-11-28T15:32:49+00:00"
+        },
         {
             "source": "CSO Online",
             "title": "1Password data breach included some customer info, internal source code",
@@ -184,13 +198,6 @@
             "published_utc": "2026-11-26T17:58:42+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-            "link": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-            "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google a...",
-            "published_utc": "2026-11-26T17:15:27+00:00"
-        },
-        {
             "source": "SecurityWeek",
             "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
             "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
@@ -203,13 +210,6 @@
             "link": "https://www.csoonline.com/article/4253667/new-geoserver-rce-exploit-chain-seen-in-the-wild-two-days-after-disclosure.html",
             "summary": "",
             "published_utc": "2026-11-26T15:39:58+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-            "link": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-            "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-...",
-            "published_utc": "2026-11-26T15:23:28+00:00"
         },
         {
             "source": "InfosecurityMag",
