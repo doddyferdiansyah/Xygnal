@@ -1,6 +1,69 @@
 {
-    "lastUpdatedUTC": "2026-11-30T01:08:45.204995+00:00",
+    "lastUpdatedUTC": "2026-11-30T11:11:45.712281+00:00",
     "articles": [
+        {
+            "source": "InfosecurityMag",
+            "title": "AI-Linked Attack on College Board Disrupts Financial Aid Applications",
+            "link": "https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/",
+            "summary": "College Board warned that unauthorized access was gained to systems used by high school students to create accounts and apply for financial aid",
+            "published_utc": "2026-11-30T11:00:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "RuneScape dev discloses breach, warns players to change passwords",
+            "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+            "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after br...",
+            "published_utc": "2026-11-30T10:10:14+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Boston Scientific Data Breach Exposes 177,000 People",
+            "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+            "summary": "",
+            "published_utc": "2026-11-30T10:02:45+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Boston Scientific Notifies Customers About Personal Data Breach",
+            "link": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
+            "summary": "Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack",
+            "published_utc": "2026-11-30T10:00:00+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "New Balance Japan Discloses Cyber Incident Affecting Online Store Customers",
+            "link": "https://www.infosecurity-magazine.com/news/new-balance-japan-breach/",
+            "summary": "New Balance Japan reveals supply chain breach affecting 3.7 million records",
+            "published_utc": "2026-11-30T09:20:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "easyDNS data breach exposes customer personal info, AWS keys",
+            "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+            "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last wee...",
+            "published_utc": "2026-11-30T08:53:56+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "AI agents are finding deception technology hard to resist",
+            "link": "https://www.csoonline.com/article/4250541/ai-agents-are-finding-deception-technology-hard-to-resist.html",
+            "summary": "",
+            "published_utc": "2026-11-30T08:25:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+            "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+            "summary": "",
+            "published_utc": "2026-11-30T08:22:53+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+            "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+            "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may rep...",
+            "published_utc": "2026-11-30T08:00:00+00:00"
+        },
         {
             "source": "BleepingComputer",
             "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
@@ -184,25 +247,11 @@
             "published_utc": "2026-11-27T09:30:54+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-            "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-            "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch u...",
-            "published_utc": "2026-11-27T09:08:16+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "CyberStrikeAI Creator Shuts Down Open-Source AI Offensive Framework",
             "link": "https://www.infosecurity-magazine.com/news/cyberstrikeai-shut-down-threatbook/",
             "summary": "The open source version of CyberStrikeAI has been permanently removed from, but an enterprise version of the AI pentesting tool is still accessible",
             "published_utc": "2026-11-27T09:00:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-            "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-            "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to ga...",
-            "published_utc": "2026-11-27T08:06:58+00:00"
         },
         {
             "source": "SecurityWeek",
@@ -301,20 +350,6 @@
             "link": "https://www.infosecurity-magazine.com/news/1password-github-account-backend/",
             "summary": "An attacker used a 1Password employee's GitHub account to take customer data, but not vaults",
             "published_utc": "2026-11-26T09:32:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-            "link": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-            "summary": "",
-            "published_utc": "2026-11-26T09:12:26+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-            "link": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-            "summary": "",
-            "published_utc": "2026-11-26T08:32:10+00:00"
         },
         {
             "source": "CSO Online",
@@ -819,13 +854,6 @@
             "link": "https://www.infosecurity-magazine.com/news/rakuten-securities-breach-15/",
             "summary": "Japanese broker Rakuten Securities has revealed a data breach involving the account details of 15 million customers",
             "published_utc": "2026-11-19T09:20:00+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Vulnerability management: The cybersecurity industry is still solving the wrong problem",
-            "link": "https://www.csoonline.com/article/4250261/vulnerability-management-the-cybersecurity-industry-is-still-solving-the-wrong-problem.html",
-            "summary": "",
-            "published_utc": "2026-11-19T09:00:00+00:00"
         },
         {
             "source": "WeLiveSecurity",
@@ -1729,13 +1757,6 @@
             "link": "https://www.wired.com/story/most-servers-on-the-planet-are-vulnerable-to-a-code-execution-flaw-in-uefi-firmware/",
             "summary": "The critical flaw in UEFI firmware—used by most server vendors and data centers—allows attackers to execute code early in the boot process.",
             "published_utc": "2026-10-28T20:30:00+00:00"
-        },
-        {
-            "source": "WIRED Security",
-            "title": "Massive Leak Exposes 41,000 Homeland Security Workers—Including Undercover ICE Agents",
-            "link": "https://www.wired.com/story/massive-leak-exposes-41000-homeland-security-workers-including-undercover-ice-agents/",
-            "summary": "The leaked records include the locations of ICE and CBP facilities, workers’ cell phone numbers, and the members of groups tied to wiretap programs, P...",
-            "published_utc": "2026-10-28T20:00:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2779,27 +2800,6 @@
             "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-reach-record/",
             "summary": "A total of 1073 firms fell victim to ransomware attacks globally in August, with the industrial sector the most affected, according to new NCC data",
             "published_utc": "2026-09-23T12:00:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "ShinyHunters Claims FBI Hack Via PeopleSoft Zero Day",
-            "link": "https://www.infosecurity-magazine.com/news/shinyhunters-fbi-hack-peoplesoft/",
-            "summary": "Infamous threat group ShinyHunters claims to have personal information on thousands of FBI employees",
-            "published_utc": "2026-09-23T10:00:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "EU Auditors Warn Information-Sharing Gaps Are Hindering Cyber Incident Response",
-            "link": "https://www.infosecurity-magazine.com/news/eu-auditors-slam-blocs-cyberinfo/",
-            "summary": "The EU Court of Auditors has criticized EU shortcomings in responding to major cyber incidents",
-            "published_utc": "2026-09-23T08:30:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "North Korean Attackers Hit 30,000 Devices and Steal $10.7m",
-            "link": "https://www.infosecurity-magazine.com/news/north-korean-waterplum-30000/",
-            "summary": "WaterPlum compromised 30,000 devices and took funds or credentials from 7000 crypto wallets",
-            "published_utc": "2026-09-22T14:00:00+00:00"
         },
         {
             "source": "WeLiveSecurity",
