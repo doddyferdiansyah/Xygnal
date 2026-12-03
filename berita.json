@@ -1,6 +1,335 @@
 {
-    "lastUpdatedUTC": "2026-12-02T15:29:02.704242+00:00",
+    "lastUpdatedUTC": "2026-12-03T17:54:17.941023+00:00",
     "articles": [
+        {
+            "source": "InfosecurityMag",
+            "title": "Lunex Stealer Targets European Hospitality With New Script Chain",
+            "link": "https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/",
+            "summary": "ThreatDown finds Lunex Stealer swapping MSI installers for a five-stage script chain",
+            "published_utc": "2026-12-03T17:00:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+            "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+            "summary": "",
+            "published_utc": "2026-12-03T16:51:28+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+            "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+            "summary": "",
+            "published_utc": "2026-12-03T16:04:12+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+            "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+            "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain....",
+            "published_utc": "2026-12-03T15:01:11+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "I tried 3 popular Linux tiling window managers – and found one anyone can use",
+            "link": "https://www.zdnet.com/tech/linux-tiling-window-manager-for-beginners-niri-i3-hyprland/",
+            "summary": "Tiling window managers can make your Linux desktop more efficient, and Niri makes the experience accessible to almost anyone. Here’s why.",
+            "published_utc": "2026-12-03T14:59:42+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+            "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+            "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organ...",
+            "published_utc": "2026-12-03T14:14:17+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Ransomware Attacks Hit Record Monthly High in November",
+            "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/",
+            "summary": "Comparitech recorded 1122 claimed ransomware attacks in November, a 7.4% increase from October, with N0n emerging as the most active group",
+            "published_utc": "2026-12-03T14:00:00+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful",
+            "link": "https://www.zdnet.com/tech/apple-iphone-app-of-the-year-2026-not-boring-camera/",
+            "summary": "I spoke with the developers behind Apple’s winning iPhone and Mac apps and tried them myself. Here’s why they won, plus all 17 winners.",
+            "published_utc": "2026-12-03T14:00:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+            "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+            "summary": "",
+            "published_utc": "2026-12-03T13:51:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+            "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+            "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract c...",
+            "published_utc": "2026-12-03T13:30:00+00:00"
+        },
+        {
+            "source": "Schneier",
+            "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+            "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+            "summary": "",
+            "published_utc": "2026-12-03T12:25:37+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+            "link": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+            "summary": "",
+            "published_utc": "2026-12-03T12:23:15+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+            "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+            "summary": "",
+            "published_utc": "2026-12-03T12:13:50+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Attackers hijack SoftwareOK downloads to spread a Python RAT and a native backdoor",
+            "link": "https://www.csoonline.com/article/4256263/attackers-hijack-softwareok-downloads-to-spread-a-python-rat-and-a-native-backdoor.html",
+            "summary": "",
+            "published_utc": "2026-12-03T12:09:42+00:00"
+        },
+        {
+            "source": "Schneier",
+            "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
+            "link": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
+            "summary": "",
+            "published_utc": "2026-12-03T12:07:51+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+            "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+            "summary": "",
+            "published_utc": "2026-12-03T12:01:49+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+            "link": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+            "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the...",
+            "published_utc": "2026-12-03T12:00:00+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Django urges immediate upgrades after discovery of high-severity RCE flaw",
+            "link": "https://www.csoonline.com/article/4256252/django-urges-immediate-upgrades-after-discovery-of-high-severity-rce-flaw.html",
+            "summary": "",
+            "published_utc": "2026-12-03T11:42:43+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "UK announces ransomware payment ban for public sector orgs",
+            "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+            "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms fo...",
+            "published_utc": "2026-12-03T11:33:14+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms",
+            "link": "https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/",
+            "summary": "Public bodies and CNI face a ransom payment ban, while medium and large firms must report attacks",
+            "published_utc": "2026-12-03T11:30:00+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
+            "link": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+            "summary": "",
+            "published_utc": "2026-12-03T10:55:49+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+            "link": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+            "summary": "",
+            "published_utc": "2026-12-03T10:54:19+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes",
+            "link": "https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/",
+            "summary": "An attacker targeted Perplexity’s infrastructure using Cairn, an AI-driven offensive tool",
+            "published_utc": "2026-12-03T10:45:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+            "link": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+            "summary": "",
+            "published_utc": "2026-12-03T10:32:11+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+            "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch...",
+            "published_utc": "2026-12-03T10:20:08+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "UK Government Backs Ofcom Crackdown on Social Media Fraud",
+            "link": "https://www.infosecurity-magazine.com/news/government-ofcom-crackdown-social/",
+            "summary": "Ofcom is set to enforce rules on fraudulent online advertising from 2027",
+            "published_utc": "2026-12-03T10:00:00+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Perplexity caught an AI attacker casing its cloud",
+            "link": "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html",
+            "summary": "",
+            "published_utc": "2026-12-03T09:48:38+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+            "link": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+            "summary": "",
+            "published_utc": "2026-12-03T09:29:48+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+            "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+            "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+            "published_utc": "2026-12-03T09:08:34+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "NSA Calls for “Immediate” Transition to Post-Quantum Cryptography",
+            "link": "https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/",
+            "summary": "The NSA urges national security system providers to accelerate their PQC plans",
+            "published_utc": "2026-12-03T09:00:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+            "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+            "published_utc": "2026-12-03T07:25:58+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "HPE patches multiple critical severity network security vulnerabilities",
+            "link": "https://www.csoonline.com/article/4255949/hpe-patches-multiple-critical-severity-network-security-vulnerabilities.html",
+            "summary": "",
+            "published_utc": "2026-12-03T01:50:51+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+            "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+            "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal informati...",
+            "published_utc": "2026-12-02T22:32:39+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
+            "link": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
+            "summary": "Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders i...",
+            "published_utc": "2026-12-02T21:48:35+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+            "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+            "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced ...",
+            "published_utc": "2026-12-02T21:06:22+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "New TZRat Android malware silently livestreams victims’ screens",
+            "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+            "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt...",
+            "published_utc": "2026-12-02T20:57:23+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "AI isn’t killing entry-level jobs – it’s changing what employers want",
+            "link": "https://www.zdnet.com/innovation/ai-entry-level-jobs-impact-hiring/",
+            "summary": "Employers are looking for a specific skill in human workers, and it’s not something AI can replicate.",
+            "published_utc": "2026-12-02T20:52:30+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
+            "link": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
+            "summary": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier t...",
+            "published_utc": "2026-12-02T19:33:33+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+            "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+            "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber rec...",
+            "published_utc": "2026-12-02T19:30:57+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Foxconn confirms security breach after hackers demand $15 million",
+            "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+            "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from t...",
+            "published_utc": "2026-12-02T19:28:48+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
+            "link": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
+            "summary": "A WIRED investigation found that Homeland Security hired dozens of former law enforcement officers with histories of misconduct—some long before the T...",
+            "published_utc": "2026-12-02T17:52:13+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Your Android’s best security feature just got a big update – how to get it",
+            "link": "https://www.zdnet.com/tech/android-17-advanced-protection-update-security-feature/",
+            "summary": "With the December Android 17 update, Google enhanced its Advanced Protection feature to better safeguard your device against scammers and other threat...",
+            "published_utc": "2026-12-02T17:49:05+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Your Pixel Watch can unlock itself and turn prompts into widgets now – here’s how",
+            "link": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
+            "summary": "A new Wear OS 7.1 update brings two exciting features to recent Pixel Watch models. Here’s how they work.",
+            "published_utc": "2026-12-02T17:38:56+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "The iPhone Duo is outselling better foldables from Samsung – but why?",
+            "link": "https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy/",
+            "summary": "Reports say Apple’s first foldable is on pace to beat Galaxy Z Fold 8, despite issues.",
+            "published_utc": "2026-12-02T17:35:50+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+            "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+            "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Se...",
+            "published_utc": "2026-12-02T17:18:56+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "pCloud confirms hackers accessed encrypted password vaults",
+            "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+            "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+            "published_utc": "2026-12-02T16:06:23+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "DevGating PyPI Malware Hides Until it Reaches Developers",
+            "link": "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/",
+            "summary": "PyPI malware campaign hides its payload until a developer's own dependencies unlock it",
+            "published_utc": "2026-12-02T16:00:00+00:00"
+        },
         {
             "source": "KrebsOnSecurity",
             "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -23,39 +352,11 @@
             "published_utc": "2026-12-02T14:40:38+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
-            "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-            "summary": "",
-            "published_utc": "2026-12-02T14:24:38+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
-            "link": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
-            "summary": "",
-            "published_utc": "2026-12-02T14:00:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Chrome 158 Update Patches 229 Vulnerabilities",
-            "link": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
-            "summary": "",
-            "published_utc": "2026-12-02T13:59:24+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes",
             "link": "https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/",
             "summary": "Microsoft assessed that the AOF CyberStrikeAI sped up the operation and allowed attackers to adapt quickly during an attack on an Internet Service Pro...",
             "published_utc": "2026-12-02T13:15:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-            "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-            "summary": "",
-            "published_utc": "2026-12-02T13:11:38+00:00"
         },
         {
             "source": "BleepingComputer",
@@ -86,46 +387,11 @@
             "published_utc": "2026-12-02T11:51:46+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
-            "link": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
-            "summary": "",
-            "published_utc": "2026-12-02T11:50:57+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-            "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-            "summary": "",
-            "published_utc": "2026-12-02T11:33:56+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "HPE warns of hardcoded credentials in Networking COP platform",
-            "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-            "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform...",
-            "published_utc": "2026-12-02T11:31:04+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Proton’s new free password manager lets small businesses share logins – easily and securely",
             "link": "https://www.zdnet.com/tech/proton-pass-basic-free-password-manager-for-small-business/",
             "summary": "The new Pass Basic app is built for teams of 30 or fewer members, and promises to make secure password sharing as easy as sending a Slack message – fo...",
             "published_utc": "2026-12-02T11:00:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
-            "link": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
-            "summary": "",
-            "published_utc": "2026-12-02T10:55:11+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-            "link": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
-            "summary": "",
-            "published_utc": "2026-12-02T10:47:13+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -135,13 +401,6 @@
             "published_utc": "2026-12-02T10:30:00+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "FBI warns of scammers impersonating European venture capitalists",
-            "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-            "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-            "published_utc": "2026-12-02T10:16:28+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities",
             "link": "https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/",
@@ -149,25 +408,11 @@
             "published_utc": "2026-12-02T09:45:00+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Google upgrades Android security and scam protection features",
-            "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-            "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering att...",
-            "published_utc": "2026-12-02T08:54:02+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "How to charm your CFO on cybersecurity ROI",
             "link": "https://www.csoonline.com/article/4250537/how-to-charm-your-cfo-on-cybersecurity-roi.html",
             "summary": "",
             "published_utc": "2026-12-02T08:25:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-            "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-            "summary": "",
-            "published_utc": "2026-12-02T08:15:56+00:00"
         },
         {
             "source": "CSO Online",
@@ -184,13 +429,6 @@
             "published_utc": "2026-12-02T01:00:00+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-            "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-            "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker dist...",
-            "published_utc": "2026-12-01T21:59:05+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "YouTube Recap is back, and goes all the way to 2020 – how to see yours",
             "link": "https://www.zdnet.com/tech/youtube-recap-2026/",
@@ -198,39 +436,11 @@
             "published_utc": "2026-12-01T21:19:30+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-            "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-            "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between Septembe...",
-            "published_utc": "2026-12-01T20:35:25+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "UK probes suspected AI-powered cyberattack on pensions department",
-            "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-            "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...",
-            "published_utc": "2026-12-01T19:59:41+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Move over, Garmin: Strava report suggests users are buying cheaper smartwatches",
             "link": "https://www.zdnet.com/tech/strava-report-fastest-growing-smartwatches-fitness-data/",
             "summary": "These two watches displaced Garmin in this year’s report.",
             "published_utc": "2026-12-01T18:41:56+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Canada says AI-driven attack breached its export permit system",
-            "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-            "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-            "published_utc": "2026-12-01T18:07:57+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-            "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-            "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI...",
-            "published_utc": "2026-12-01T17:50:15+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -254,13 +464,6 @@
             "published_utc": "2026-12-01T16:15:00+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-            "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-            "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having t...",
-            "published_utc": "2026-12-01T16:10:33+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Why I ditched my cloud-based password manager for a local app: 4 reasons",
             "link": "https://www.zdnet.com/tech/why-i-ditched-my-cloud-based-password-manager-for-a-local-app-4-reasons/",
@@ -273,13 +476,6 @@
             "link": "https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/",
             "summary": "NVIDIA has launched a new open-source toolkit for assessing and managing risks in open-weight AI models",
             "published_utc": "2026-12-01T15:30:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Why the Service Desk Must Rethink Identity Verification",
-            "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-            "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Soft...",
-            "published_utc": "2026-12-01T15:01:11+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -296,25 +492,11 @@
             "published_utc": "2026-12-01T14:39:28+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Japan's largest power company JERA hacked, operations unaffected",
-            "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-            "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-            "published_utc": "2026-12-01T14:18:36+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "New TZRat Android Malware Abuses Debugging to Stream Screens",
             "link": "https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/",
             "summary": "New TZRat Android RAT abuses wireless debugging to stream victims' screens without consent",
             "published_utc": "2026-12-01T14:05:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-            "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-            "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server...",
-            "published_utc": "2026-12-01T13:08:08+00:00"
         },
         {
             "source": "CSO Online",
@@ -331,13 +513,6 @@
             "published_utc": "2026-12-01T12:02:04+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-            "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). ...",
-            "published_utc": "2026-12-01T11:56:28+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test",
             "link": "https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html",
@@ -350,13 +525,6 @@
             "link": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
             "summary": "Japanese energy company JERA has reported a breach of internal data",
             "published_utc": "2026-12-01T11:00:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "CISA warns of hackers using AI tools to target federal agencies",
-            "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-            "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks...",
-            "published_utc": "2026-12-01T10:47:28+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -681,25 +849,11 @@
             "published_utc": "2026-11-25T15:00:00+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "Check Point security management servers hit in global cyberattack campaign",
-            "link": "https://www.csoonline.com/article/4253068/check-point-security-management-servers-hit-in-global-cyberattack-campaign.html",
-            "summary": "",
-            "published_utc": "2026-11-25T13:09:29+00:00"
-        },
-        {
             "source": "Schneier",
             "title": "Tracking Incidents of Hacking Using AI Tools",
             "link": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
             "summary": "",
             "published_utc": "2026-11-25T12:07:21+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Prompting AI to be ‘thorough’ can drive sandbox escapes, Anthropic says",
-            "link": "https://www.csoonline.com/article/4253053/prompting-ai-to-be-thorough-can-drive-sandbox-escapes-anthropic-says.html",
-            "summary": "",
-            "published_utc": "2026-11-25T12:06:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -735,20 +889,6 @@
             "link": "https://www.infosecurity-magazine.com/news/uk-app-losses-surge-22-fraudsters/",
             "summary": "Authorized push payment (APP) fraud increased 22% annually in the first half of the year",
             "published_utc": "2026-11-25T09:29:00+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Despite doom and gloom headlines, AI attacks are thin on the ground",
-            "link": "https://www.csoonline.com/article/4250533/despite-doom-and-gloom-headlines-ai-attacks-are-thin-on-the-ground.html",
-            "summary": "",
-            "published_utc": "2026-11-25T08:25:00+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Cisco and OpenAI dispatch AI agents to shield vulnerable systems before permanent patches arrive",
-            "link": "https://www.csoonline.com/article/4252893/cisco-and-openai-dispatch-ai-agents-to-shield-vulnerable-systems-before-permanent-patches-arrive-2.html",
-            "summary": "",
-            "published_utc": "2026-11-25T04:04:12+00:00"
         },
         {
             "source": "WIRED Security",
@@ -807,13 +947,6 @@
             "published_utc": "2026-11-24T12:00:00+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "Attackers exploited an Azure API Management flaw to steal secrets, Microsoft warns",
-            "link": "https://www.csoonline.com/article/4252513/attackers-exploited-an-azure-api-management-flaw-to-steal-secrets-microsoft-warns.html",
-            "summary": "",
-            "published_utc": "2026-11-24T11:48:59+00:00"
-        },
-        {
             "source": "WIRED Security",
             "title": "Database Leaks Expose 3.5 Billion Usernames, Passwords, and Documents",
             "link": "https://www.wired.com/story/3-billion-usernames-passwords-and-documents-leaked-online/",
@@ -833,34 +966,6 @@
             "link": "https://www.infosecurity-magazine.com/news/researchers-new-ai-attack-path/",
             "summary": "Ox Security warns that agents are being manipulated without the need for executable malware",
             "published_utc": "2026-11-24T09:30:00+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Claude can ship code for you now – how to try it (if you dare)",
-            "link": "https://www.zdnet.com/innovation/claude-ship-code-how-to-try/",
-            "summary": "Would you let a few Claude agents review and ship your code for you?",
-            "published_utc": "2026-11-23T20:00:00+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "How to save your Google Nest app videos before the January shutdown",
-            "link": "https://www.zdnet.com/home-and-office/how-to-save-your-google-nest-app-videos-switch-to-google-home/",
-            "summary": "Google is retiring the Nest app in favor of the Google Home app. Here’s how to transfer your data.",
-            "published_utc": "2026-11-23T17:52:52+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "You won’t see a Galaxy Watch 10 until 2028 – here’s why",
-            "link": "https://www.zdnet.com/tech/samsung-galaxy-watch-10-biannual-release-2028/",
-            "summary": "In an effort to cut costs, Samsung is postponing the launch of the Galaxy Watch 10, according to reports. Here’s what to know.",
-            "published_utc": "2026-11-23T17:25:59+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Pixel Weather’s new feature lets you report your local conditions now",
-            "link": "https://www.zdnet.com/tech/pixel-weather-feature-local-weather-reports/",
-            "summary": "Weather apps are notoriously inaccurate. Google’s new feature can help.",
-            "published_utc": "2026-11-23T17:22:27+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -884,32 +989,11 @@
             "published_utc": "2026-11-23T15:00:00+00:00"
         },
         {
-            "source": "ZDNet Security",
-            "title": "Nvidia CEO Jensen Huang is back after a stunning reversal",
-            "link": "https://www.zdnet.com/innovation/jensen-huang-is-back-as-nvidia-ceo-after-a-stunning-reversal/",
-            "summary": "Nvidia’s board unanimously reinstated Huang 11 days after his removal, but his troubles may not be over.",
-            "published_utc": "2026-11-23T14:51:37+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "US Lawmakers Propose CISA Board to Review Major Cyber Incidents",
             "link": "https://www.infosecurity-magazine.com/news/us-lawmakers-bill-cisa-review/",
             "summary": "Two Congressmen have proposed to establish a cyber incident review board within the US Cybersecurity and Infrastructure Security Agency",
             "published_utc": "2026-11-23T13:30:00+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Can AI plan terrorist attacks? The US tested ChatGPT, Claude, Gemini, and Grok",
-            "link": "https://www.zdnet.com/innovation/ai-chatbots-terrorist-attack-plans-us-government-test/",
-            "summary": "Investigators tried to bypass AI safeguards to generate plans. The results exposed security gaps and raised questions about preventing misuse.",
-            "published_utc": "2026-11-23T13:29:04+00:00"
-        },
-        {
-            "source": "Schneier",
-            "title": "Humans Have Rights. Machines Do Not.",
-            "link": "https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html",
-            "summary": "",
-            "published_utc": "2026-11-23T12:00:54+00:00"
         },
         {
             "source": "WIRED Security",
@@ -952,13 +1036,6 @@
             "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
             "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" ...",
             "published_utc": "2026-11-21T00:36:39+00:00"
-        },
-        {
-            "source": "Schneier",
-            "title": "Friday Squid Blogging: The Largest Squid Ever Filmed",
-            "link": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-the-largest-squid-ever-filmed.html",
-            "summary": "",
-            "published_utc": "2026-11-20T22:04:12+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -1766,13 +1843,6 @@
             "published_utc": "2026-10-31T12:00:00+00:00"
         },
         {
-            "source": "WIRED Security",
-            "title": "A Supply Chain Attack Put Malicious Anthropic Claude Extensions on Thousands of Devices",
-            "link": "https://www.wired.com/story/trojan-malware-targets-thousands-of-anthropic-claude-developer-systems/",
-            "summary": "Thanks to a lucky break, flawed code in a tainted Claude extension prevented the attacker from fully worming their way into some 5,000 developer machi...",
-            "published_utc": "2026-10-30T20:38:46+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "New Framework Puts Ransomware Resilience for AI Systems in Focus",
             "link": "https://www.infosecurity-magazine.com/news/framework-ransomware-resilience-ai/",
@@ -1792,13 +1862,6 @@
             "link": "https://www.infosecurity-magazine.com/news/chinese-us-government-chained-php2/",
             "summary": "Dream found that a suspected Chinese-nexus actor gained root access to Palo Alto Network firewall servers to target government organizations",
             "published_utc": "2026-10-30T12:00:00+00:00"
-        },
-        {
-            "source": "WIRED Security",
-            "title": "The $6.3 Billion Binance Hack Was Pulled Off in Just 20 Minutes",
-            "link": "https://www.wired.com/story/the-dollar63-billion-binance-hack-was-pulled-off-in-just-20-minutes/",
-            "summary": "Multiple crypto-tracing firms say notorious North Korean hackers TraderTraitor may be behind the largest digital heist in history—with billions of cry...",
-            "published_utc": "2026-10-30T11:36:52+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -1836,13 +1899,6 @@
             "published_utc": "2026-10-29T10:30:00+00:00"
         },
         {
-            "source": "WIRED Security",
-            "title": "A Hacker Targeted High-Stakes Poker Players With Malware That Exposed Their Cards",
-            "link": "https://www.wired.com/story/a-hacker-targeted-high-stakes-poker-players-with-malware-that-exposed-their-cards/",
-            "summary": "Illicit software on the computers of some of the world’s best online poker players allowed the accused cheater to see what cards were in the victims’ ...",
-            "published_utc": "2026-10-29T10:30:00+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "NIST Publishes Guidance to Meet Federal Post-Quantum Deadlines",
             "link": "https://www.infosecurity-magazine.com/news/nist-guidance-post-quantum/",
@@ -1862,13 +1918,6 @@
             "link": "https://www.welivesecurity.com/en/malware/amatera-how-prolific-infostealer-works-spreads/",
             "summary": "The malware that topped ESET’s infostealer detections in Latin America in the first half of 2026 is an example of how cybercrime has professionalized",
             "published_utc": "2026-10-29T08:00:00+00:00"
-        },
-        {
-            "source": "WIRED Security",
-            "title": "Bluesky Is Blocking Links to a Major Leak of DHS Employee Records",
-            "link": "https://www.wired.com/story/bluesky-blocks-links-to-major-leak-of-dhs-data/",
-            "summary": "Bluesky tells WIRED it blocked links to a leaked archive of information on 41,000 ICE, CBP, and other DHS workers because it contains people’s contact...",
-            "published_utc": "2026-10-29T03:34:46+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2725,60 +2774,11 @@
             "published_utc": "2026-09-29T14:30:00+00:00"
         },
         {
-            "source": "InfosecurityMag",
-            "title": "Amazon Bedrock AgentCore Flaws Could Expose AWS Credentials",
-            "link": "https://www.infosecurity-magazine.com/news/aws-agentcore-sdk-flaws-ai/",
-            "summary": "AWS AgentCore SDK flaws could let attackers run commands in AI sandboxes and reach AWS credentials",
-            "published_utc": "2026-09-29T14:00:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Microsoft Warns NeedyMantis Malware Enables Persistent Network Access",
-            "link": "https://www.infosecurity-magazine.com/news/microsoft-needymantis-malware/",
-            "summary": "Microsoft Threat Intelligence warns that NeedyMantis threat actor from China has targeted organizations across a range of industries",
-            "published_utc": "2026-09-29T13:30:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Japanese Railway Operators Hit with Weekend Cyber Attacks",
-            "link": "https://www.infosecurity-magazine.com/news/japanese-railway-operators-cyber/",
-            "summary": "Tokyo Metro and Keio have revealed separate cyber-attacks",
-            "published_utc": "2026-09-29T09:45:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Kiteworks Urges Customers to Restart Systems After Shutdown Notice",
-            "link": "https://www.infosecurity-magazine.com/news/kiteworks-customers-restart/",
-            "summary": "Kiteworks has lifted a temporary shutdown recommendation which was issued on the back of federal intelligence",
-            "published_utc": "2026-09-29T09:30:00+00:00"
-        },
-        {
             "source": "WeLiveSecurity",
             "title": "Timeshare exit scams: From fake buyers to recovery fraud",
             "link": "https://www.welivesecurity.com/en/scams/timeshare-exit-scams-fake-buyers-recovery-scams/",
             "summary": "Con artists are targeting timeshare owners who want out – and some victims are hit twice",
             "published_utc": "2026-09-29T09:00:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Bitget Restarts Bitcoin Withdrawals Following $387.5m Wallet Breach",
-            "link": "https://www.infosecurity-magazine.com/news/bitget-restarts-withdrawals-387-5m/",
-            "summary": "Bitget has restarted Bitcoin withdrawals after a $387.5m breach of its hot and warm wallets",
-            "published_utc": "2026-09-28T15:00:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "NVIDIA Launches Open Platform to Secure Autonomous AI Agents",
-            "link": "https://www.infosecurity-magazine.com/news/nvidia-open-platform-secure/",
-            "summary": "NVIDIA has launched a platform pairing runtime controls with hardware monitoring for AI agents",
-            "published_utc": "2026-09-28T13:30:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Deepfakes Are Becoming a Costly Reality for Businesses, Report Warns",
-            "link": "https://www.infosecurity-magazine.com/news/deepfakes-costly-reality-for/",
-            "summary": "A quarter of victims of deepfake attacks have lost over $1m. CISOs worry that boardrooms don’t understand the threat",
-            "published_utc": "2026-09-28T13:00:00+00:00"
         },
         {
             "source": "WeLiveSecurity",
