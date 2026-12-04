@@ -1,6 +1,111 @@
 {
-    "lastUpdatedUTC": "2026-12-03T17:54:17.941023+00:00",
+    "lastUpdatedUTC": "2026-12-04T09:31:34.720219+00:00",
     "articles": [
+        {
+            "source": "CSO Online",
+            "title": "What one political campaign’s inbox says about email security",
+            "link": "https://www.csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html",
+            "summary": "",
+            "published_utc": "2026-12-04T09:00:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+            "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+            "summary": "",
+            "published_utc": "2026-12-04T08:54:17+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Woolworths discloses data breach affecting 14 million Australians",
+            "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+            "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the pe...",
+            "published_utc": "2026-12-04T08:38:40+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "SOAPA modernizes the SOC for the agentic era",
+            "link": "https://www.csoonline.com/article/4256534/soapa-modernizes-the-soc-for-the-agentic-era.html",
+            "summary": "",
+            "published_utc": "2026-12-04T08:27:42+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+            "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+            "summary": "",
+            "published_utc": "2026-12-04T08:02:45+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+            "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+            "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+            "published_utc": "2026-12-04T07:37:14+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Microsoft 365 attackers are bypassing password resets by registering their own rogue devices",
+            "link": "https://www.csoonline.com/article/4256610/microsoft-365-attackers-are-bypassing-password-resets-by-registering-their-own-rogue-devices.html",
+            "summary": "",
+            "published_utc": "2026-12-04T03:04:44+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+            "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+            "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer informatio...",
+            "published_utc": "2026-12-04T01:08:48+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+            "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+            "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+            "published_utc": "2026-12-03T22:14:03+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "American Bar Association battles AI-powered cyberattack",
+            "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+            "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruptio...",
+            "published_utc": "2026-12-03T21:39:06+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+            "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+            "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a sing...",
+            "published_utc": "2026-12-03T21:04:26+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "The GTA VI Infinite Money Glitch is real – but likely not for long",
+            "link": "https://www.zdnet.com/home-and-office/gta-vi-infinite-money-glitch/",
+            "summary": "Players have already found several exploits and glitches since launch, but this one is the most profitable. Here’s how it works.",
+            "published_utc": "2026-12-03T21:02:21+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+            "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+            "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packet...",
+            "published_utc": "2026-12-03T19:21:39+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+            "link": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+            "summary": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
+            "published_utc": "2026-12-03T19:07:46+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
+            "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+            "summary": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how to have GPTZero’s Chrome tool scan content as you scroll.",
+            "published_utc": "2026-12-03T17:46:26+00:00"
+        },
         {
             "source": "InfosecurityMag",
             "title": "Lunex Stealer Targets European Hospitality With New Script Chain",
@@ -191,13 +296,6 @@
             "published_utc": "2026-12-03T09:48:38+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-            "link": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-            "summary": "",
-            "published_utc": "2026-12-03T09:29:48+00:00"
-        },
-        {
             "source": "BleepingComputer",
             "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
             "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
@@ -240,20 +338,6 @@
             "published_utc": "2026-12-02T21:48:35+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-            "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-            "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced ...",
-            "published_utc": "2026-12-02T21:06:22+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "New TZRat Android malware silently livestreams victims’ screens",
-            "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-            "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt...",
-            "published_utc": "2026-12-02T20:57:23+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "AI isn’t killing entry-level jobs – it’s changing what employers want",
             "link": "https://www.zdnet.com/innovation/ai-entry-level-jobs-impact-hiring/",
@@ -266,20 +350,6 @@
             "link": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
             "summary": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier t...",
             "published_utc": "2026-12-02T19:33:33+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-            "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-            "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber rec...",
-            "published_utc": "2026-12-02T19:30:57+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Foxconn confirms security breach after hackers demand $15 million",
-            "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-            "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from t...",
-            "published_utc": "2026-12-02T19:28:48+00:00"
         },
         {
             "source": "WIRED Security",
@@ -310,20 +380,6 @@
             "published_utc": "2026-12-02T17:35:50+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-            "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-            "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Se...",
-            "published_utc": "2026-12-02T17:18:56+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "pCloud confirms hackers accessed encrypted password vaults",
-            "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-            "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
-            "published_utc": "2026-12-02T16:06:23+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "DevGating PyPI Malware Hides Until it Reaches Developers",
             "link": "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/",
@@ -345,25 +401,11 @@
             "published_utc": "2026-12-02T15:00:00+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
-            "link": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
-            "summary": "",
-            "published_utc": "2026-12-02T14:40:38+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes",
             "link": "https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/",
             "summary": "Microsoft assessed that the AOF CyberStrikeAI sped up the operation and allowed attackers to adapt quickly during an attack on an Internet Service Pro...",
             "published_utc": "2026-12-02T13:15:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-            "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-            "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
-            "published_utc": "2026-12-02T13:05:42+00:00"
         },
         {
             "source": "Schneier",
@@ -751,13 +793,6 @@
             "published_utc": "2026-11-27T09:00:00+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "New GeoServer RCE exploit chain seen in the wild two days after disclosure",
-            "link": "https://www.csoonline.com/article/4253667/new-geoserver-rce-exploit-chain-seen-in-the-wild-two-days-after-disclosure.html",
-            "summary": "",
-            "published_utc": "2026-11-26T15:39:58+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers",
             "link": "https://www.infosecurity-magazine.com/news/cisa-alert-danfoss-critical-flaw/",
@@ -770,13 +805,6 @@
             "link": "https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/",
             "summary": "Google Cloud users will soon be required to use Workspace MCP servers or command line interface to connect AI agents to tools like Gmail, Google Drive...",
             "published_utc": "2026-11-26T13:15:00+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Palo Alto confirms Fragnesia exploitation against firewalls in PHP2Shell attacks",
-            "link": "https://www.csoonline.com/article/4253600/palo-alto-confirms-fragnesia-exploitation-against-firewalls-in-php2shell-attacks.html",
-            "summary": "",
-            "published_utc": "2026-11-26T13:05:35+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -812,13 +840,6 @@
             "link": "https://www.infosecurity-magazine.com/news/1password-github-account-backend/",
             "summary": "An attacker used a 1Password employee's GitHub account to take customer data, but not vaults",
             "published_utc": "2026-11-26T09:32:00+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Broadcom issues fixes for 23 new VMware flaws, three critical",
-            "link": "https://www.csoonline.com/article/4253329/broadcom-issues-fixes-for-23-new-vmware-flaws-three-critical.html",
-            "summary": "",
-            "published_utc": "2026-11-25T20:07:57+00:00"
         },
         {
             "source": "ZDNet Security",
@@ -896,20 +917,6 @@
             "link": "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/",
             "summary": "Nvidia’s place at the center of the US economy may have outweighed concerns about its CEO’s ties to a suspected Chinese intelligence asset, national s...",
             "published_utc": "2026-11-24T23:39:04+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "I gave Gemini access to my Wallet, and it immediately started saving me money",
-            "link": "https://www.zdnet.com/innovation/gemini-wallet-personal-intelligence/",
-            "summary": "Gemini gave me a little tough love and told me what I needed to hear about my finances.",
-            "published_utc": "2026-11-24T20:38:08+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "This hidden iOS 27 feature ensures you’ll never sleep through an alarm again",
-            "link": "https://www.zdnet.com/tech/iphone-hidden-alarm-volume-ios-27/",
-            "summary": "Say goodbye to accidentally silencing your alarms.",
-            "published_utc": "2026-11-24T18:54:41+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -1834,13 +1841,6 @@
             "link": "https://www.infosecurity-magazine.com/news/chainalysis-customers-offensive/",
             "summary": "Chainalysis reveals AI-driven attack that led to unauthorized activity",
             "published_utc": "2026-11-02T09:30:00+00:00"
-        },
-        {
-            "source": "WIRED Security",
-            "title": "Spooky New Infostealer Malware Uses AI to ‘Autodox’ Victims",
-            "link": "https://www.wired.com/story/kernel-panic-volta-autodoxer-ai-infostealer-malware/",
-            "summary": "Named Volta-Autodoxer, the recently uncovered malware uses AI tools to collect troves of data about victims, from login credentials and credit card nu...",
-            "published_utc": "2026-10-31T12:00:00+00:00"
         },
         {
             "source": "InfosecurityMag",
