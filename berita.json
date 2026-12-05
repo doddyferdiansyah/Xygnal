@@ -1,6 +1,34 @@
 {
-    "lastUpdatedUTC": "2026-12-05T10:18:04.350994+00:00",
+    "lastUpdatedUTC": "2026-12-05T19:06:58.723495+00:00",
     "articles": [
+        {
+            "source": "SecurityWeek",
+            "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+            "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+            "summary": "",
+            "published_utc": "2026-12-05T18:48:22+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "GL.iNet admits using reverse shells on routers during breach response",
+            "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+            "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address s...",
+            "published_utc": "2026-12-05T15:05:15+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+            "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+            "summary": "[...]",
+            "published_utc": "2026-12-05T14:10:19+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+            "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+            "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out ...",
+            "published_utc": "2026-12-05T13:00:00+00:00"
+        },
         {
             "source": "CSO Online",
             "title": "Attackers exploiting an Acronis backup flaw that allows unauthenticated access",
@@ -261,25 +289,11 @@
             "published_utc": "2026-12-03T21:39:06+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-            "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-            "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a sing...",
-            "published_utc": "2026-12-03T21:04:26+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "The GTA VI infinite money glitch is real – but likely not for long",
             "link": "https://www.zdnet.com/home-and-office/gta-vi-infinite-money-glitch/",
             "summary": "Players have already found several exploits and glitches since launch, but this one is the most profitable. Here’s how it works.",
             "published_utc": "2026-12-03T21:02:21+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-            "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-            "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packet...",
-            "published_utc": "2026-12-03T19:21:39+00:00"
         },
         {
             "source": "WIRED Security",
@@ -308,13 +322,6 @@
             "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
             "summary": "",
             "published_utc": "2026-12-03T16:51:28+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-            "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-            "summary": "",
-            "published_utc": "2026-12-03T16:04:12+00:00"
         },
         {
             "source": "ZDNet Security",
@@ -1834,13 +1841,6 @@
             "link": "https://www.infosecurity-magazine.com/news/fbi-attributes-binance-north/",
             "summary": "The FBI has blamed North Korean APT group TraderTraitor for the world’s biggest cyber heist",
             "published_utc": "2026-11-02T10:15:00+00:00"
-        },
-        {
-            "source": "WIRED Security",
-            "title": "Hundreds of Mundane AI Apps Are Hiding Sexually Abusive Deepfake Features",
-            "link": "https://www.wired.com/story/hundreds-of-mundane-ai-apps-are-hiding-abusive-deepfake-features/",
-            "summary": "WIRED uncovered some 400 apps and websites linked to Chinese-language developers that look like regular AI tools but had secret features that let user...",
-            "published_utc": "2026-11-02T10:00:00+00:00"
         },
         {
             "source": "WeLiveSecurity",
