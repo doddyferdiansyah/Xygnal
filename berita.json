@@ -1,6 +1,76 @@
 {
-    "lastUpdatedUTC": "2026-12-07T23:38:44.396008+00:00",
+    "lastUpdatedUTC": "2026-12-08T10:05:48.970410+00:00",
     "articles": [
+        {
+            "source": "BleepingComputer",
+            "title": "Australia Post discloses data breach affecting 5 million customers",
+            "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+            "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+            "published_utc": "2026-12-08T09:57:06+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "South African Port Giant Transnet Reboots After Malware Incident",
+            "link": "https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/",
+            "summary": "Transnet declared a major incident impacting its NAVIS terminal operating system",
+            "published_utc": "2026-12-08T09:30:00+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Your AI assistant can respect permissions — and still reveal too much",
+            "link": "https://www.csoonline.com/article/4257456/your-ai-assistant-can-respect-permissions-and-still-reveal-too-much.html",
+            "summary": "",
+            "published_utc": "2026-12-08T09:02:44+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+            "link": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+            "summary": "",
+            "published_utc": "2026-12-08T08:57:35+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Woolworths shuts down website, online shopping after new breach",
+            "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+            "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security brea...",
+            "published_utc": "2026-12-08T08:38:40+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+            "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+            "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\"...",
+            "published_utc": "2026-12-08T07:36:09+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "CSO Awards 2027 winners: Celebrating world-class security strategies",
+            "link": "https://www.csoonline.com/article/570667/cso-awards-showcase-world-class-security-strategies.html",
+            "summary": "",
+            "published_utc": "2026-12-08T05:14:05+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Announcing the 2027 CSO Hall of Fame honorees",
+            "link": "https://www.csoonline.com/article/568125/cso-hall-of-fame-honorees.html",
+            "summary": "",
+            "published_utc": "2026-12-08T04:56:25+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "AARP takes systems offline over AI-related security concerns",
+            "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+            "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence...",
+            "published_utc": "2026-12-08T01:25:53+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "TeamViewer’s critical RCE flaw could give attackers the keys to the enterprise",
+            "link": "https://www.csoonline.com/article/4257731/teamviewers-critical-rce-flaw-could-give-attackers-the-keys-to-the-enterprise.html",
+            "summary": "",
+            "published_utc": "2026-12-08T00:46:35+00:00"
+        },
         {
             "source": "BleepingComputer",
             "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
@@ -53,7 +123,7 @@
         {
             "source": "ZDNet Security",
             "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
-            "link": "https://www.zdnet.com/tech/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
+            "link": "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
             "summary": "Poor AI implementation could prompt a ‘Gen Zexit’ from the workforce. The solution? Try solving real problems for them.",
             "published_utc": "2026-12-07T17:23:45+00:00"
         },
@@ -240,34 +310,6 @@
             "published_utc": "2026-12-06T21:27:55+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Liberty Mutual investigates data breach after hackers email customers",
-            "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-            "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customer...",
-            "published_utc": "2026-12-06T21:01:30+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-            "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-            "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for custom...",
-            "published_utc": "2026-12-06T18:36:49+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "FBI urges automated defenses against AI-powered cyberattacks",
-            "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-            "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organization...",
-            "published_utc": "2026-12-06T17:23:14+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Monash IVF data breach exposes fertility, patient data",
-            "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-            "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of it...",
-            "published_utc": "2026-12-06T15:13:25+00:00"
-        },
-        {
             "source": "SecurityWeek",
             "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
             "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
@@ -322,13 +364,6 @@
             "link": "https://www.zdnet.com/tech/iphone-photos-star-ratings-ios-27/",
             "summary": "Need a more effective way to organize your thousands of photos and videos? Try this new iOS 27 feature.",
             "published_utc": "2026-12-04T16:59:31+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-            "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-            "summary": "",
-            "published_utc": "2026-12-04T15:13:53+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -527,13 +562,6 @@
             "published_utc": "2026-12-03T09:00:00+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "HPE patches multiple critical severity network security vulnerabilities",
-            "link": "https://www.csoonline.com/article/4255949/hpe-patches-multiple-critical-severity-network-security-vulnerabilities.html",
-            "summary": "",
-            "published_utc": "2026-12-03T01:50:51+00:00"
-        },
-        {
             "source": "WIRED Security",
             "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
             "link": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
@@ -625,13 +653,6 @@
             "published_utc": "2026-12-02T12:00:00+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes",
-            "link": "https://www.csoonline.com/article/4255670/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes.html",
-            "summary": "",
-            "published_utc": "2026-12-02T11:51:46+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Proton’s new free password manager lets small businesses share logins – easily and securely",
             "link": "https://www.zdnet.com/tech/proton-pass-basic-free-password-manager-for-small-business/",
@@ -651,20 +672,6 @@
             "link": "https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/",
             "summary": "AI Security Institute test results for GPT-6 Astra should be a wake-up call for security teams, says NCSC",
             "published_utc": "2026-12-02T09:45:00+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "How to charm your CFO on cybersecurity ROI",
-            "link": "https://www.csoonline.com/article/4250537/how-to-charm-your-cfo-on-cybersecurity-roi.html",
-            "summary": "",
-            "published_utc": "2026-12-02T08:25:00+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Google Authenticator outage is a stark reminder of the hazards of dependence on a single source",
-            "link": "https://www.csoonline.com/article/4255423/google-authenticator-outage-is-a-stark-reminder-of-the-hazards-of-dependence-on-a-single-source.html",
-            "summary": "",
-            "published_utc": "2026-12-02T01:37:09+00:00"
         },
         {
             "source": "ZDNet Security",
@@ -2779,13 +2786,6 @@
             "link": "https://www.infosecurity-magazine.com/news/critical-cisco-catalyst-sdwan/",
             "summary": "Vulnerability in Cisco Catalyst SD-WAN Manager allows an unauthenticated, remote attacker to access systems with admin privileges",
             "published_utc": "2026-10-01T14:17:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "China-Linked Hackers Impersonate AI Experts to Target US Policy Insiders",
-            "link": "https://www.infosecurity-magazine.com/news/ta419-impersonates-ai-experts-us/",
-            "summary": "TA419 posed as AI policymakers and economists to phish US AI policy experts' Microsoft 365 accounts",
-            "published_utc": "2026-10-01T14:00:00+00:00"
         },
         {
             "source": "WeLiveSecurity",
