@@ -1,6 +1,34 @@
 {
-    "lastUpdatedUTC": "2026-12-08T22:14:23.456253+00:00",
+    "lastUpdatedUTC": "2026-12-09T07:29:55.030658+00:00",
     "articles": [
+        {
+            "source": "CSO Online",
+            "title": "December Patch Tuesday report: Year closes with Microsoft having fixed almost 6,500 holes, an annual record",
+            "link": "https://www.csoonline.com/article/4258156/december-patch-tuesday-report-year-closes-with-microsoft-having-fixed-almost-6500-holes-an-annual-record.html",
+            "summary": "",
+            "published_utc": "2026-12-09T02:39:17+00:00"
+        },
+        {
+            "source": "KrebsOnSecurity",
+            "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+            "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+            "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Red...",
+            "published_utc": "2026-12-09T00:42:14+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+            "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+            "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used ...",
+            "published_utc": "2026-12-08T22:56:57+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+            "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-sou...",
+            "published_utc": "2026-12-08T22:26:09+00:00"
+        },
         {
             "source": "BleepingComputer",
             "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
@@ -206,7 +234,7 @@
         },
         {
             "source": "BleepingComputer",
-            "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+            "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
             "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
             "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server...",
             "published_utc": "2026-12-08T11:35:20+00:00"
@@ -303,25 +331,11 @@
             "published_utc": "2026-12-08T04:56:25+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "AARP takes systems offline over AI-related security concerns",
-            "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-            "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence...",
-            "published_utc": "2026-12-08T01:25:53+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "TeamViewer’s critical RCE flaw could give attackers the keys to the enterprise",
             "link": "https://www.csoonline.com/article/4257731/teamviewers-critical-rce-flaw-could-give-attackers-the-keys-to-the-enterprise.html",
             "summary": "",
             "published_utc": "2026-12-08T00:46:35+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-            "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-            "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing mal...",
-            "published_utc": "2026-12-07T22:32:02+00:00"
         },
         {
             "source": "CSO Online",
@@ -623,13 +637,6 @@
             "link": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
             "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the...",
             "published_utc": "2026-12-03T12:00:00+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Django urges immediate upgrades after discovery of high-severity RCE flaw",
-            "link": "https://www.csoonline.com/article/4256252/django-urges-immediate-upgrades-after-discovery-of-high-severity-rce-flaw.html",
-            "summary": "",
-            "published_utc": "2026-12-03T11:42:43+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2331,13 +2338,6 @@
             "link": "https://www.infosecurity-magazine.com/news/ico-reprimands-met-over-thirdparty/",
             "summary": "The ICO has handed the Metropolitan Police a reprimand and enforcement notice after privacy failings linked to the Auror platform",
             "published_utc": "2026-10-15T08:30:00+00:00"
-        },
-        {
-            "source": "KrebsOnSecurity",
-            "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
-            "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
-            "summary": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit f...",
-            "published_utc": "2026-10-14T14:22:49+00:00"
         },
         {
             "source": "InfosecurityMag",
