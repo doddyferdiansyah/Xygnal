@@ -1,6 +1,286 @@
 {
-    "lastUpdatedUTC": "2026-12-09T07:29:55.030658+00:00",
+    "lastUpdatedUTC": "2026-12-09T23:08:22.063471+00:00",
     "articles": [
+        {
+            "source": "BleepingComputer",
+            "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+            "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+            "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment...",
+            "published_utc": "2026-12-09T23:05:10+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+            "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+            "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+            "published_utc": "2026-12-09T20:57:15+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+            "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+            "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts i...",
+            "published_utc": "2026-12-09T20:11:08+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+            "link": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+            "summary": "The new plugin can categorize transactions, reconcile bank accounts, and manage bills – but as a long-time Claude and QuickBooks user, I have concerns.",
+            "published_utc": "2026-12-09T19:58:53+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
+            "link": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+            "summary": "Anthropic’s goal is to centralize existing tools and reduce the need to build artifacts from scratch.",
+            "published_utc": "2026-12-09T19:00:00+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Two new Android Auto and CarPlay adapters pack Wi-Fi 6 – they’re tiny and under $70",
+            "link": "https://www.zdnet.com/tech/aawireless-nano-nexus-wireless-adapters-android-auto-carplay/",
+            "summary": "AAWireless just launched the Nano and Nexus adapters. Here’s what to know.",
+            "published_utc": "2026-12-09T18:26:01+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "The new Zorin OS 18.2 may be the best way to ditch Windows – here’s why",
+            "link": "https://www.zdnet.com/linux/zorin-os-18-2-linux-distro-windows-migration/",
+            "summary": "I tested an early release, and this nearly perfect Linux distro does indeed live up to the hype. Here’s everything that’s new and improved.",
+            "published_utc": "2026-12-09T17:00:00+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "YouTube is finally coming to Android Auto – with a catch",
+            "link": "https://www.zdnet.com/tech/youtube-android-auto-compatibility/",
+            "summary": "Android Auto users can finally ditch annoying workarounds for native YouTube support, but not for every make and model.",
+            "published_utc": "2026-12-09T16:37:48+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "How to use Firefox’s new free VPN on your iPhone – and when to upgrade",
+            "link": "https://www.zdnet.com/tech/iphone-firefox-free-built-in-vpn-ios/",
+            "summary": "The Firefox for iOS built-in VPN should work fine for web browsing and email, although it can block certain iOS features.",
+            "published_utc": "2026-12-09T16:20:07+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
+            "link": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/",
+            "summary": "Planted log entries could trick AI coding assistants into sending Kong credentials to attackers",
+            "published_utc": "2026-12-09T16:00:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+            "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+            "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal se...",
+            "published_utc": "2026-12-09T15:52:58+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+            "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+            "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Spec...",
+            "published_utc": "2026-12-09T15:01:11+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Cobalt Strike Returns Online After AI-Driven Cyber Incident",
+            "link": "https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/",
+            "summary": "Fortra took the Cobalt Strike download server offline for several days following an AI-driven cyber incident",
+            "published_utc": "2026-12-09T14:30:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+            "link": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+            "summary": "",
+            "published_utc": "2026-12-09T14:23:45+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+            "link": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+            "summary": "Small-caliber impact launchers and pepper balls are among the so-called “less lethal weaponry” being stocked across the country. Despite the name, the...",
+            "published_utc": "2026-12-09T14:02:25+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "StormStealer Infostealer Hides Payload Inside Playable MP4 Video",
+            "link": "https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/",
+            "summary": "StormStealer pulls its final stage from a video that plays as a short black clip",
+            "published_utc": "2026-12-09T14:00:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Australia Post Data Breach Impacts 5.3 Million People",
+            "link": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+            "summary": "",
+            "published_utc": "2026-12-09T13:59:31+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+            "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+            "summary": "",
+            "published_utc": "2026-12-09T13:39:14+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Agents used 24x more tokens than us in 2026 – and 9 other ‘State of AI’ findings",
+            "link": "https://www.zdnet.com/innovation/openrouter-state-of-ai-2026-findings/",
+            "summary": "OpenRouter’s latest State of AI report changes how I think about deploying agents, budgeting tokens, and choosing models. Here’s why.",
+            "published_utc": "2026-12-09T13:00:32+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+            "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+            "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign ...",
+            "published_utc": "2026-12-09T13:00:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+            "link": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+            "summary": "",
+            "published_utc": "2026-12-09T12:41:11+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Attackers turn OpenCode AI agent into data thief in ClickFix campaign",
+            "link": "https://www.csoonline.com/article/4258510/attackers-turn-opencode-ai-agent-into-data-thief-in-clickfix-campaign.html",
+            "summary": "",
+            "published_utc": "2026-12-09T12:33:25+00:00"
+        },
+        {
+            "source": "Schneier",
+            "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+            "link": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+            "summary": "",
+            "published_utc": "2026-12-09T12:03:32+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
+            "link": "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
+            "summary": "Mohammad Muzahir, who leaked a crypto scam compound’s secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize—and he’s co-developi...",
+            "published_utc": "2026-12-09T12:00:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+            "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the Octo...",
+            "published_utc": "2026-12-09T11:56:28+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+            "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+            "summary": "",
+            "published_utc": "2026-12-09T11:41:47+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+            "link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+            "summary": "",
+            "published_utc": "2026-12-09T11:30:21+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "LawfulRAT turns your Mac into a hidden remote workstation",
+            "link": "https://www.csoonline.com/article/4258467/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation.html",
+            "summary": "",
+            "published_utc": "2026-12-09T11:27:09+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses",
+            "link": "https://www.csoonline.com/article/4258449/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html",
+            "summary": "",
+            "published_utc": "2026-12-09T11:01:14+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+            "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+            "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products fro...",
+            "published_utc": "2026-12-09T11:00:00+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "4 skills security pros need now that AI rewrote all the job descriptions",
+            "link": "https://www.zdnet.com/business/ai-cybersecurity-pro-skills-needed-isc2-study/",
+            "summary": "Achieving success in the cybersecurity field has never been easy, but AI is making it eve harder. Here’s how to kickstart your career, according to ne...",
+            "published_utc": "2026-12-09T11:00:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Cyberattacks Hit Several Munich Re Group Companies",
+            "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+            "summary": "",
+            "published_utc": "2026-12-09T10:54:02+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+            "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+            "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpat...",
+            "published_utc": "2026-12-09T10:50:25+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Microsoft fixes boot issues caused by recent Windows updates",
+            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+            "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates relea...",
+            "published_utc": "2026-12-09T09:44:22+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
+            "link": "https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/",
+            "summary": "The UK's National Cyber Action Plan includes ransomware payment ban and legislative reforms",
+            "published_utc": "2026-12-09T09:35:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+            "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+            "summary": "",
+            "published_utc": "2026-12-09T09:11:10+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+            "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited ...",
+            "published_utc": "2026-12-09T09:00:37+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days",
+            "link": "https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/",
+            "summary": "Microsoft fixed 1541 vulnerabilities in its final Patch Tuesday of 2026, including four zero-days, taking the year's total security fixes beyond 6600",
+            "published_utc": "2026-12-09T09:00:00+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Palo Alto Networks again bets on ‘platformization’ — this time to tame AI risks",
+            "link": "https://www.csoonline.com/article/4258227/palo-alto-networks-again-bets-on-platformization-this-time-to-tame-ai-risks.html",
+            "summary": "",
+            "published_utc": "2026-12-09T08:27:47+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+            "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+            "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud sof...",
+            "published_utc": "2026-12-09T08:25:38+00:00"
+        },
         {
             "source": "CSO Online",
             "title": "December Patch Tuesday report: Year closes with Microsoft having fixed almost 6,500 holes, an annual record",
@@ -51,20 +331,6 @@
             "published_utc": "2026-12-08T20:55:48+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-            "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixe...",
-            "published_utc": "2026-12-08T19:55:16+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Texas Workforce Commission down for days amid account hijack reports",
-            "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-            "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenanc...",
-            "published_utc": "2026-12-08T19:34:56+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
             "link": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
@@ -72,32 +338,11 @@
             "published_utc": "2026-12-08T19:33:36+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-            "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly dis...",
-            "published_utc": "2026-12-08T19:03:53+00:00"
-        },
-        {
             "source": "SecurityWeek",
             "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
             "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
             "summary": "",
             "published_utc": "2026-12-08T18:58:50+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "New macOS malware hides remote access behind virtual display",
-            "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-            "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely ma...",
-            "published_utc": "2026-12-08T18:55:03+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-            "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-            "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vu...",
-            "published_utc": "2026-12-08T18:41:02+00:00"
         },
         {
             "source": "ZDNet Security",
@@ -135,25 +380,11 @@
             "published_utc": "2026-12-08T16:49:34+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-            "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-            "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems an...",
-            "published_utc": "2026-12-08T16:41:24+00:00"
-        },
-        {
             "source": "SecurityWeek",
             "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
             "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
             "summary": "",
             "published_utc": "2026-12-08T16:29:40+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-            "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
-            "summary": "",
-            "published_utc": "2026-12-08T16:00:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -163,32 +394,11 @@
             "published_utc": "2026-12-08T15:30:00+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-            "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
-            "summary": "",
-            "published_utc": "2026-12-08T15:02:56+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-            "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-            "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five la...",
-            "published_utc": "2026-12-08T15:01:11+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Australia Post Breach Hits Five Million Customers and Staff",
             "link": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
             "summary": "Australia Post said details on about five million customers and 335,000 staff were accessed",
             "published_utc": "2026-12-08T14:30:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-            "link": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
-            "summary": "",
-            "published_utc": "2026-12-08T13:29:32+00:00"
         },
         {
             "source": "ZDNet Security",
@@ -219,27 +429,6 @@
             "published_utc": "2026-12-08T12:07:27+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-            "link": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
-            "summary": "",
-            "published_utc": "2026-12-08T12:00:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
-            "link": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
-            "summary": "",
-            "published_utc": "2026-12-08T11:53:13+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
-            "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-            "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server...",
-            "published_utc": "2026-12-08T11:35:20+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Woolworths Australia Website Offline Following Suspected Cyber Incident",
             "link": "https://www.infosecurity-magazine.com/news/woolworths-australia-website/",
@@ -254,39 +443,11 @@
             "published_utc": "2026-12-08T11:15:26+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-            "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
-            "summary": "",
-            "published_utc": "2026-12-08T10:50:20+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Researcher Earns $75,000 for Google.com Vulnerability",
-            "link": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
-            "summary": "",
-            "published_utc": "2026-12-08T10:40:24+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-            "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-            "summary": "",
-            "published_utc": "2026-12-08T10:30:19+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "LG Energy Recovers After Cyber-Attack Forced Global Shutdown",
             "link": "https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/",
             "summary": "LG Energy says it has restarted production at 10 out of 15 plants following a cyber-attack",
             "published_utc": "2026-12-08T10:30:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Australia Post discloses data breach affecting 5 million customers",
-            "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-            "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-            "published_utc": "2026-12-08T09:57:06+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -301,20 +462,6 @@
             "link": "https://www.csoonline.com/article/4257456/your-ai-assistant-can-respect-permissions-and-still-reveal-too-much.html",
             "summary": "",
             "published_utc": "2026-12-08T09:02:44+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Woolworths shuts down website, online shopping after new breach",
-            "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-            "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security brea...",
-            "published_utc": "2026-12-08T08:38:40+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-            "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-            "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\"...",
-            "published_utc": "2026-12-08T07:36:09+00:00"
         },
         {
             "source": "CSO Online",
@@ -541,34 +688,6 @@
             "published_utc": "2026-12-04T10:03:03+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "What one political campaign’s inbox says about email security",
-            "link": "https://www.csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html",
-            "summary": "",
-            "published_utc": "2026-12-04T09:00:00+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "SOAPA modernizes the SOC for the agentic era",
-            "link": "https://www.csoonline.com/article/4256534/soapa-modernizes-the-soc-for-the-agentic-era.html",
-            "summary": "",
-            "published_utc": "2026-12-04T08:27:42+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Microsoft 365 attackers are bypassing password resets by registering their own rogue devices",
-            "link": "https://www.csoonline.com/article/4256610/microsoft-365-attackers-are-bypassing-password-resets-by-registering-their-own-rogue-devices.html",
-            "summary": "",
-            "published_utc": "2026-12-04T03:04:44+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "The GTA VI infinite money glitch is real – but likely not for long",
-            "link": "https://www.zdnet.com/home-and-office/gta-vi-infinite-money-glitch/",
-            "summary": "Players have already found several exploits and glitches since launch, but this one is the most profitable. Here’s how it works.",
-            "published_utc": "2026-12-03T21:02:21+00:00"
-        },
-        {
             "source": "WIRED Security",
             "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
             "link": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
@@ -590,24 +709,10 @@
             "published_utc": "2026-12-03T17:00:00+00:00"
         },
         {
-            "source": "ZDNet Security",
-            "title": "I tried 3 popular Linux tiling window managers – and found one anyone can use",
-            "link": "https://www.zdnet.com/tech/linux-tiling-window-manager-for-beginners-niri-i3-hyprland/",
-            "summary": "Tiling window managers can make your Linux desktop more efficient, and Niri makes the experience accessible to almost anyone. Here’s why.",
-            "published_utc": "2026-12-03T14:59:42+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Ransomware Attacks Hit Record Monthly High in November",
             "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/",
             "summary": "Comparitech recorded 1122 claimed ransomware attacks in November, a 7.4% increase from October, with N0n emerging as the most active group",
-            "published_utc": "2026-12-03T14:00:00+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful",
-            "link": "https://www.zdnet.com/tech/apple-iphone-app-of-the-year-2026-not-boring-camera/",
-            "summary": "I spoke with the developers behind Apple’s winning iPhone and Mac apps and tried them myself. Here’s why they won, plus all 17 winners.",
             "published_utc": "2026-12-03T14:00:00+00:00"
         },
         {
@@ -616,13 +721,6 @@
             "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
             "summary": "",
             "published_utc": "2026-12-03T12:25:37+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Attackers hijack SoftwareOK downloads to spread a Python RAT and a native backdoor",
-            "link": "https://www.csoonline.com/article/4256263/attackers-hijack-softwareok-downloads-to-spread-a-python-rat-and-a-native-backdoor.html",
-            "summary": "",
-            "published_utc": "2026-12-03T12:09:42+00:00"
         },
         {
             "source": "Schneier",
@@ -674,13 +772,6 @@
             "published_utc": "2026-12-02T21:48:35+00:00"
         },
         {
-            "source": "ZDNet Security",
-            "title": "AI isn’t killing entry-level jobs – it’s changing what employers want",
-            "link": "https://www.zdnet.com/innovation/ai-entry-level-jobs-impact-hiring/",
-            "summary": "Employers are looking for a specific skill in human workers, and it’s not something AI can replicate.",
-            "published_utc": "2026-12-02T20:52:30+00:00"
-        },
-        {
             "source": "WIRED Security",
             "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
             "link": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
@@ -693,27 +784,6 @@
             "link": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
             "summary": "A WIRED investigation found that Homeland Security hired dozens of former law enforcement officers with histories of misconduct—some long before the T...",
             "published_utc": "2026-12-02T17:52:13+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Your Android’s best security feature just got a big update – how to get it",
-            "link": "https://www.zdnet.com/tech/android-17-advanced-protection-update-security-feature/",
-            "summary": "With the December Android 17 update, Google enhanced its Advanced Protection feature to better safeguard your device against scammers and other threat...",
-            "published_utc": "2026-12-02T17:49:05+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Your Pixel Watch can unlock itself and turn prompts into widgets now – here’s how",
-            "link": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
-            "summary": "A new Wear OS 7.1 update brings two exciting features to recent Pixel Watch models. Here’s how they work.",
-            "published_utc": "2026-12-02T17:38:56+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "The iPhone Duo is outselling better foldables from Samsung – but why?",
-            "link": "https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy/",
-            "summary": "Reports say Apple’s first foldable is on pace to beat Galaxy Z Fold 8, despite issues.",
-            "published_utc": "2026-12-02T17:35:50+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -756,13 +826,6 @@
             "link": "https://www.infosecurity-magazine.com/news/google-updates-android-advanced/",
             "summary": "Google has also enabled organizations to enforce Advanced Protection across managed Android devices through enterprise security policies",
             "published_utc": "2026-12-02T12:00:00+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Proton’s new free password manager lets small businesses share logins – easily and securely",
-            "link": "https://www.zdnet.com/tech/proton-pass-basic-free-password-manager-for-small-business/",
-            "summary": "The new Pass Basic app is built for teams of 30 or fewer members, and promises to make secure password sharing as easy as sending a Slack message – fo...",
-            "published_utc": "2026-12-02T11:00:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -868,13 +931,6 @@
             "link": "https://www.infosecurity-magazine.com/news/jagex-runescape-breach/",
             "summary": "Jagex said emails, hashed passwords and authenticator token data may have been accessed",
             "published_utc": "2026-11-30T14:30:00+00:00"
-        },
-        {
-            "source": "Schneier",
-            "title": "Reclaiming AI for the Public Good",
-            "link": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-            "summary": "",
-            "published_utc": "2026-11-30T12:03:29+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -1234,6 +1290,13 @@
             "published_utc": "2026-11-19T09:20:00+00:00"
         },
         {
+            "source": "WeLiveSecurity",
+            "title": "My IoT devices are no longer supported – is my smart home safe?",
+            "link": "https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/",
+            "summary": "End-of-life smart devices can be a security risk if left unmanaged – here’s what to do instead",
+            "published_utc": "2026-11-19T08:00:00+00:00"
+        },
+        {
             "source": "WIRED Security",
             "title": "An AI Debt Collection Service Exposed 6.6 Million Accounts and 315,000 Call Recordings",
             "link": "https://www.wired.com/story/ai-debt-collection-service-exposed-66-million-accounts-and-315000-call-recordings/",
@@ -1287,6 +1350,13 @@
             "title": "Three AI Models Agree on Just One of 121 Potential Code Flaws",
             "link": "https://www.infosecurity-magazine.com/news/ai-models-vulnerability-findings/",
             "summary": "Echo tested Claude Mythos, GPT-5.6 Sol and GLM-5.3 on the same code and found little overlap",
+            "published_utc": "2026-11-18T10:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Who was that trying to phone me just now? How one-ring phone scams work",
+            "link": "https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/",
+            "summary": "Sometimes it only takes one ring to get your attention – here’s how to keep “wangiri” scammers at bay",
             "published_utc": "2026-11-18T10:00:00+00:00"
         },
         {
@@ -1388,6 +1458,13 @@
             "published_utc": "2026-11-16T10:00:00+00:00"
         },
         {
+            "source": "WeLiveSecurity",
+            "title": "Is it safe to upload my passport or ID online?",
+            "link": "https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/",
+            "summary": "Sometimes we have no choice but to share some of our most sensitive identification documents and biometrics with third-party services. Here’s how to m...",
+            "published_utc": "2026-11-16T09:55:00+00:00"
+        },
+        {
             "source": "InfosecurityMag",
             "title": "AI Cuts Vulnerability Discovery from Nine Months to 90 Hours",
             "link": "https://www.infosecurity-magazine.com/news/ai-cut-vulnerability-discover-nine/",
@@ -1435,6 +1512,13 @@
             "link": "https://www.infosecurity-magazine.com/news/phishing-rises-faster-europe/",
             "summary": "New Proofpoint research reveals phishing detections surged 4.5x across Europe year over year, compared with 1.5x globally",
             "published_utc": "2026-11-13T11:15:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "GTA VI isn’t out yet – and the scams are already in full swing",
+            "link": "https://www.welivesecurity.com/en/cybersecurity/gta-vi-isnt-out-yet-scams-full-swing/",
+            "summary": "Cybercriminals attempt to cash in on the hype around the game, luring fans with malware-laced downloads and ‘early access’ that doesn’t exist",
+            "published_utc": "2026-11-13T10:00:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -1589,6 +1673,13 @@
             "link": "https://www.infosecurity-magazine.com/news/france-blames-iran-supermarket/",
             "summary": "The French authorities have tied the cyber-attack targeting supermarket fridges to Iran’s Islamic Revolutionary Guard Corps",
             "published_utc": "2026-11-10T10:35:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Exchange for breakfast: Turla’s Cereal tricks are not for kids",
+            "link": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
+            "summary": "ESET Research describes Turla’s Cereal toolset, featuring a novel Exchange email collection module, a unique C&amp;C mechanism, and sophisticated .NET...",
+            "published_utc": "2026-11-10T09:57:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -1787,6 +1878,13 @@
             "published_utc": "2026-11-04T11:02:00+00:00"
         },
         {
+            "source": "WeLiveSecurity",
+            "title": "SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware",
+            "link": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+            "summary": "ESET Research analyzes a DNS hijacking operation abusing insecure HTTP communications in Windows versions of Sogou Input Method",
+            "published_utc": "2026-11-04T09:55:00+00:00"
+        },
+        {
             "source": "InfosecurityMag",
             "title": "Fake Interview of Software Engineer Led to Binance Mega-Heist",
             "link": "https://www.infosecurity-magazine.com/news/fake-interview-software-engineer/",
@@ -1834,6 +1932,13 @@
             "link": "https://www.infosecurity-magazine.com/news/llmjacking-cost-business-1m-warns/",
             "summary": "Google Mandiant has warned of the high cost of hijacked access to large language models, or LLMJacking",
             "published_utc": "2026-11-03T10:45:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine",
+            "link": "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/",
+            "summary": "ESET researchers uncover Gorbag, a Russia-aligned group using simple infostealers to harvest data from Ukrainian organizations near the front line",
+            "published_utc": "2026-11-03T09:50:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -1885,11 +1990,11 @@
             "published_utc": "2026-11-02T10:15:00+00:00"
         },
         {
-            "source": "WIRED Security",
-            "title": "Hundreds of Mundane AI Apps Are Hiding Sexually Abusive Deepfake Features",
-            "link": "https://www.wired.com/story/hundreds-of-mundane-ai-apps-are-hiding-abusive-deepfake-features/",
-            "summary": "WIRED uncovered some 400 apps and websites linked to Chinese-language developers that look like regular AI tools but had secret features that let user...",
-            "published_utc": "2026-11-02T10:00:00+00:00"
+            "source": "WeLiveSecurity",
+            "title": "When confusion reigns, trusted vendors must guide their SMB customers",
+            "link": "https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/",
+            "summary": "SMBs need guided onboarding and supervised protection to optimize their investments",
+            "published_utc": "2026-11-02T09:55:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -1899,25 +2004,18 @@
             "published_utc": "2026-11-02T09:30:00+00:00"
         },
         {
-            "source": "WIRED Security",
-            "title": "Spooky New Infostealer Malware Uses AI to ‘Autodox’ Victims",
-            "link": "https://www.wired.com/story/kernel-panic-volta-autodoxer-ai-infostealer-malware/",
-            "summary": "Named Volta-Autodoxer, the recently uncovered malware uses AI tools to collect troves of data about victims, from login credentials and credit card nu...",
-            "published_utc": "2026-10-31T12:00:00+00:00"
-        },
-        {
-            "source": "WIRED Security",
-            "title": "A Supply Chain Attack Put Malicious Anthropic Claude Extensions on Thousands of Devices",
-            "link": "https://www.wired.com/story/trojan-malware-targets-thousands-of-anthropic-claude-developer-systems/",
-            "summary": "Thanks to a lucky break, flawed code in a tainted Claude extension prevented the attacker from fully worming their way into some 5,000 developer machi...",
-            "published_utc": "2026-10-30T20:38:46+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "New Framework Puts Ransomware Resilience for AI Systems in Focus",
             "link": "https://www.infosecurity-magazine.com/news/framework-ransomware-resilience-ai/",
             "summary": "RAID-AI aims to help organizations assess their security preparation for ransomware attacks targeting AI systems",
             "published_utc": "2026-10-30T15:53:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "This month in security with Tony Anscombe – October 2026 edition",
+            "link": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-october-2026/",
+            "summary": "The PHP2Shell disclosure and other major cybersecurity news this month brought into relief the need for well-thought-out cyber-readiness plans",
+            "published_utc": "2026-10-30T15:03:14+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -1976,6 +2074,13 @@
             "published_utc": "2026-10-29T09:00:00+00:00"
         },
         {
+            "source": "WeLiveSecurity",
+            "title": "Amatera: How the prolific infostealer works and spreads",
+            "link": "https://www.welivesecurity.com/en/malware/amatera-how-prolific-infostealer-works-spreads/",
+            "summary": "The malware that topped ESET’s infostealer detections in Latin America in the first half of 2026 is an example of how cybercrime has professionalized",
+            "published_utc": "2026-10-29T08:00:00+00:00"
+        },
+        {
             "source": "InfosecurityMag",
             "title": "Japan’s GMO Internet Urges Customers to Disconnect PCs",
             "link": "https://www.infosecurity-magazine.com/news/japan-gmo-internet-disconnect/",
@@ -2002,6 +2107,20 @@
             "link": "https://www.infosecurity-magazine.com/news/energy-giant-engie-supply-chain/",
             "summary": "An undisclosed number of Engie customers have had their data compromised after a supply chain incident",
             "published_utc": "2026-10-28T14:05:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Lessons from cybersecurity Black Week",
+            "link": "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/",
+            "summary": "A critical PHP flaw, leaked Linux kernel reports, a poisoned LiteLLM release, and more, all in seven days. Which threats called for immediate action, ...",
+            "published_utc": "2026-10-28T10:33:51+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "ESET APT Activity Report Q2 2026–Q3 2026",
+            "link": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/",
+            "summary": "An overview of the activities of selected APT groups investigated and analyzed by ESET Research in Q2 2026 and Q3 2026",
+            "published_utc": "2026-10-28T09:45:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2081,6 +2200,13 @@
             "published_utc": "2026-10-26T14:00:00+00:00"
         },
         {
+            "source": "WeLiveSecurity",
+            "title": "PHP2Shell: What to know about two critical PHP flaws",
+            "link": "https://www.welivesecurity.com/en/videos/php2shell-what-know-two-critical-php-flaws/",
+            "summary": "Here's the lowdown on CVE-2026-109618 and CVE-2026-109619, as well as what website owners and IT teams should do to stay safe – all in a little more t...",
+            "published_utc": "2026-10-26T13:25:00+00:00"
+        },
+        {
             "source": "InfosecurityMag",
             "title": "Microsoft Issues Emergency Patch Update for Critical .NET Buffer Overflow Flaw",
             "link": "https://www.infosecurity-magazine.com/news/microsoft-patch-update-net-flaw/",
@@ -2149,6 +2275,13 @@
             "link": "https://www.infosecurity-magazine.com/news/php2shell-exploitation-attempt/",
             "summary": "Threat intelligence analysts now observe large-scale evidence of exploitation of the two critical PHP vulnerabilities",
             "published_utc": "2026-10-22T10:10:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration",
+            "link": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+            "summary": "ESET researchers uncover MythicRatatoskr – a previously unknown Go-based backdoor hiding its C&amp;C server inside the Yggdrasil mesh network – that p...",
+            "published_utc": "2026-10-22T08:45:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2235,6 +2368,13 @@
             "published_utc": "2026-10-20T10:45:00+00:00"
         },
         {
+            "source": "WeLiveSecurity",
+            "title": "Is the ad a scam? How to tell before you click",
+            "link": "https://www.welivesecurity.com/en/social-media/is-ad-scam-how-tell-before-click/",
+            "summary": "You can trust a social media platform and still get scammed by an ad running on it",
+            "published_utc": "2026-10-20T09:00:00+00:00"
+        },
+        {
             "source": "InfosecurityMag",
             "title": "Exploited Vulnerabilities Typically Take Three Months to Patch, Moody’s Finds",
             "link": "https://www.infosecurity-magazine.com/news/exploited-vulnerabilities-three/",
@@ -2305,6 +2445,13 @@
             "published_utc": "2026-10-16T09:05:00+00:00"
         },
         {
+            "source": "WeLiveSecurity",
+            "title": "Inbox flooded with sign-up messages? Email bombing explained",
+            "link": "https://www.welivesecurity.com/en/cybersecurity/inbox-flooded-signup-messages-email-bombing/",
+            "summary": "If you’re suddenly being overwhelmed with sign-up emails, it could very well be a sign of something more serious",
+            "published_utc": "2026-10-16T09:00:00+00:00"
+        },
+        {
             "source": "InfosecurityMag",
             "title": "France: Internet-Exposed Danfoss Controllers Drop 71% After Cyber-Attack",
             "link": "https://www.infosecurity-magazine.com/news/france-expose-danfoss-controllers/",
@@ -2359,6 +2506,13 @@
             "link": "https://www.infosecurity-magazine.com/news/french-supermarket-hack-more/",
             "summary": "At least two French supermarkets using temperature regulation devices from Dixell Electronics also experienced food stock disruptions",
             "published_utc": "2026-10-14T09:30:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Medicare scam calls, texts and ads: What to watch for this Open Enrollment",
+            "link": "https://www.welivesecurity.com/en/scams/medicare-open-enrollment-season-scams/",
+            "summary": "Open Enrollment is peak season for Medicare fraud – here’s how to tell real outreach from fakes and keep your details safe",
+            "published_utc": "2026-10-14T09:00:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2429,6 +2583,13 @@
             "link": "https://www.infosecurity-magazine.com/news/palo-alto-vpn-vulnerability-target/",
             "summary": "ReliaQuest confirmed that the Qilin and Settra ransomware groups are actively exploiting a Palo Alto vulnerability patched in May",
             "published_utc": "2026-10-12T09:15:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "What to do when a data breach notice doesn't say much",
+            "link": "https://www.welivesecurity.com/en/how-to/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/",
+            "summary": "Data breach notifications are telling victims less than ever. What the company leaves out can still shape what you do next.",
+            "published_utc": "2026-10-12T09:00:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2515,6 +2676,13 @@
             "published_utc": "2026-10-08T09:30:00+00:00"
         },
         {
+            "source": "WeLiveSecurity",
+            "title": "MATCHBOIL: New tricks, same old evil intentions",
+            "link": "https://www.welivesecurity.com/en/eset-research/matchboil-new-tricks-same-old-evil-intentions/",
+            "summary": "ESET Research catalogs the changes of UAC-0099’s MATCHBOIL downloader from 2024 to 2026",
+            "published_utc": "2026-10-08T08:45:00+00:00"
+        },
+        {
             "source": "InfosecurityMag",
             "title": "FBI and Secret Service Warn of FortiBleed Lockout Threat",
             "link": "https://www.infosecurity-magazine.com/news/fbi-secret-service-fortibleed/",
@@ -2555,6 +2723,13 @@
             "link": "https://www.infosecurity-magazine.com/news/pwn2own-hackers-32-zeroday/",
             "summary": "Ethical hackers have already found 32 zero days in various products at Pwn2Own Ireland",
             "published_utc": "2026-10-07T09:25:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Inside a brand deal scam targeting YouTube creators",
+            "link": "https://www.welivesecurity.com/en/social-media/brand-deal-scam-targeting-youtube-creators/",
+            "summary": "A plausible-sounding sponsorship offer could mask an attempt to compromise your Google account",
+            "published_utc": "2026-10-07T09:00:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2606,6 +2781,13 @@
             "published_utc": "2026-10-06T09:15:00+00:00"
         },
         {
+            "source": "WeLiveSecurity",
+            "title": "The quest for simplicity: Why SMBs want advanced protection without the complexity",
+            "link": "https://www.welivesecurity.com/en/business-security/quest-simplicity-why-smbs-want-advanced-protection-without-complexity/",
+            "summary": "The cybersecurity market is often making it tougher for SMBs to keep threats at bay",
+            "published_utc": "2026-10-06T09:00:00+00:00"
+        },
+        {
             "source": "InfosecurityMag",
             "title": "Ransomware Affiliate Double-Crosses RaaS Operator to Steal Victim Funds",
             "link": "https://www.infosecurity-magazine.com/news/affiliate-doublecrosses-raas/",
@@ -2613,39 +2795,130 @@
             "published_utc": "2026-10-06T08:30:00+00:00"
         },
         {
-            "source": "InfosecurityMag",
-            "title": "ClingSTUN Malware Turns Unpatched IoT Devices Into Proxy Nodes",
-            "link": "https://www.infosecurity-magazine.com/news/clingstun-backdoor-unpatched-iot/",
-            "summary": "ClingSTUN exploits known IoT flaws and abuses public STUN servers to keep proxy access to devices",
-            "published_utc": "2026-10-05T14:30:00+00:00"
+            "source": "WeLiveSecurity",
+            "title": "Timeshare exit scams: From fake buyers to recovery fraud",
+            "link": "https://www.welivesecurity.com/en/scams/timeshare-exit-scams-fake-buyers-recovery-scams/",
+            "summary": "Con artists are targeting timeshare owners who want out – and some victims are hit twice",
+            "published_utc": "2026-09-29T09:00:00+00:00"
         },
         {
-            "source": "InfosecurityMag",
-            "title": "New Stealthy Linux Backdoors Target Telecoms, Masquerade as Email Traffic",
-            "link": "https://www.infosecurity-magazine.com/news/smtp-linux-backdoors-network-edge/",
-            "summary": "Rapid7 has uncovered new BPFDoor, BPF Rekoobe and AVERAT malware variants targeting telecom and network-edge appliances in South Korea and Taiwan",
-            "published_utc": "2026-10-05T14:00:00+00:00"
+            "source": "WeLiveSecurity",
+            "title": "The devil is still in the email – but wears a new mask",
+            "link": "https://www.welivesecurity.com/en/business-security/devil-email-wearing-new-mask/",
+            "summary": "When phishing can increasingly pass familiar checks, avoiding or limiting the damage depends on how quickly your company can detect and contain the at...",
+            "published_utc": "2026-09-28T09:00:00+00:00"
         },
         {
-            "source": "InfosecurityMag",
-            "title": "Citrix NetScaler Targeted Via New Zero Day",
-            "link": "https://www.infosecurity-magazine.com/news/citrix-netscaler-zero-day/",
-            "summary": "The memory buffer vulnerability can result in denial of service to customers, with CISA warning it poses “significant risks” to the federal government",
-            "published_utc": "2026-10-05T13:30:00+00:00"
+            "source": "WeLiveSecurity",
+            "title": "Is that vibe coded app safe? 5 checks before you download",
+            "link": "https://www.welivesecurity.com/en/mobile-security/is-new-vibe-coded-app-safe-5-questions-ask-first/",
+            "summary": "As AI lets anyone build software, here’s how to vet that shiny new app before it exposes your data",
+            "published_utc": "2026-09-25T09:00:00+00:00"
         },
         {
-            "source": "InfosecurityMag",
-            "title": "Google Suspends Open-Source Bug Bounty Due to AI Vulnerability Reports",
-            "link": "https://www.infosecurity-magazine.com/news/google-suspends-opensource-bug/",
-            "summary": "Google has paused its Open Source Vulnerability Rewards Program due to a flood of AI submissions",
-            "published_utc": "2026-10-05T10:30:00+00:00"
+            "source": "WeLiveSecurity",
+            "title": "Been told to pay at a Bitcoin ATM? Read this first",
+            "link": "https://www.welivesecurity.com/en/scams/been-told-pay-bitcoin-atm-read-first/",
+            "summary": "Crypto ATM scams often follow a predictable script – here’s how to recognize it and what to do if you’ve already been caught out",
+            "published_utc": "2026-09-24T09:00:00+00:00"
         },
         {
-            "source": "InfosecurityMag",
-            "title": "More UK Schools Are Recovering Faster from Cyber Incidents",
-            "link": "https://www.infosecurity-magazine.com/news/uk-schools-recovering-faster/",
-            "summary": "Ofqual study finds growing number of UK schools are bouncing back “immediately” from cyber-attacks",
-            "published_utc": "2026-10-05T09:30:00+00:00"
+            "source": "WeLiveSecurity",
+            "title": "Looking for free Robux? Here’s what’s real, and what’s a scam",
+            "link": "https://www.welivesecurity.com/en/kids-online/looking-for-free-robux-heres-whats-real-whats-scam/",
+            "summary": "Fake giveaways, free Robux generators and lookalike login pages all target the same thing – your Roblox account",
+            "published_utc": "2026-09-22T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "The SMB cybersecurity squeeze: AI agents at work, old attacks in overdrive",
+            "link": "https://www.welivesecurity.com/en/business-security/smb-cybersecurity-squeeze-ai-agents-work-old-attacks-overdrive/",
+            "summary": "As AI opens new paths to company data while making familiar attacks faster and cheaper, SMBs need protection designed around the time and expertise av...",
+            "published_utc": "2026-09-21T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "‘Nudify’ apps: What to do if someone makes a fake nude of you",
+            "link": "https://www.welivesecurity.com/en/privacy/nudify-apps-fake-nude-you/",
+            "summary": "Whether you’re a victim, the parent of a victim, or just concerned, here’s what you can do about fake nude images",
+            "published_utc": "2026-09-18T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Beware the SparroWock: The backdoor that bites, the commands that catch",
+            "link": "https://www.welivesecurity.com/en/eset-research/beware-sparrowock-backdoor-bites-commands-catch/",
+            "summary": "ESET researchers document SparroWocky, the new flagship backdoor of the FamousSparrow APT group",
+            "published_utc": "2026-09-17T08:50:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Cyberthreats are moving faster than SMBs: Readiness must accelerate",
+            "link": "https://www.welivesecurity.com/en/business-security/cyberthreats-moving-faster-smbs-readiness-must-accelerate/",
+            "summary": "As AI adoption expands the attack surface and adds to the security workload, businesses need automation backed by experts",
+            "published_utc": "2026-09-16T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "GuardBreaker: Derailing AI-assisted malware analysis with a code comment",
+            "link": "https://www.welivesecurity.com/en/business-security/guardbreaker-derailing-ai-assisted-malware-analysis-code-comment/",
+            "summary": "LLM-based code scanners won’t help attackers build a nuclear weapon, but that refusal could work in their favor",
+            "published_utc": "2026-09-10T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Safe word: What is it and why do you need one?",
+            "link": "https://www.welivesecurity.com/en/cybersecurity/safe-word-what-why-need-one/",
+            "summary": "AI scams are now hyper-realistic. But there’s one simple way to see through them.",
+            "published_utc": "2026-09-09T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "I’ve been deepfaked: What do I do?",
+            "link": "https://www.welivesecurity.com/en/how-to/ive-been-deepfaked-what-do/",
+            "summary": "Don’t panic if you spot an illegally created image or video of you online – there are ways to request its removal",
+            "published_utc": "2026-09-02T11:48:09+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "AI-driven OSINT in the wrong hands – and why everyone could be a target for fraud",
+            "link": "https://www.welivesecurity.com/en/privacy/ai-powered-osint-why-everyone-viable-target-fraud/",
+            "summary": "It’s getting cheaper and easier for cybercriminals to research potential victims. Here’s what’s still in your control.",
+            "published_utc": "2026-08-27T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "How QR-code phishing can slip past corporate security measures",
+            "link": "https://www.welivesecurity.com/en/business-security/qr-code-phishing-slip-past-corporate-security-measures/",
+            "summary": "Quishing has become a popular alternative to traditional phishing. Here’s how businesses can close the gap.",
+            "published_utc": "2026-08-17T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Black Hat USA 2026: Will vulnerability discovery eventually decline in the AI era?",
+            "link": "https://www.welivesecurity.com/en/business-security/black-hat-usa-2026-vulnerability-discovery-decline-ai-era/",
+            "summary": "And will today’s surge in AI-driven vulnerability discovery eventually make tomorrow’s software safer?",
+            "published_utc": "2026-08-13T14:30:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Black Hat USA 2026: What the Hugging Face hack tells us about human responsibility",
+            "link": "https://www.welivesecurity.com/en/business-security/black-hat-usa-2026-hugging-face-hack-human-responsibility/",
+            "summary": "The incident involving OpenAI models shows that autonomous hacks make human oversight more important, not less",
+            "published_utc": "2026-08-13T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Black Hat USA 2026: AI is racing ahead of cybersecurity controls",
+            "link": "https://www.welivesecurity.com/en/business-security/black-hat-usa-2026-ai-racing-cybersecurity-controls/",
+            "summary": "AI took center stage, but the clearest lesson was less about what AI can do than about who is accountable when something goes wrong",
+            "published_utc": "2026-08-12T13:28:07+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Are AI tutors safe for your kids?",
+            "link": "https://www.welivesecurity.com/en/kids-online/ai-tutors-safe-kids/",
+            "summary": "AI tutors can offer useful support, but their quality and safeguards vary widely. Here’s what parents should check before handing one to a child.",
+            "published_utc": "2026-08-10T09:00:00+00:00"
         },
         {
             "source": "WIRED Security",
@@ -2655,11 +2928,249 @@
             "published_utc": "2026-08-02T11:30:00+00:00"
         },
         {
+            "source": "WeLiveSecurity",
+            "title": "Beyond the screenshot: Why you should verify what you see",
+            "link": "https://www.welivesecurity.com/en/cybersecurity/beyond-screenshot-why-verify-you-see/",
+            "summary": "The screenshot may look convincing, but it doesn’t necessarily prove that the payment, booking or conversation is genuine",
+            "published_utc": "2026-07-30T08:50:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Forgotten UEFI shims undermining Secure Boot",
+            "link": "https://www.welivesecurity.com/en/eset-research/forgotten-uefi-shims-undermining-secure-boot/",
+            "summary": "ESET researchers discovered 11 vulnerable UEFI shim bootloaders signed by Microsoft that allow attackers to bypass UEFI Secure Boot by exploiting deca...",
+            "published_utc": "2026-07-14T08:53:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "ESET Threat Report H1 2026",
+            "link": "https://www.welivesecurity.com/en/eset-research/eset-threat-report-h1-2026/",
+            "summary": "A view of the H1 2026 threat landscape as seen by ESET telemetry and from the perspective of ESET threat detection and research experts.",
+            "published_utc": "2026-07-08T08:45:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Cyber readiness for SMBs: Getting the basics right",
+            "link": "https://www.welivesecurity.com/en/business-security/cyber-readiness-smbs-getting-basics-right/",
+            "summary": "AI is changing cybercrime, but SMB cyber readiness still largely depends on closing the familiar gaps",
+            "published_utc": "2026-07-03T12:36:41+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Inside the inbox: Why cybercriminals want to break into your email account",
+            "link": "https://www.welivesecurity.com/en/cybersecurity/inside-inbox-cybercriminals-want-break-email-account/",
+            "summary": "Your inbox is an identity system all of its own: whoever owns it may own a lot more",
+            "published_utc": "2026-06-29T08:50:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "SMB cyber readiness: the road to resilience starts here",
+            "link": "https://www.welivesecurity.com/en/business-security/smb-cyber-readiness-road-resilience-starts-here/",
+            "summary": "Your business may be small, but its attack surface is anything but. Readiness is the first step to resilience.",
+            "published_utc": "2026-06-26T08:50:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Gamaredon in 2025: Leveraging tunnels, workers, dead drops, and new alliances",
+            "link": "https://www.welivesecurity.com/en/eset-research/gamaredon-2025-leveraging-tunnels-workers-dead-drops-new-alliances/",
+            "summary": "ESET Research analyzes Gamaredon’s new toolset and the group’s growing reliance on legitimate online services to hide its C&amp;C infrastructure and e...",
+            "published_utc": "2026-06-25T08:45:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "ESET takes part in Operation Endgame to disrupt Amadey and Stealc",
+            "link": "https://www.welivesecurity.com/en/eset-research/eset-takes-part-operation-endgame-disrupt-amadey-stealc/",
+            "summary": "ESET researchers assisted in the global disruption of the Amadey botnet and Stealc infostealer, providing technical analysis, infrastructure tracking,...",
+            "published_utc": "2026-06-24T12:35:24+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Killing me gently: Inside Gentlemen’s EDR killer framework",
+            "link": "https://www.welivesecurity.com/en/eset-research/killing-me-gently-inside-gentlemens-edr-killer-framework/",
+            "summary": "ESET Research shares the results of a months-long investigation into the suite of EDR killers maintained by the RaaS gang Gentlemen",
+            "published_utc": "2026-06-18T09:46:32+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Protecting legacy OT systems against modern cyberthreats",
+            "link": "https://www.welivesecurity.com/en/critical-infrastructure/protecting-legacy-ot-systems-modern-threats/",
+            "summary": "Many manufacturing plants depend on OT systems that stay in service for many years. That long run can hide significant cybersecurity risks.",
+            "published_utc": "2026-06-17T08:45:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "FishMonger’s arsenal upgraded: SprySOCKS for Windows",
+            "link": "https://www.welivesecurity.com/en/eset-research/fishmongers-arsenal-upgraded-sprysocks-windows/",
+            "summary": "ESET researchers have discovered SprySOCKS for Windows, FishMonger’s backdoor weaponizing a kernel driver for advanced stealthiness",
+            "published_utc": "2026-06-16T08:54:04+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "EvilTokens: A phishing attack that doesn’t steal your password",
+            "link": "https://www.welivesecurity.com/en/cybercrime/eviltokens-phishing-doesnt-steal-password/",
+            "summary": "A phishing kit subverting Microsoft’s legitimate authentication flow lets attackers break into accounts without stealing passwords or creating fake lo...",
+            "published_utc": "2026-06-15T08:55:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "OceanLotus: From external espionage to domestic targeting",
+            "link": "https://www.welivesecurity.com/en/eset-research/oceanlotus-external-espionage-domestic-targeting/",
+            "summary": "A shift in operational pattern of the infamous Vietnam-aligned APT group",
+            "published_utc": "2026-06-11T08:45:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Unpacking SMB cyber-readiness – and what makes or breaks it",
+            "link": "https://www.welivesecurity.com/en/business-security/smb-cyber-readiness-what-makes-breaks-it/",
+            "summary": "A company that's expecting a cyberattack but hasn’t actively prepared for it risks making the hardest decisions at the worst possible moment",
+            "published_utc": "2026-06-10T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Cybercriminals: the 'auditors' you never hired",
+            "link": "https://www.welivesecurity.com/en/business-security/cybercriminals-auditors-never-hired/",
+            "summary": "Every organisation gets audited. The question is who does the auditing.",
+            "published_utc": "2026-06-09T08:50:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Lessons for life: Why children’s data is a long-term identity risk",
+            "link": "https://www.welivesecurity.com/en/kids-online/lessons-life-childrens-data-long-term-identity-risk/",
+            "summary": "Your child’s first data breach may happen before they’ve even opened a bank account. Here’s how to keep their digital life safe.",
+            "published_utc": "2026-06-03T08:50:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "ESET APT Activity Report Q4 2025–Q1 2026",
+            "link": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q4-2025-q1-2026/",
+            "summary": "An overview of the activities of selected APT groups investigated and analyzed by ESET Research in Q4 2025 and Q1 2026",
+            "published_utc": "2026-05-28T08:45:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "What to consider before asking an AI chatbot for health advice",
+            "link": "https://www.welivesecurity.com/en/privacy/what-consider-asking-ai-chatbot-health-advice/",
+            "summary": "Using chatbots for medical advice could elicit hallucinations and even expose you to security and privacy risks. Here’s what’s at stake and how to sta...",
+            "published_utc": "2026-05-27T08:50:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "BTMOB: A stealthy RAT burrowing deep into Android devices",
+            "link": "https://www.welivesecurity.com/en/malware/btmob-stealthy-rat-burrowing-deep-android-devices/",
+            "summary": "The malware pairs remote access capabilities with ready-made campaign tools, lowering the barrier for full device compromise",
+            "published_utc": "2026-05-26T08:50:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Foul play: Fake FIFA websites target soccer fans looking for World Cup tickets, merchandise",
+            "link": "https://www.welivesecurity.com/en/cybersecurity/foul-play-fake-fifa-world-cup-websites-tickets/",
+            "summary": "Watch out for bogus World Cup websites that mimic official ticket and merchandise flows to steal money and personal data",
+            "published_utc": "2026-05-22T08:50:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Webworm: New burrowing techniques",
+            "link": "https://www.welivesecurity.com/en/eset-research/webworm-new-burrowing-techniques/",
+            "summary": "ESET researchers describe new tools and techniques that the Webworm APT group recently added to its arsenal",
+            "published_utc": "2026-05-20T08:40:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "The quest for greater tech independence",
+            "link": "https://www.welivesecurity.com/en/cybersecurity/quest-greater-tech-independence/",
+            "summary": "A complete decoupling from US technology is neither realistic nor necessary, but the changing environment does require nations and companies to reasse...",
+            "published_utc": "2026-05-19T08:50:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Why geopolitical turmoil is a gift for scammers, and how to stay safe",
+            "link": "https://www.welivesecurity.com/en/scams/geopolitical-turmoil-gift-scammers-how-stay-safe/",
+            "summary": "Conflict is a boon for opportunistic fraudsters. Look out for their ploys.",
+            "published_utc": "2026-05-15T08:50:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "FrostyNeighbor: Fresh mischief and digital shenanigans",
+            "link": "https://www.welivesecurity.com/en/eset-research/frostyneighbor-fresh-mischief-digital-shenanigans/",
+            "summary": "ESET researchers uncovered new activities attributed to FrostyNeighbor, updating its compromise chain to support the group’s continual cyberespionage ...",
+            "published_utc": "2026-05-14T08:50:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Eyes wide open: How to mitigate the security and privacy risks of smart glasses",
+            "link": "https://www.welivesecurity.com/en/privacy/eyes-wide-open-mitigate-security-privacy-risks-smart-glasses/",
+            "summary": "Smart glasses allow anyone to track and record the world around them. That could put your data and the privacy of those nearby at risk.",
+            "published_utc": "2026-05-11T08:55:00+00:00"
+        },
+        {
             "source": "WIRED Security",
             "title": "How to Disable Google's Gemini in Chrome",
             "link": "https://www.wired.com/story/you-can-disable-gemini-in-chrome-if-its-freaking-you-out/",
             "summary": "Chrome users were caught off guard by a 4-GB Google AI model baked into Chrome, sparking privacy concerns. The good news: You can easily uninstall it....",
             "published_utc": "2026-05-07T20:31:57+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Fake call logs, real payments: How CallPhantom tricks Android users",
+            "link": "https://www.welivesecurity.com/en/eset-research/fake-call-logs-real-payments-how-callphantom-tricks-android-users/",
+            "summary": "ESET researchers uncovered fraudulent apps on Google Play that claim to provide the call history “for any number” and had been downloaded more than se...",
+            "published_utc": "2026-05-07T08:51:19+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Fixing the password problem is as easy as 123456",
+            "link": "https://www.welivesecurity.com/en/cybersecurity/fixing-password-problem-as-easy-as-123456/",
+            "summary": "How come it’s still possible to ‘secure’ an online account with a six-digit string?",
+            "published_utc": "2026-05-07T07:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "A rigged game: ScarCruft compromises gaming platform in a supply-chain attack",
+            "link": "https://www.welivesecurity.com/en/eset-research/rigged-game-scarcruft-compromises-gaming-platform-supply-chain-attack/",
+            "summary": "ESET researchers have investigated an ongoing attack by the ScarCruft APT group that targets the Yanbian region via backdoor-laced Windows and Android...",
+            "published_utc": "2026-05-05T08:55:27+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "The calm before the ransom: What you see is not all there is",
+            "link": "https://www.welivesecurity.com/en/ransomware/calm-ransom-what-you-see-is-not-all-there-is/",
+            "summary": "A breach claims the systems as well as the confidence that was, in retrospect, a major vulnerability",
+            "published_utc": "2026-04-24T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "GopherWhisper: A burrow full of malware",
+            "link": "https://www.welivesecurity.com/en/eset-research/gopherwhisper-burrow-full-malware/",
+            "summary": "ESET Research has discovered a new China-aligned APT group that we’ve named GopherWhisper, which targets Mongolian governmental institutions",
+            "published_utc": "2026-04-23T08:59:18+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "New NGate variant hides in a trojanized NFC payment app",
+            "link": "https://www.welivesecurity.com/en/eset-research/new-ngate-variant-hides-in-a-trojanized-nfc-payment-app/",
+            "summary": "ESET researchers discover another iteration of NGate malware, this time possibly developed with the assistance of AI",
+            "published_utc": "2026-04-21T08:55:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "What the ransom note won’t say",
+            "link": "https://www.welivesecurity.com/en/ransomware/what-ransom-note-doesnt-say/",
+            "summary": "An attack is what you see, but a business operation is what you’re up against",
+            "published_utc": "2026-04-20T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "That data breach alert might be a trap",
+            "link": "https://www.welivesecurity.com/en/scams/data-breach-alert-might-be-trap/",
+            "summary": "Ignoring a real breach notification invites risk, but falling for a bogus one could be even worse. Stop reacting on autopilot.",
+            "published_utc": "2026-04-17T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Supply chain dependencies: Have you checked your blind spot?",
+            "link": "https://www.welivesecurity.com/en/business-security/supply-chain-dependencies-have-you-checked-your-blind-spot/",
+            "summary": "Your biggest risk may be a vendor you trust. How can SMBs map their third-party blind spots and build operational resilience?",
+            "published_utc": "2026-04-16T12:00:00+00:00"
         },
         {
             "source": "WIRED Security",
@@ -2669,11 +3180,144 @@
             "published_utc": "2026-04-11T09:30:00+00:00"
         },
         {
+            "source": "WeLiveSecurity",
+            "title": "Recovery scammers hit you when you’re down: Here’s how to avoid a second strike",
+            "link": "https://www.welivesecurity.com/en/scams/recovery-scammers-hit-when-down-avoid-second-strike/",
+            "summary": "If you’ve been a victim of fraud, you’re likely already a lead on a ‘sucker list’ – and if you’re not careful, your ordeal may be about to get worse.",
+            "published_utc": "2026-04-10T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "As breakout time accelerates, prevention-first cybersecurity takes center stage",
+            "link": "https://www.welivesecurity.com/en/business-security/breakout-time-accelerates-prevention-first-cybersecurity-center-stage/",
+            "summary": "Threat actors are using AI to supercharge tried-and-tested TTPs. When attacks move this fast, cyber-defenders need to rethink their own strategy.",
+            "published_utc": "2026-04-07T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Digital assets after death: Managing risks to your loved one’s digital estate",
+            "link": "https://www.welivesecurity.com/en/cybersecurity/digital-assets-death-managing-risks-your-loved-ones-digital-estate/",
+            "summary": "Fraudsters often target the accounts of the deceased or their grieving relatives. Here’s how to keep the scammers at bay.",
+            "published_utc": "2026-04-01T09:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "RSAC 2026 wrap-up – Week in security with Tony Anscombe",
+            "link": "https://www.welivesecurity.com/en/videos/rsac-2026-wrap-up-week-security-tony-anscombe/",
+            "summary": "This year, AI agents took the center stage – as a defensive capability, but more pressingly as a risk many organizations haven't caught up with",
+            "published_utc": "2026-03-27T10:38:21+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "A cunning predator: How Silver Fox preys on Japanese firms this tax season",
+            "link": "https://www.welivesecurity.com/en/business-security/cunning-predator-how-silver-fox-preys-japanese-firms-tax-season/",
+            "summary": "Silver Fox is back in Japan, spoofing tax and HR emails timed to the one season when no one thinks twice about opening them",
+            "published_utc": "2026-03-27T07:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Virtual machines, virtually everywhere – and with real security gaps",
+            "link": "https://www.welivesecurity.com/en/business-security/virtual-machines-virtually-everywhere-real-security-gaps/",
+            "summary": "Cloud VMs offer unmatched speed, scale and flexibility – all of which could eventually count for little if they’re left to fend for themselves",
+            "published_utc": "2026-03-25T10:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Cloud workload security: Mind the gaps",
+            "link": "https://www.welivesecurity.com/en/business-security/cloud-workload-security-mind-gaps/",
+            "summary": "As IT infrastructure expands, visibility and control often lag behind – until an incident forces a reckoning",
+            "published_utc": "2026-03-24T10:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Move fast and save things: A quick guide to recovering a hacked account",
+            "link": "https://www.welivesecurity.com/en/cybersecurity/move-fast-save-things-quick-guide-recovering-hacked-account/",
+            "summary": "What you do – and how fast – after an account is compromised often matters more than it may seem",
+            "published_utc": "2026-03-20T10:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "EDR killers explained: Beyond the drivers",
+            "link": "https://www.welivesecurity.com/en/eset-research/edr-killers-explained-beyond-the-drivers/",
+            "summary": "ESET researchers dive deeper into the EDR killer ecosystem, disclosing how attackers abuse vulnerable drivers",
+            "published_utc": "2026-03-19T09:55:08+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Face value: What it takes to fool facial recognition",
+            "link": "https://www.welivesecurity.com/en/privacy/face-value-what-takes-fool-facial-recognition/",
+            "summary": "ESET’s Jake Moore used smart glasses, deepfakes and face swaps to ‘hack’ widely-used facial recognition systems – and he'll demo it all at RSAC 2026",
+            "published_utc": "2026-03-13T10:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Cyber fallout from the Iran war: What to have on your radar",
+            "link": "https://www.welivesecurity.com/en/business-security/cyber-fallout-iran-war-what-have-radar/",
+            "summary": "The cybersecurity implications of the war in the Middle East extend far beyond the region. Here’s where to focus your defenses.",
+            "published_utc": "2026-03-12T14:17:33+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Sednit reloaded: Back in the trenches",
+            "link": "https://www.welivesecurity.com/en/eset-research/sednit-reloaded-back-trenches/",
+            "summary": "The resurgence of one of Russia’s most notorious APT groups",
+            "published_utc": "2026-03-10T09:58:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "What cybersecurity actually does for your business",
+            "link": "https://www.welivesecurity.com/en/business-security/what-cybersecurity-actually-does-for-your-business/",
+            "summary": "The ability to continue operating safely in an unsafe environment where competitors cannot is a competitive advantage that is rarely measured or discu...",
+            "published_utc": "2026-03-06T10:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "How SMBs use threat research and MDR to build a defensive edge",
+            "link": "https://www.welivesecurity.com/en/business-security/how-smbs-use-threat-research-mdr-build-defensive-edge/",
+            "summary": "We speak to Director of ESET Threat Research Jean-Ian Boutin about where solutions that blend advanced technology with human expertise provide the mos...",
+            "published_utc": "2026-03-05T10:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Protecting education: How MDR can tip the balance in favor of schools",
+            "link": "https://www.welivesecurity.com/en/business-security/protecting-education-how-mdr-can-tip-balance-favor-schools/",
+            "summary": "The education sector is notoriously short on cash, but rich in assets for threat actors to target. How can managed detection and response (MDR) help l...",
+            "published_utc": "2026-03-04T10:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Mobile app permissions (still) matter more than you may think",
+            "link": "https://www.welivesecurity.com/en/mobile-security/mobile-app-permissions-still-matter-more-think/",
+            "summary": "Start using a new app and you’ll often be asked to grant it permissions. But blindly accepting them could expose you to serious privacy and security r...",
+            "published_utc": "2026-02-27T10:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Faking it on the phone: How to tell if a voice call is AI or not",
+            "link": "https://www.welivesecurity.com/en/business-security/faking-it-phone-how-tell-voice-call-ai/",
+            "summary": "Can you believe your ears? Increasingly, the answer is no. Here’s what’s at stake for your business, and how to beat the deepfakers.",
+            "published_utc": "2026-02-23T10:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "PromptSpy ushers in the era of Android threats using GenAI",
+            "link": "https://www.welivesecurity.com/en/eset-research/promptspy-ushers-in-era-android-threats-using-genai/",
+            "summary": "ESET researchers discover PromptSpy, the first known Android malware to abuse generative AI in its execution flow",
+            "published_utc": "2026-02-19T10:30:20+00:00"
+        },
+        {
             "source": "WIRED Security",
             "title": "How to Organize Safely in the Age of Surveillance",
             "link": "https://www.wired.com/story/how-to-organize-safely-in-the-age-of-surveillance/",
             "summary": "From threat modeling to encrypted collaboration apps, we’ve collected experts’ tips and tools for safely and effectively building a group—even while b...",
             "published_utc": "2026-02-19T10:00:00+00:00"
+        },
+        {
+            "source": "WeLiveSecurity",
+            "title": "Is Poshmark safe? How to buy and sell without getting scammed",
+            "link": "https://www.welivesecurity.com/en/scams/poshmark-safe-buy-sell-scammed/",
+            "summary": "Like any other marketplace, the social commerce platform has its share of red flags. It pays to know what to look for so you can shop or sell without ...",
+            "published_utc": "2026-02-19T07:21:48+00:00"
         },
         {
             "source": "ZDNet Security",
