@@ -1,12 +1,194 @@
 {
-    "lastUpdatedUTC": "2026-12-09T23:08:22.063471+00:00",
+    "lastUpdatedUTC": "2026-12-10T13:25:02.366747+00:00",
     "articles": [
+        {
+            "source": "InfosecurityMag",
+            "title": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
+            "link": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
+            "summary": "ITRC data finds SMB breach volumes decreased in 2026 but customers are still paying the price",
+            "published_utc": "2026-12-10T12:45:00+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "HashiCorp Halts HCP Terraform Over Unauthorized Access",
+            "link": "https://www.infosecurity-magazine.com/news/hashicorp-hcp-terraform-suspended/",
+            "summary": "HashiCorp suspended HCP Terraform while it investigates unauthorized access inside the service",
+            "published_utc": "2026-12-10T12:30:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+            "link": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+            "summary": "",
+            "published_utc": "2026-12-10T12:29:25+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "F5 warns of actively exploited bugs in its BIG-IP and AI security products",
+            "link": "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html",
+            "summary": "",
+            "published_utc": "2026-12-10T12:20:07+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+            "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+            "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other featu...",
+            "published_utc": "2026-12-10T12:15:11+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+            "link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+            "summary": "",
+            "published_utc": "2026-12-10T12:14:25+00:00"
+        },
+        {
+            "source": "Schneier",
+            "title": "Character.ai Wants to Sell Its Personal Data",
+            "link": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+            "summary": "",
+            "published_utc": "2026-12-10T12:03:43+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "AI coding agents undo post-quantum protections while trying to improve security",
+            "link": "https://www.csoonline.com/article/4259112/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security.html",
+            "summary": "",
+            "published_utc": "2026-12-10T11:50:40+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
+            "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
+            "summary": "According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling",
+            "published_utc": "2026-12-10T11:45:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+            "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+            "summary": "",
+            "published_utc": "2026-12-10T11:32:54+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+            "link": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
+            "summary": "",
+            "published_utc": "2026-12-10T11:00:00+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
+            "link": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
+            "summary": "Proton has entered the coding agent race, but some may still have security doubts.",
+            "published_utc": "2026-12-10T11:00:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Microsoft fixes printing issues triggered by security updates",
+            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+            "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updat...",
+            "published_utc": "2026-12-10T10:52:26+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
+            "link": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
+            "summary": "Nestlé has confirmed a data breach involving unauthorized third-party access to company data, impacting employee, consumer and partner information",
+            "published_utc": "2026-12-10T10:51:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+            "link": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+            "summary": "",
+            "published_utc": "2026-12-10T10:47:11+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+            "link": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+            "summary": "",
+            "published_utc": "2026-12-10T10:00:00+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse",
+            "link": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/",
+            "summary": "Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild",
+            "published_utc": "2026-12-10T10:00:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+            "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gate...",
+            "published_utc": "2026-12-10T09:44:22+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "CISOs can’t afford to wait for AI to become risk-free",
+            "link": "https://www.csoonline.com/article/4258573/cisos-cant-afford-to-wait-for-ai-to-become-risk-free.html",
+            "summary": "",
+            "published_utc": "2026-12-10T09:03:19+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+            "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using ...",
+            "published_utc": "2026-12-10T08:40:20+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+            "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+            "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked cla...",
+            "published_utc": "2026-12-10T08:01:11+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+            "link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+            "summary": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities—and in som...",
+            "published_utc": "2026-12-10T08:00:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+            "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+            "summary": "",
+            "published_utc": "2026-12-10T07:40:54+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+            "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security p...",
+            "published_utc": "2026-12-10T07:35:31+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Critical Microsoft ‘NemesIIS’ flaw exploited broadly hours after patch",
+            "link": "https://www.csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html",
+            "summary": "",
+            "published_utc": "2026-12-09T23:31:28+00:00"
+        },
         {
             "source": "BleepingComputer",
             "title": "HashiCorp confirms Terraform cloud breach, suspends services",
             "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
             "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment...",
             "published_utc": "2026-12-09T23:05:10+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "The Hidden Cost of Bias in Cybersecurity",
+            "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+            "summary": "",
+            "published_utc": "2026-12-09T23:00:00+00:00"
         },
         {
             "source": "BleepingComputer",
@@ -121,13 +303,6 @@
             "published_utc": "2026-12-09T13:59:31+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
-            "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
-            "summary": "",
-            "published_utc": "2026-12-09T13:39:14+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Agents used 24x more tokens than us in 2026 – and 9 other ‘State of AI’ findings",
             "link": "https://www.zdnet.com/innovation/openrouter-state-of-ai-2026-findings/",
@@ -140,13 +315,6 @@
             "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
             "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign ...",
             "published_utc": "2026-12-09T13:00:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
-            "link": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
-            "summary": "",
-            "published_utc": "2026-12-09T12:41:11+00:00"
         },
         {
             "source": "CSO Online",
@@ -177,20 +345,6 @@
             "published_utc": "2026-12-09T11:56:28+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-            "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
-            "summary": "",
-            "published_utc": "2026-12-09T11:41:47+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
-            "link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
-            "summary": "",
-            "published_utc": "2026-12-09T11:30:21+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "LawfulRAT turns your Mac into a hidden remote workstation",
             "link": "https://www.csoonline.com/article/4258467/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation.html",
@@ -219,13 +373,6 @@
             "published_utc": "2026-12-09T11:00:00+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Cyberattacks Hit Several Munich Re Group Companies",
-            "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
-            "summary": "",
-            "published_utc": "2026-12-09T10:54:02+00:00"
-        },
-        {
             "source": "BleepingComputer",
             "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
             "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
@@ -247,20 +394,6 @@
             "published_utc": "2026-12-09T09:35:00+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
-            "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
-            "summary": "",
-            "published_utc": "2026-12-09T09:11:10+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-            "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-            "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited ...",
-            "published_utc": "2026-12-09T09:00:37+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days",
             "link": "https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/",
@@ -273,13 +406,6 @@
             "link": "https://www.csoonline.com/article/4258227/palo-alto-networks-again-bets-on-platformization-this-time-to-tame-ai-risks.html",
             "summary": "",
             "published_utc": "2026-12-09T08:27:47+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-            "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-            "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud sof...",
-            "published_utc": "2026-12-09T08:25:38+00:00"
         },
         {
             "source": "CSO Online",
@@ -296,27 +422,6 @@
             "published_utc": "2026-12-09T00:42:14+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-            "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-            "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used ...",
-            "published_utc": "2026-12-08T22:56:57+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-            "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-            "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-sou...",
-            "published_utc": "2026-12-08T22:26:09+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-            "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-            "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations ...",
-            "published_utc": "2026-12-08T21:55:55+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Ultramarine Linux just made a major desktop switch – and it’s better than ever",
             "link": "https://www.zdnet.com/tech/ultramarine-linux-45-kde-plasma/",
@@ -324,25 +429,11 @@
             "published_utc": "2026-12-08T21:14:26+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-            "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-            "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue ad...",
-            "published_utc": "2026-12-08T20:55:48+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
             "link": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
             "summary": "Microsoft’s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.",
             "published_utc": "2026-12-08T19:33:36+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-            "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-            "summary": "",
-            "published_utc": "2026-12-08T18:58:50+00:00"
         },
         {
             "source": "ZDNet Security",
@@ -378,13 +469,6 @@
             "link": "https://www.zdnet.com/tech/fitbit-edge-update-smarter-workout-bedtime-mode/",
             "summary": "The fitness tracker’s first big update brings better workout controls, automatic sleep detection, improved always-on displays, and notifications.",
             "published_utc": "2026-12-08T16:49:34+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-            "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-            "summary": "",
-            "published_utc": "2026-12-08T16:29:40+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -597,25 +681,11 @@
             "published_utc": "2026-12-05T13:00:00+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "Attackers exploiting an Acronis backup flaw that allows unauthenticated access",
-            "link": "https://www.csoonline.com/article/4257005/attackers-exploiting-an-acronis-backup-flaw-that-allows-unauthenticated-access.html",
-            "summary": "",
-            "published_utc": "2026-12-05T01:25:06+00:00"
-        },
-        {
             "source": "Schneier",
             "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
             "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
             "summary": "",
             "published_utc": "2026-12-04T22:03:12+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "JetBrains TeamCity flaw exploited in the wild to steal dev credentials",
-            "link": "https://www.csoonline.com/article/4256998/jetbrains-teamcity-flaw-exploited-in-the-wild-to-steal-dev-credentials.html",
-            "summary": "",
-            "published_utc": "2026-12-04T21:38:13+00:00"
         },
         {
             "source": "ZDNet Security",
@@ -630,13 +700,6 @@
             "link": "https://www.zdnet.com/tech/whoop-fitbit-air-garmin-circa-screenless-fitness-band-sales/",
             "summary": "Screenless fitness bands are more popular than ever – and they have a surprising new leader.",
             "published_utc": "2026-12-04T17:39:06+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "This new iPhone Photos feature will fix your biggest problem with Favorites",
-            "link": "https://www.zdnet.com/tech/iphone-photos-star-ratings-ios-27/",
-            "summary": "Need a more effective way to organize your thousands of photos and videos? Try this new iOS 27 feature.",
-            "published_utc": "2026-12-04T16:59:31+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -660,13 +723,6 @@
             "published_utc": "2026-12-04T12:02:30+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "Linux’s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls",
-            "link": "https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html",
-            "summary": "",
-            "published_utc": "2026-12-04T12:01:33+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians",
             "link": "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/",
@@ -679,13 +735,6 @@
             "link": "https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/",
             "summary": "ENISA will now be co-responsible for the governance, coordination and operational oversight of the CVE program",
             "published_utc": "2026-12-04T10:10:00+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "How CSOs can outrun the vulnerability tsunami",
-            "link": "https://www.csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html",
-            "summary": "",
-            "published_utc": "2026-12-04T10:03:03+00:00"
         },
         {
             "source": "WIRED Security",
@@ -903,13 +952,6 @@
             "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
             "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption ...",
             "published_utc": "2026-11-30T18:02:03+00:00"
-        },
-        {
-            "source": "Schneier",
-            "title": "Will AI Break Cryptography This Week?",
-            "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-            "summary": "",
-            "published_utc": "2026-11-30T17:45:16+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -1976,13 +2018,6 @@
             "published_utc": "2026-11-02T14:00:00+00:00"
         },
         {
-            "source": "WIRED Security",
-            "title": "My Journey to the Center of America’s Political Spam Text Hell",
-            "link": "https://www.wired.com/story/my-journey-to-the-center-of-americas-political-spam-text-hell/",
-            "summary": "I’ve gotten nearly 2,000 campaign fundraising texts that were meant for someone else. I tried to find out why—and uncovered a labyrinth of politicians...",
-            "published_utc": "2026-11-02T11:00:00+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "FBI Attributes Binance Heist to North Korea’s TraderTraitor",
             "link": "https://www.infosecurity-magazine.com/news/fbi-attributes-binance-north/",
@@ -2753,46 +2788,11 @@
             "published_utc": "2026-10-06T14:00:00+00:00"
         },
         {
-            "source": "InfosecurityMag",
-            "title": "Red Hat’s Lightwell Project Remediates 400 Open-Source Vulnerabilities",
-            "link": "https://www.infosecurity-magazine.com/news/red-hat-lightwell-remediates-400/",
-            "summary": "The IBM subsidiary has also announced its Lightwell Clearinghouse is now available to all customers",
-            "published_utc": "2026-10-06T13:01:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Critical Medical Devices Unable to Support PQC Transition",
-            "link": "https://www.infosecurity-magazine.com/news/medical-devices-pqc-transition/",
-            "summary": "Forescout found that just 6% of Internet of Medical Things (IoMT) and 16% of medical OT are capable of supporting post quantum cryptography",
-            "published_utc": "2026-10-06T12:20:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "ASOS Customers Receive Bizarre “Hacked” Message Amid Suspected Snowflake Compromise",
-            "link": "https://www.infosecurity-magazine.com/news/asos-customers-message-suspected/",
-            "summary": "ASOS customers have received a seemingly legitimate push notifications claiming the retailer’s IT systems have been breached through a Snowflake breach",
-            "published_utc": "2026-10-06T11:41:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Police Urge Passkey Use After Surge in Cybercrime Profits",
-            "link": "https://www.infosecurity-magazine.com/news/police-urge-passkey-surge/",
-            "summary": "Report Fraud says cybercrime revenue stemming from account takeover increased 417% annually",
-            "published_utc": "2026-10-06T09:15:00+00:00"
-        },
-        {
             "source": "WeLiveSecurity",
             "title": "The quest for simplicity: Why SMBs want advanced protection without the complexity",
             "link": "https://www.welivesecurity.com/en/business-security/quest-simplicity-why-smbs-want-advanced-protection-without-complexity/",
             "summary": "The cybersecurity market is often making it tougher for SMBs to keep threats at bay",
             "published_utc": "2026-10-06T09:00:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Ransomware Affiliate Double-Crosses RaaS Operator to Steal Victim Funds",
-            "link": "https://www.infosecurity-magazine.com/news/affiliate-doublecrosses-raas/",
-            "summary": "An affiliate of The Gentlemen RaaS group ran a parallel leak site during extortion of two dozen victims",
-            "published_utc": "2026-10-06T08:30:00+00:00"
         },
         {
             "source": "WeLiveSecurity",
