@@ -1,6 +1,146 @@
 {
-    "lastUpdatedUTC": "2026-12-10T13:25:02.366747+00:00",
+    "lastUpdatedUTC": "2026-12-11T06:58:44.919567+00:00",
     "articles": [
+        {
+            "source": "CSO Online",
+            "title": "Cisco’s ‘medium severity’ email gateway flaws combine into a critical root access threat",
+            "link": "https://www.csoonline.com/article/4259511/ciscos-medium-severity-email-gateway-flaws-combine-into-a-critical-root-access-threat.html",
+            "summary": "",
+            "published_utc": "2026-12-11T02:05:42+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "A report from security firm Zenity demonstrates that locking autonomous agents in a sandbox isn’t likely to work",
+            "link": "https://www.csoonline.com/article/4259437/a-report-from-security-firm-zenity-demonstrates-that-locking-autonomous-agents-in-a-sandbox-isnt-likely-to-work.html",
+            "summary": "",
+            "published_utc": "2026-12-11T01:24:25+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+            "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+            "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a cam...",
+            "published_utc": "2026-12-10T23:15:51+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+            "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...",
+            "published_utc": "2026-12-10T22:37:40+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "GitHub single git push RCE flaw offers lessons for software development",
+            "link": "https://www.csoonline.com/article/4259395/github-single-git-push-rce-flaw-offers-lessons-for-software-development.html",
+            "summary": "",
+            "published_utc": "2026-12-10T21:51:07+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+            "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+            "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in...",
+            "published_utc": "2026-12-10T21:38:10+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack",
+            "link": "https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html",
+            "summary": "",
+            "published_utc": "2026-12-10T21:05:07+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Google’s 2026 Year in Search is here – A certain video game topped the charts",
+            "link": "https://www.zdnet.com/business/google-2026-year-in-search-news/",
+            "summary": "Google’s 2026 Year in Search details the most-searched sports, movies, games, and more.",
+            "published_utc": "2026-12-10T20:40:23+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+            "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers...",
+            "published_utc": "2026-12-10T20:18:19+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+            "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+            "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters exto...",
+            "published_utc": "2026-12-10T19:39:59+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "How Spotify’s new 10,000-title Audiobooks+ compares to Audible and Kindle+",
+            "link": "https://www.zdnet.com/home-and-office/spotify-audiobooks-plus-unlimited-subscription-compares-audible-kindle-plus/",
+            "summary": "Audiobook+ subscribers get unlimited access to 10,000+ titles, and may qualify for a 3-month free trial.",
+            "published_utc": "2026-12-10T18:33:19+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "ChatGPT users can book doctor appointments through the app now – how it works",
+            "link": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
+            "summary": "Despite professional advice, people still use AI to inform healthcare decisions, so companies are meeting them where they are.",
+            "published_utc": "2026-12-10T18:13:30+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "8 ways AI agents changed our holiday shopping during Cyber Week",
+            "link": "https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/",
+            "summary": "Retailers with shopper agents grew sales 69% faster than traditional retailers, according to Salesforce research.",
+            "published_utc": "2026-12-10T18:10:47+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+            "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+            "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how p...",
+            "published_utc": "2026-12-10T17:28:06+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+            "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAn...",
+            "published_utc": "2026-12-10T17:14:11+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware",
+            "link": "https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/",
+            "summary": "PureHVNC RAT reached victims through Nvalt, a Python tool spread by fake complaint emails",
+            "published_utc": "2026-12-10T16:00:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+            "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+            "summary": "",
+            "published_utc": "2026-12-10T15:31:31+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+            "link": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+            "summary": "",
+            "published_utc": "2026-12-10T14:28:05+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Nestlé confirms cyberattack impacting customer, partner data",
+            "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+            "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+            "published_utc": "2026-12-10T14:04:41+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+            "link": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+            "summary": "",
+            "published_utc": "2026-12-10T13:25:16+00:00"
+        },
         {
             "source": "InfosecurityMag",
             "title": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
@@ -184,27 +324,6 @@
             "published_utc": "2026-12-09T23:05:10+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "The Hidden Cost of Bias in Cybersecurity",
-            "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
-            "summary": "",
-            "published_utc": "2026-12-09T23:00:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-            "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-            "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-            "published_utc": "2026-12-09T20:57:15+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-            "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-            "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts i...",
-            "published_utc": "2026-12-09T20:11:08+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
             "link": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
@@ -254,32 +373,11 @@
             "published_utc": "2026-12-09T16:00:00+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-            "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-            "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal se...",
-            "published_utc": "2026-12-09T15:52:58+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-            "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-            "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Spec...",
-            "published_utc": "2026-12-09T15:01:11+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Cobalt Strike Returns Online After AI-Driven Cyber Incident",
             "link": "https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/",
             "summary": "Fortra took the Cobalt Strike download server offline for several days following an AI-driven cyber incident",
             "published_utc": "2026-12-09T14:30:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
-            "link": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
-            "summary": "",
-            "published_utc": "2026-12-09T14:23:45+00:00"
         },
         {
             "source": "WIRED Security",
@@ -294,13 +392,6 @@
             "link": "https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/",
             "summary": "StormStealer pulls its final stage from a video that plays as a short black clip",
             "published_utc": "2026-12-09T14:00:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Australia Post Data Breach Impacts 5.3 Million People",
-            "link": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
-            "summary": "",
-            "published_utc": "2026-12-09T13:59:31+00:00"
         },
         {
             "source": "ZDNet Security",
@@ -338,13 +429,6 @@
             "published_utc": "2026-12-09T12:00:00+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-            "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the Octo...",
-            "published_utc": "2026-12-09T11:56:28+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "LawfulRAT turns your Mac into a hidden remote workstation",
             "link": "https://www.csoonline.com/article/4258467/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation.html",
@@ -359,32 +443,11 @@
             "published_utc": "2026-12-09T11:01:14+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-            "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-            "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products fro...",
-            "published_utc": "2026-12-09T11:00:00+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "4 skills security pros need now that AI rewrote all the job descriptions",
             "link": "https://www.zdnet.com/business/ai-cybersecurity-pro-skills-needed-isc2-study/",
             "summary": "Achieving success in the cybersecurity field has never been easy, but AI is making it eve harder. Here’s how to kickstart your career, according to ne...",
             "published_utc": "2026-12-09T11:00:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-            "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-            "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpat...",
-            "published_utc": "2026-12-09T10:50:25+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Microsoft fixes boot issues caused by recent Windows updates",
-            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-            "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates relea...",
-            "published_utc": "2026-12-09T09:44:22+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -576,13 +639,6 @@
             "published_utc": "2026-12-07T22:02:13+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "FBI: Automate response to AI attacks first, review actions later",
-            "link": "https://www.csoonline.com/article/4257593/fbi-automate-response-to-ai-attacks-first-review-actions-later.html",
-            "summary": "",
-            "published_utc": "2026-12-07T20:53:30+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades",
             "link": "https://www.zdnet.com/tech/android-auto-cielo-redesign-2027-new-features/",
@@ -618,25 +674,11 @@
             "published_utc": "2026-12-07T15:00:00+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "A new cryptography clock starts ticking as AI labs accelerate post-quantum shift",
-            "link": "https://www.csoonline.com/article/4257312/a-new-cryptography-clock-starts-ticking-as-ai-labs-accelerate-post-quantum-shift.html",
-            "summary": "",
-            "published_utc": "2026-12-07T12:08:05+00:00"
-        },
-        {
             "source": "Schneier",
             "title": "Privacy Violations in LLMs",
             "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
             "summary": "",
             "published_utc": "2026-12-07T12:03:20+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "CISA sounds the alarm on exploited Azure and PingIDM flaws",
-            "link": "https://www.csoonline.com/article/4257305/cisa-sounds-the-alarm-on-exploited-azure-and-pingidm-flaws.html",
-            "summary": "",
-            "published_utc": "2026-12-07T11:54:36+00:00"
         },
         {
             "source": "WIRED Security",
@@ -667,13 +709,6 @@
             "published_utc": "2026-12-07T10:00:00+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "How CISOs can close the AI skills gap",
-            "link": "https://www.csoonline.com/article/4257009/how-cisos-can-close-the-ai-skills-gap.html",
-            "summary": "",
-            "published_utc": "2026-12-07T08:27:58+00:00"
-        },
-        {
             "source": "WIRED Security",
             "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
             "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
@@ -686,20 +721,6 @@
             "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
             "summary": "",
             "published_utc": "2026-12-04T22:03:12+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
-            "link": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
-            "summary": "Companies are deleting data to save money only to discover they need it later. Seagate’s new report reveals the costly consequences and why AI is chan...",
-            "published_utc": "2026-12-04T19:41:01+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting records",
-            "link": "https://www.zdnet.com/tech/whoop-fitbit-air-garmin-circa-screenless-fitness-band-sales/",
-            "summary": "Screenless fitness bands are more popular than ever – and they have a surprising new leader.",
-            "published_utc": "2026-12-04T17:39:06+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -742,13 +763,6 @@
             "link": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
             "summary": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
             "published_utc": "2026-12-03T19:07:46+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself",
-            "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
-            "summary": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how to have GPTZero’s Chrome tool scan content as you scroll.",
-            "published_utc": "2026-12-03T17:46:26+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2781,13 +2795,6 @@
             "published_utc": "2026-10-06T15:00:00+00:00"
         },
         {
-            "source": "InfosecurityMag",
-            "title": "Nikkei Discloses Two Employee Cloud Account Compromises",
-            "link": "https://www.infosecurity-magazine.com/news/nikkei-employee-cloud-account/",
-            "summary": "Nikkei says two employee cloud accounts were accessed, with one used to send 9,000 phishing emails",
-            "published_utc": "2026-10-06T14:00:00+00:00"
-        },
-        {
             "source": "WeLiveSecurity",
             "title": "The quest for simplicity: Why SMBs want advanced protection without the complexity",
             "link": "https://www.welivesecurity.com/en/business-security/quest-simplicity-why-smbs-want-advanced-protection-without-complexity/",
@@ -3318,13 +3325,6 @@
             "link": "https://www.welivesecurity.com/en/scams/poshmark-safe-buy-sell-scammed/",
             "summary": "Like any other marketplace, the social commerce platform has its share of red flags. It pays to know what to look for so you can shop or sell without ...",
             "published_utc": "2026-02-19T07:21:48+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "You can thank your Amazon delivery drivers with $5 tips at no cost to you – here’s how",
-            "link": "https://www.zdnet.com/article/how-to-tip-your-amazon-delivery-driver/",
-            "summary": "Amazon’s ‘Alexa, thank my driver’ campaign is back for a limited time.",
-            "published_utc": "2022-12-08T19:18:13+00:00"
         },
         {
             "source": "Threatpost",
