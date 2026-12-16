@@ -1,6 +1,195 @@
 {
-    "lastUpdatedUTC": "2026-12-16T04:09:34.915481+00:00",
+    "lastUpdatedUTC": "2026-12-16T15:50:24.982352+00:00",
     "articles": [
+        {
+            "source": "BleepingComputer",
+            "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+            "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCent...",
+            "published_utc": "2026-12-16T15:28:51+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+            "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+            "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort...",
+            "published_utc": "2026-12-16T15:00:10+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
+            "link": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
+            "summary": "A likely hijacked account let an attacker print a deployment platform's secrets into public logs",
+            "published_utc": "2026-12-16T15:00:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+            "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+            "summary": "",
+            "published_utc": "2026-12-16T14:22:28+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
+            "link": "https://www.csoonline.com/article/4261730/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets.html",
+            "summary": "",
+            "published_utc": "2026-12-16T14:14:48+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Starlink wins in small countries – but struggles elsewhere, Cloudflare finds",
+            "link": "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/",
+            "summary": "Starlink is filling internet gaps – but it’s not a replacement for many countries.",
+            "published_utc": "2026-12-16T14:01:55+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
+            "link": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+            "summary": "AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.",
+            "published_utc": "2026-12-16T14:00:00+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
+            "link": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
+            "summary": "Are you talking to ChatGPT about your personal life?",
+            "published_utc": "2026-12-16T14:00:00+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
+            "link": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/",
+            "summary": "The Range, Sainsbury’s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be ...",
+            "published_utc": "2026-12-16T13:30:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+            "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+            "summary": "",
+            "published_utc": "2026-12-16T13:05:45+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+            "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+            "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organi...",
+            "published_utc": "2026-12-16T13:01:09+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+            "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+            "summary": "",
+            "published_utc": "2026-12-16T13:00:23+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+            "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+            "summary": "",
+            "published_utc": "2026-12-16T12:30:20+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+            "link": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+            "summary": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
+            "published_utc": "2026-12-16T12:16:00+00:00"
+        },
+        {
+            "source": "Schneier",
+            "title": "Hacking the Law",
+            "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+            "summary": "",
+            "published_utc": "2026-12-16T12:02:57+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+            "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+            "summary": "",
+            "published_utc": "2026-12-16T11:31:30+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+            "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+            "summary": "",
+            "published_utc": "2026-12-16T11:18:31+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+            "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+            "summary": "",
+            "published_utc": "2026-12-16T11:08:31+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Microsoft fixes Windows Hello issues caused by December updates",
+            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+            "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+            "published_utc": "2026-12-16T10:54:04+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Nine in 10 Companies Report a Printer Compromise",
+            "link": "https://www.infosecurity-magazine.com/news/nine-10-companies-report-printer/",
+            "summary": "HP warns that lack of printer monitoring has led to mass machine compromise over past two years",
+            "published_utc": "2026-12-16T10:00:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+            "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+            "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on...",
+            "published_utc": "2026-12-16T09:34:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+            "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+            "summary": "",
+            "published_utc": "2026-12-16T09:30:43+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Crypto Attacks Triple to Hit $9bn in Losses",
+            "link": "https://www.infosecurity-magazine.com/news/crypto-attacks-triple-to-hit-9bn/",
+            "summary": "TRM Labs says hackers stole a record $9bn in cryptocurrency in 2026",
+            "published_utc": "2026-12-16T09:00:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+            "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+            "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA)...",
+            "published_utc": "2026-12-16T08:29:14+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "AI swarms are here. What security teams should know.",
+            "link": "https://www.csoonline.com/article/4258869/ai-swarms-are-here-what-security-teams-should-know.html",
+            "summary": "",
+            "published_utc": "2026-12-16T08:26:58+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+            "link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+            "summary": "",
+            "published_utc": "2026-12-16T08:18:44+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+            "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+            "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a bre...",
+            "published_utc": "2026-12-16T07:19:18+00:00"
+        },
         {
             "source": "KrebsOnSecurity",
             "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -107,16 +296,9 @@
             "published_utc": "2026-12-15T17:24:20+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Aurascape Raises $55 Million in Series B Funding",
-            "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-            "summary": "",
-            "published_utc": "2026-12-15T16:32:56+00:00"
-        },
-        {
             "source": "BleepingComputer",
             "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-            "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+            "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
             "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing ...",
             "published_utc": "2026-12-15T16:18:25+00:00"
         },
@@ -163,60 +345,11 @@
             "published_utc": "2026-12-15T13:45:00+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-            "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-            "summary": "",
-            "published_utc": "2026-12-15T13:24:51+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-            "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-            "summary": "",
-            "published_utc": "2026-12-15T13:19:29+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-            "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-            "summary": "",
-            "published_utc": "2026-12-15T12:54:33+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-            "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-            "summary": "",
-            "published_utc": "2026-12-15T12:28:46+00:00"
-        },
-        {
             "source": "Schneier",
             "title": "AI Recovers Typing from Audio",
             "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
             "summary": "",
             "published_utc": "2026-12-15T12:03:49+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Webinar Today: Testing and Verifying AI Agents",
-            "link": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
-            "summary": "",
-            "published_utc": "2026-12-15T12:00:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-            "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-            "summary": "",
-            "published_utc": "2026-12-15T11:37:57+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-            "link": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-            "summary": "",
-            "published_utc": "2026-12-15T11:29:22+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -282,27 +415,6 @@
             "published_utc": "2026-12-15T08:55:30+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-            "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 20...",
-            "published_utc": "2026-12-15T08:47:51+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-            "link": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
-            "summary": "",
-            "published_utc": "2026-12-15T07:56:38+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Barnes & Noble discloses data breach exposing customer info",
-            "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-            "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...",
-            "published_utc": "2026-12-15T07:29:12+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "GitLab backs off from hidden messages to AI agents after online pushback",
             "link": "https://www.csoonline.com/article/4260722/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback-2.html",
@@ -310,32 +422,11 @@
             "published_utc": "2026-12-15T01:40:13+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-            "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-            "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-            "published_utc": "2026-12-14T21:56:54+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
             "link": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
             "summary": "Apple’s controversial always-listening AI features won’t make it out this year after all.",
             "published_utc": "2026-12-14T21:43:22+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Official Windows Mailbird installer compromised to push malware",
-            "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-            "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attack...",
-            "published_utc": "2026-12-14T20:59:49+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-            "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-            "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and ...",
-            "published_utc": "2026-12-14T19:32:22+00:00"
         },
         {
             "source": "ZDNet Security",
@@ -394,13 +485,6 @@
             "published_utc": "2026-12-14T16:36:36+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-            "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-            "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or ...",
-            "published_utc": "2026-12-14T16:36:17+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Vite Flaw Exploited to Steal AI Coding Tool Logins",
             "link": "https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/",
@@ -420,13 +504,6 @@
             "link": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/",
             "summary": "AI boosted productivity in 2026, but many businesses don’t know what their agents are up to or what they cost.",
             "published_utc": "2026-12-14T15:41:05+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Backup is now a security control: Building the 2027 MSP stack",
-            "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-            "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat ba...",
-            "published_utc": "2026-12-14T15:01:11+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -625,20 +702,6 @@
             "published_utc": "2026-12-11T11:00:00+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "Unpatched orjson flaws expose Python apps to code execution and forged tokens",
-            "link": "https://www.csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html",
-            "summary": "",
-            "published_utc": "2026-12-11T10:39:54+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Embedding MCP into identity and access management",
-            "link": "https://www.csoonline.com/article/4259152/embedding-mcp-into-identity-and-access-management.html",
-            "summary": "",
-            "published_utc": "2026-12-11T09:02:40+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds",
             "link": "https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/",
@@ -658,20 +721,6 @@
             "link": "https://www.zdnet.com/home-and-office/spotify-audiobooks-plus-unlimited-subscription-compares-audible-kindle-plus/",
             "summary": "Audiobook+ subscribers get unlimited access to 10,000+ titles, and may qualify for a 3-month free trial.",
             "published_utc": "2026-12-10T18:33:19+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "ChatGPT users can book doctor appointments through the app now – how it works",
-            "link": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
-            "summary": "Despite professional advice, people still use AI to inform healthcare decisions, so companies are meeting them where they are.",
-            "published_utc": "2026-12-10T18:13:30+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "8 ways AI agents changed our holiday shopping during Cyber Week",
-            "link": "https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/",
-            "summary": "Retailers with shopper agents grew sales 69% faster than traditional retailers, according to Salesforce research.",
-            "published_utc": "2026-12-10T18:10:47+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -707,13 +756,6 @@
             "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
             "summary": "According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling",
             "published_utc": "2026-12-10T11:45:00+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
-            "link": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
-            "summary": "Proton has entered the coding agent race, but some may still have security doubts.",
-            "published_utc": "2026-12-10T11:00:00+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -910,13 +952,6 @@
             "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
             "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out ...",
             "published_utc": "2026-12-05T13:00:00+00:00"
-        },
-        {
-            "source": "Schneier",
-            "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-            "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-            "summary": "",
-            "published_utc": "2026-12-04T22:03:12+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2732,46 +2767,11 @@
             "published_utc": "2026-10-12T10:00:00+00:00"
         },
         {
-            "source": "InfosecurityMag",
-            "title": "Months-Old Palo Alto VPN Vulnerability Remains a Target for Ransomware Groups",
-            "link": "https://www.infosecurity-magazine.com/news/palo-alto-vpn-vulnerability-target/",
-            "summary": "ReliaQuest confirmed that the Qilin and Settra ransomware groups are actively exploiting a Palo Alto vulnerability patched in May",
-            "published_utc": "2026-10-12T09:15:00+00:00"
-        },
-        {
             "source": "WeLiveSecurity",
             "title": "What to do when a data breach notice doesn't say much",
             "link": "https://www.welivesecurity.com/en/how-to/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/",
             "summary": "Data breach notifications are telling victims less than ever. What the company leaves out can still shape what you do next.",
             "published_utc": "2026-10-12T09:00:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Karaoke Giant Reveals Data Breach Impacting Eight Million",
-            "link": "https://www.infosecurity-magazine.com/news/karaoke-giant-data-breach-eight/",
-            "summary": "Daiichi Kosho says a supply chain breach has exposed personal data on over eight million karaoke customers",
-            "published_utc": "2026-10-12T08:35:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Wikimedia Says Rogue AI Agents Abused its Platforms",
-            "link": "https://www.infosecurity-magazine.com/news/wikimedia-confirms-platforms-rogue/",
-            "summary": "Wikimedia says OpenAI agents performed unauthorized actions on its platforms, including edits to wikis",
-            "published_utc": "2026-10-09T15:00:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Q3 2026 Sets New Record for Ransomware Attacks",
-            "link": "https://www.infosecurity-magazine.com/news/q3-new-record-ransomware/",
-            "summary": "Comparitech observed 2627 claimed ransomware attacks in Q3, with critical sectors like finance, technology, education and healthcare experiencing sign...",
-            "published_utc": "2026-10-09T12:00:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "UK and Allies Warn of Cyber Threat from China’s Integrity Technology Group",
-            "link": "https://www.infosecurity-magazine.com/news/uk-allies-threat-china-integrity/",
-            "summary": "The UK, US and allies have issued an alert detailing malicious activity linked to China’s Integrity Technology Group",
-            "published_utc": "2026-10-09T10:00:00+00:00"
         },
         {
             "source": "WeLiveSecurity",
