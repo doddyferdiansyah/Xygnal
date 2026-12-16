@@ -1,6 +1,104 @@
 {
-    "lastUpdatedUTC": "2026-12-16T15:50:24.982352+00:00",
+    "lastUpdatedUTC": "2026-12-16T22:55:34.175378+00:00",
     "articles": [
+        {
+            "source": "BleepingComputer",
+            "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+            "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+            "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+            "published_utc": "2026-12-16T22:32:21+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Hostelworld data breach exposes guest bookings, contact details",
+            "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+            "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to acces...",
+            "published_utc": "2026-12-16T21:37:40+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Resy dining reservation service taken offline after security incident",
+            "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+            "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours...",
+            "published_utc": "2026-12-16T20:46:03+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Oracle patches a 9.8 severity authentication hole in Oracle Database Server",
+            "link": "https://www.csoonline.com/article/4262029/oracle-patches-a-9-8-severity-authentication-hole-in-oracle-database-server.html",
+            "summary": "",
+            "published_utc": "2026-12-16T20:43:18+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+            "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+            "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device config...",
+            "published_utc": "2026-12-16T20:42:34+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Strava’s new chatbot will discuss your fitness data with you",
+            "link": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
+            "summary": "No longer just a social media app for runners, Strava now has an AI chatbot.",
+            "published_utc": "2026-12-16T19:47:11+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+            "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploite...",
+            "published_utc": "2026-12-16T19:04:36+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+            "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+            "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow att...",
+            "published_utc": "2026-12-16T18:15:05+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
+            "link": "https://www.csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html",
+            "summary": "",
+            "published_utc": "2026-12-16T17:32:44+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
+            "link": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
+            "summary": "Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.",
+            "published_utc": "2026-12-16T17:27:15+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Gmail won’t let you “Send as” another email address anymore – but there’s a workaround",
+            "link": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes/",
+            "summary": "Here’s what you need to know about Google’s upcoming changes to Gmail.",
+            "published_utc": "2026-12-16T16:57:43+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+            "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+            "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and remova...",
+            "published_utc": "2026-12-16T16:46:07+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+            "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+            "summary": "DeepMind researchers also spoke a bit more to the companies use of recursive self-improvement.",
+            "published_utc": "2026-12-16T16:04:42+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Oracle Patches Database Bug That Went Unnoticed Since 2002",
+            "link": "https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/",
+            "summary": "An attacker with no database account could run commands on unpatched servers, Xint showed",
+            "published_utc": "2026-12-16T16:00:00+00:00"
+        },
         {
             "source": "BleepingComputer",
             "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
@@ -240,13 +338,6 @@
             "published_utc": "2026-12-15T20:01:22+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-            "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-            "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose...",
-            "published_utc": "2026-12-15T20:00:03+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "Hackers turn NemesIIS exploit into ransomware attack in 57 seconds",
             "link": "https://www.csoonline.com/article/4261231/hackers-turn-nemesiis-exploit-into-ransomware-attack-in-57-seconds.html",
@@ -296,13 +387,6 @@
             "published_utc": "2026-12-15T17:24:20+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-            "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-            "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing ...",
-            "published_utc": "2026-12-15T16:18:25+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "50 million phones will run on refurbished RAM in 2027 – here’s why",
             "link": "https://www.zdnet.com/tech/more-refurbished-ram-phones-2027/",
@@ -310,25 +394,11 @@
             "published_utc": "2026-12-15T16:09:14+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Trend Micro discloses data breach after NemesIIS attacks",
-            "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-            "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerabili...",
-            "published_utc": "2026-12-15T16:00:30+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying",
             "link": "https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/",
             "summary": "Bitdefender found the Rust malware in UK and Italian intrusions, built to resist analysis",
             "published_utc": "2026-12-15T16:00:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Cloud security: Credentials can be rotated, but trust can't",
-            "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-            "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Securit...",
-            "published_utc": "2026-12-15T15:01:11+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -359,13 +429,6 @@
             "published_utc": "2026-12-15T11:15:00+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Woolworths reports $180 million sales loss after cyberattacks",
-            "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-            "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-            "published_utc": "2026-12-15T11:14:19+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "The 5 attack paths your AI red team keeps missing",
             "link": "https://www.csoonline.com/article/4260489/the-5-attack-paths-your-ai-red-team-keeps-missing.html",
@@ -394,25 +457,11 @@
             "published_utc": "2026-12-15T10:00:00+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-            "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after inst...",
-            "published_utc": "2026-12-15T09:54:27+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "Age assurance and the NY SAFE for Kids Act",
             "link": "https://www.csoonline.com/article/4260471/age-assurance-and-the-ny-safe-for-kids-act.html",
             "summary": "",
             "published_utc": "2026-12-15T09:02:16+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-            "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-            "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerabili...",
-            "published_utc": "2026-12-15T08:55:30+00:00"
         },
         {
             "source": "CSO Online",
@@ -639,13 +688,6 @@
             "published_utc": "2026-12-11T18:06:41+00:00"
         },
         {
-            "source": "ZDNet Security",
-            "title": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",
-            "link": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/",
-            "summary": "A second security flaw is discovered in Windows’ Internet Information Services, potentially allowing for remote code injection.",
-            "published_utc": "2026-12-11T16:27:12+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch",
             "link": "https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/",
@@ -674,20 +716,6 @@
             "published_utc": "2026-12-11T12:04:04+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "The cyber disclosure dilemma: Enterprises want researchers, but laws may deter them",
-            "link": "https://www.csoonline.com/article/4259764/the-cyber-disclosure-dilemma-enterprises-want-researchers-but-laws-may-deter-them.html",
-            "summary": "",
-            "published_utc": "2026-12-11T11:54:49+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls",
-            "link": "https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html",
-            "summary": "",
-            "published_utc": "2026-12-11T11:21:09+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw",
             "link": "https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/",
@@ -695,32 +723,11 @@
             "published_utc": "2026-12-11T11:20:00+00:00"
         },
         {
-            "source": "ZDNet Security",
-            "title": "3 lightweight Linux desktops for beginners with older PCs – plus a bonus pick",
-            "link": "https://www.zdnet.com/tech/lightweight-linux-desktops-beginners-older-pcs/",
-            "summary": "My top choice runs almost exactly like Windows.",
-            "published_utc": "2026-12-11T11:00:00+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds",
             "link": "https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/",
             "summary": "ISC2 has found that 25% of organizations have experienced cybersecurity layoffs in the past year, with AI viewed as a major contributing factor",
             "published_utc": "2026-12-11T09:00:00+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Google’s 2026 Year in Search is here – A certain video game topped the charts",
-            "link": "https://www.zdnet.com/business/google-2026-year-in-search-news/",
-            "summary": "Google’s 2026 Year in Search details the most-searched sports, movies, games, and more.",
-            "published_utc": "2026-12-10T20:40:23+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "How Spotify’s new 10,000-title Audiobooks+ compares to Audible and Kindle+",
-            "link": "https://www.zdnet.com/home-and-office/spotify-audiobooks-plus-unlimited-subscription-compares-audible-kindle-plus/",
-            "summary": "Audiobook+ subscribers get unlimited access to 10,000+ titles, and may qualify for a 3-month free trial.",
-            "published_utc": "2026-12-10T18:33:19+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2758,13 +2765,6 @@
             "link": "https://www.infosecurity-magazine.com/news/french-supermarket-chains/",
             "summary": "The CEO of Cooperative U confirmed a cyber-attack affected the food stock in several stores from October 11",
             "published_utc": "2026-10-12T11:57:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Net Closes Around ShinyHunters with Another FBI Arrest",
-            "link": "https://www.infosecurity-magazine.com/news/net-closes-shinyhunters-another/",
-            "summary": "The FBI has arrested a Canadian cybersecurity executive as it continues its crackdown on ShinyHunters",
-            "published_utc": "2026-10-12T10:00:00+00:00"
         },
         {
             "source": "WeLiveSecurity",
