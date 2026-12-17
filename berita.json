@@ -1,6 +1,55 @@
 {
-    "lastUpdatedUTC": "2026-12-17T17:06:00.045178+00:00",
+    "lastUpdatedUTC": "2026-12-17T21:51:21.550458+00:00",
     "articles": [
+        {
+            "source": "WIRED Security",
+            "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+            "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+            "summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, w...",
+            "published_utc": "2026-12-17T20:47:10+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Booking.com warns of third-party breach exposing ID verification data",
+            "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+            "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal informa...",
+            "published_utc": "2026-12-17T20:19:23+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Redis suffers security breach exposing customer database backups",
+            "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+            "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+            "published_utc": "2026-12-17T19:24:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+            "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+            "summary": "",
+            "published_utc": "2026-12-17T18:35:51+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
+            "link": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
+            "summary": "Does the future of computing include keyboards?",
+            "published_utc": "2026-12-17T18:00:00+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Your favorite Android launchers just lost Google Discover – possibly for good",
+            "link": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
+            "summary": "Lawnchair, Smart Launcher, Nova Launcher, and Hyperion Launcher all appear affected. Here’s how you can still access Discover on Android.",
+            "published_utc": "2026-12-17T17:52:06+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Germany sends Android device alerts to Keenadu malware victims",
+            "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+            "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to d...",
+            "published_utc": "2026-12-17T17:32:37+00:00"
+        },
         {
             "source": "BleepingComputer",
             "title": "PHP fixes two critical RCE flaws in Apache mod_php",
@@ -254,32 +303,11 @@
             "published_utc": "2026-12-16T20:43:18+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-            "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-            "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device config...",
-            "published_utc": "2026-12-16T20:42:34+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Strava’s new chatbot will discuss your fitness data with you",
             "link": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
             "summary": "No longer just a social media app for runners, Strava now has an AI chatbot.",
             "published_utc": "2026-12-16T19:47:11+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-            "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-            "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploite...",
-            "published_utc": "2026-12-16T19:04:36+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-            "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-            "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow att...",
-            "published_utc": "2026-12-16T18:15:05+00:00"
         },
         {
             "source": "CSO Online",
@@ -378,13 +406,6 @@
             "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
             "summary": "",
             "published_utc": "2026-12-16T13:00:23+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-            "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-            "summary": "",
-            "published_utc": "2026-12-16T12:30:20+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -688,13 +709,6 @@
             "published_utc": "2026-12-14T13:45:00+00:00"
         },
         {
-            "source": "ZDNet Security",
-            "title": "The AI winners and losers of 2026 – from useful to just plain evil",
-            "link": "https://www.zdnet.com/innovation/ai-winners-losers-2026/",
-            "summary": "My picks for 2026 recognize AI tools that transformed coding, image creation, and work – and call out trends that have me worried about 2027.",
-            "published_utc": "2026-12-14T13:19:05+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "New China-linked spyware can outlast reboots, resets, and firmware updates",
             "link": "https://www.csoonline.com/article/4260369/new-china-linked-spyware-can-outlast-reboots-resets-and-firmware-updates.html",
@@ -749,13 +763,6 @@
             "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
             "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
             "published_utc": "2026-12-12T13:00:00+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "This open-source Facebook alternative signed up 98K users in just 3 days – here’s why",
-            "link": "https://www.zdnet.com/business/open-source-facebook-alternative-98k-users-3-days/",
-            "summary": "But can Americans ever really kick their Meta addiction?",
-            "published_utc": "2026-12-11T22:35:08+00:00"
         },
         {
             "source": "Schneier",
@@ -2051,13 +2058,6 @@
             "link": "https://www.infosecurity-magazine.com/news/crdit-mutuel-arka-targeted/",
             "summary": "French co-operative bank Crédit Mutuel Arkéa has reported a cyber-attack enabling fraudulent transactions",
             "published_utc": "2026-11-09T10:30:00+00:00"
-        },
-        {
-            "source": "WIRED Security",
-            "title": "DHS Has Used This Controversial Investigative Tool 185,000 Times Since Trump Took Office",
-            "link": "https://www.wired.com/story/dhs-has-used-this-controversial-investigative-tool-185000-times-since-trump-took-office/",
-            "summary": "Homeland Security Investigations estimates that it has sent out more administrative subpoenas since January 2025 than it did in more than six and a ha...",
-            "published_utc": "2026-11-09T10:00:00+00:00"
         },
         {
             "source": "InfosecurityMag",
