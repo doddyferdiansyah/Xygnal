@@ -1,6 +1,55 @@
 {
-    "lastUpdatedUTC": "2026-12-18T19:32:03.421428+00:00",
+    "lastUpdatedUTC": "2026-12-18T23:24:11.014162+00:00",
     "articles": [
+        {
+            "source": "BleepingComputer",
+            "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+            "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+            "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of ...",
+            "published_utc": "2026-12-18T22:41:27+00:00"
+        },
+        {
+            "source": "Schneier",
+            "title": "Friday Squid Blogging: Two Hours of Squid",
+            "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+            "summary": "",
+            "published_utc": "2026-12-18T22:03:46+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "FreshBooks takes accounting platform offline after security threat",
+            "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+            "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers una...",
+            "published_utc": "2026-12-18T21:11:31+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+            "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+            "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+            "published_utc": "2026-12-18T20:12:09+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Critical VMware vulnerabilities allow code execution on the host",
+            "link": "https://www.csoonline.com/article/4263252/broadcom-issues-advisories-about-four-critical-vmware-vulnerabilities.html",
+            "summary": "",
+            "published_utc": "2026-12-18T19:55:35+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Side-channel attack could leak 1Password vault data to any site",
+            "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+            "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to an...",
+            "published_utc": "2026-12-18T19:54:51+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
+            "link": "https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay/",
+            "summary": "Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.",
+            "published_utc": "2026-12-18T19:29:17+00:00"
+        },
         {
             "source": "ZDNet Security",
             "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
@@ -282,13 +331,6 @@
             "published_utc": "2026-12-17T14:41:17+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-            "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-            "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-            "published_utc": "2026-12-17T14:27:54+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "FortiWeb bug that makes anyone a firewall admin is under attack",
             "link": "https://www.csoonline.com/article/4262564/fortiweb-bug-that-makes-anyone-a-firewall-admin-is-under-attack.html",
@@ -315,13 +357,6 @@
             "link": "https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html",
             "summary": "",
             "published_utc": "2026-12-17T13:49:19+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "TikTok fined $2 bilion in Europe over addictive design",
-            "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-            "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failin...",
-            "published_utc": "2026-12-17T13:24:48+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -352,13 +387,6 @@
             "published_utc": "2026-12-17T12:30:00+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-            "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-            "published_utc": "2026-12-17T12:21:42+00:00"
-        },
-        {
             "source": "Schneier",
             "title": "New Cryptanalytic Results Against ECC",
             "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
@@ -378,13 +406,6 @@
             "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
             "summary": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
             "published_utc": "2026-12-17T11:20:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-            "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver....",
-            "published_utc": "2026-12-17T11:19:46+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -674,13 +695,6 @@
             "published_utc": "2026-12-15T10:00:00+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "Age assurance and the NY SAFE for Kids Act",
-            "link": "https://www.csoonline.com/article/4260471/age-assurance-and-the-ny-safe-for-kids-act.html",
-            "summary": "",
-            "published_utc": "2026-12-15T09:02:16+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
             "link": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
@@ -693,13 +707,6 @@
             "link": "https://www.zdnet.com/tech/how-to-import-s-note-memo-scrapbook-files-to-samsung-notes/",
             "summary": "Samsung is ending support for converting old files into Samsung Notes. Here’s how to transfer your files in minutes.",
             "published_utc": "2026-12-14T19:05:23+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable",
-            "link": "https://www.zdnet.com/tech/apple-2027-lineup-budget-devices-report/",
-            "summary": "With budget-friendly devices coming at the top of the year and novel, premium devices unveiled later, 2027 could be a hallmark year for Apple product ...",
-            "published_utc": "2026-12-14T18:56:49+00:00"
         },
         {
             "source": "ZDNet Security",
@@ -924,13 +931,6 @@
             "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
             "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign ...",
             "published_utc": "2026-12-09T13:00:00+00:00"
-        },
-        {
-            "source": "Schneier",
-            "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-            "link": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-            "summary": "",
-            "published_utc": "2026-12-09T12:03:32+00:00"
         },
         {
             "source": "WIRED Security",
