@@ -1,12 +1,124 @@
 {
-    "lastUpdatedUTC": "2026-12-18T07:50:39.732196+00:00",
+    "lastUpdatedUTC": "2026-12-18T14:44:43.243837+00:00",
     "articles": [
+        {
+            "source": "SecurityWeek",
+            "title": "Fake Job Interview Led to 1Password Data Breach",
+            "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+            "summary": "",
+            "published_utc": "2026-12-18T14:31:09+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Critical Cisco Vulnerability Under Active Exploitation",
+            "link": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/",
+            "summary": "A maximum-severity bug in Cisco products has been exploited for days before patches were made available",
+            "published_utc": "2026-12-18T13:15:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Microsoft Security Scan Triggered Major Azure Outage",
+            "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+            "summary": "",
+            "published_utc": "2026-12-18T12:53:57+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+            "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+            "summary": "",
+            "published_utc": "2026-12-18T12:20:42+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+            "link": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/",
+            "summary": "The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company",
+            "published_utc": "2026-12-18T12:05:00+00:00"
+        },
+        {
+            "source": "Schneier",
+            "title": "AI Used to Recover Shredded Documents",
+            "link": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+            "summary": "",
+            "published_utc": "2026-12-18T12:01:55+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+            "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+            "summary": "",
+            "published_utc": "2026-12-18T11:41:57+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+            "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+            "published_utc": "2026-12-18T11:24:48+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+            "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+            "summary": "",
+            "published_utc": "2026-12-18T11:04:15+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+            "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+            "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in...",
+            "published_utc": "2026-12-18T10:20:40+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "Employee Readiness for AI Cyber Threats Falls Short",
+            "link": "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/",
+            "summary": "A Fortinet survey highlighted growing security concerns among IT leaders around employees use of AI tools, and ability to identify AI-driven attacks",
+            "published_utc": "2026-12-18T09:45:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+            "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+            "published_utc": "2026-12-18T09:16:32+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+            "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+            "summary": "",
+            "published_utc": "2026-12-18T09:12:30+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+            "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+            "summary": "",
+            "published_utc": "2026-12-18T09:06:31+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Attackers will know more about your software’s flaws than you do in 2027",
+            "link": "https://www.csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html",
+            "summary": "",
+            "published_utc": "2026-12-18T09:00:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "1Password links November security breach to fake job interview",
+            "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+            "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a ...",
+            "published_utc": "2026-12-18T08:13:51+00:00"
+        },
         {
             "source": "CSO Online",
             "title": "Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December",
             "link": "https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html",
             "summary": "",
-            "published_utc": "2026-12-18T01:43:25+00:00"
+            "published_utc": "2026-12-18T01:43:11+00:00"
         },
         {
             "source": "WIRED Security",
@@ -219,13 +331,6 @@
             "published_utc": "2026-12-17T12:00:00+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-            "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-            "summary": "",
-            "published_utc": "2026-12-17T11:53:15+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
             "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
@@ -240,20 +345,6 @@
             "published_utc": "2026-12-17T11:19:46+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-            "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-            "summary": "",
-            "published_utc": "2026-12-17T10:54:33+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-            "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-            "summary": "",
-            "published_utc": "2026-12-17T10:37:49+00:00"
-        },
-        {
             "source": "BleepingComputer",
             "title": "New GhostBroker Android malware uses 133 exploits to root devices",
             "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
@@ -266,41 +357,6 @@
             "link": "https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/",
             "summary": "The ICO has fined NHS Dumfries & Galloway following the theft of personal data on nearly half a million people",
             "published_utc": "2026-12-17T08:23:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-            "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-            "summary": "",
-            "published_utc": "2026-12-17T05:31:30+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-            "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-            "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyb...",
-            "published_utc": "2026-12-17T01:34:34+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-            "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-            "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-            "published_utc": "2026-12-16T22:32:21+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Hostelworld data breach exposes guest bookings, contact details",
-            "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-            "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to acces...",
-            "published_utc": "2026-12-16T21:37:40+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Resy dining reservation service taken offline after security incident",
-            "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-            "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours...",
-            "published_utc": "2026-12-16T20:46:03+00:00"
         },
         {
             "source": "CSO Online",
@@ -359,13 +415,6 @@
             "published_utc": "2026-12-16T15:00:00+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-            "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-            "summary": "",
-            "published_utc": "2026-12-16T14:22:28+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
             "link": "https://www.csoonline.com/article/4261730/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets.html",
@@ -399,20 +448,6 @@
             "link": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/",
             "summary": "The Range, Sainsbury’s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be ...",
             "published_utc": "2026-12-16T13:30:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-            "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-            "summary": "",
-            "published_utc": "2026-12-16T13:05:45+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-            "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-            "summary": "",
-            "published_utc": "2026-12-16T13:00:23+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -716,13 +751,6 @@
             "published_utc": "2026-12-14T13:45:00+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "New China-linked spyware can outlast reboots, resets, and firmware updates",
-            "link": "https://www.csoonline.com/article/4260369/new-china-linked-spyware-can-outlast-reboots-resets-and-firmware-updates.html",
-            "summary": "",
-            "published_utc": "2026-12-14T12:20:40+00:00"
-        },
-        {
             "source": "Schneier",
             "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
             "link": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
@@ -952,13 +980,6 @@
             "link": "https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/",
             "summary": "The attacker likely used large language models to adapt to its environment at machine speed, while retaining human control of key commands",
             "published_utc": "2026-12-08T12:15:00+00:00"
-        },
-        {
-            "source": "Schneier",
-            "title": "What Apple Knows About Its Users",
-            "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-            "summary": "",
-            "published_utc": "2026-12-08T12:07:27+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2746,32 +2767,11 @@
             "published_utc": "2026-10-14T14:00:00+00:00"
         },
         {
-            "source": "InfosecurityMag",
-            "title": "Passkey Authentications Double but Adoption Remains Slow",
-            "link": "https://www.infosecurity-magazine.com/news/passkey-authentications-double/",
-            "summary": "Dashlane data finds that passkey adoption is growing but not quickly enough",
-            "published_utc": "2026-10-14T10:15:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "French Supermarket Cyber-Attack Impacts More Refrigeration Controllers",
-            "link": "https://www.infosecurity-magazine.com/news/french-supermarket-hack-more/",
-            "summary": "At least two French supermarkets using temperature regulation devices from Dixell Electronics also experienced food stock disruptions",
-            "published_utc": "2026-10-14T09:30:00+00:00"
-        },
-        {
             "source": "WeLiveSecurity",
             "title": "Medicare scam calls, texts and ads: What to watch for this Open Enrollment",
             "link": "https://www.welivesecurity.com/en/scams/medicare-open-enrollment-season-scams/",
             "summary": "Open Enrollment is peak season for Medicare fraud – here’s how to tell real outreach from fakes and keep your details safe",
             "published_utc": "2026-10-14T09:00:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Microsoft Breaks Patch Tuesday Record Again with 1400+ CVEs",
-            "link": "https://www.infosecurity-magazine.com/news/microsoft-patch-tuesday-record-1/",
-            "summary": "Microsoft issued its largest ever round of security updates in the October Patch Tuesday",
-            "published_utc": "2026-10-14T08:45:00+00:00"
         },
         {
             "source": "WeLiveSecurity",
