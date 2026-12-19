@@ -1,6 +1,41 @@
 {
-    "lastUpdatedUTC": "2026-12-19T10:29:52.989161+00:00",
+    "lastUpdatedUTC": "2026-12-19T15:42:43.285713+00:00",
     "articles": [
+        {
+            "source": "BleepingComputer",
+            "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+            "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+            "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. Th...",
+            "published_utc": "2026-12-19T15:26:32+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+            "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+            "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+            "published_utc": "2026-12-19T15:17:34+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+            "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+            "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals have...",
+            "published_utc": "2026-12-19T13:00:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+            "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+            "summary": "",
+            "published_utc": "2026-12-19T12:58:06+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+            "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+            "summary": "",
+            "published_utc": "2026-12-19T12:24:27+00:00"
+        },
         {
             "source": "CSO Online",
             "title": "Barracuda email gateways are under attack again; this time, attackers can erase the logs",
@@ -247,13 +282,6 @@
             "published_utc": "2026-12-17T19:24:00+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-            "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-            "summary": "",
-            "published_utc": "2026-12-17T18:35:51+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
             "link": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
@@ -296,25 +324,11 @@
             "published_utc": "2026-12-17T16:00:00+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-            "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-            "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protecti...",
-            "published_utc": "2026-12-17T15:29:51+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
             "link": "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/",
             "summary": "A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language",
             "published_utc": "2026-12-17T15:05:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-            "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-            "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ...",
-            "published_utc": "2026-12-17T15:01:11+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -329,13 +343,6 @@
             "link": "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html",
             "summary": "",
             "published_utc": "2026-12-17T14:42:10+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Redis Development Systems Hacked, Customer Data Exposed",
-            "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-            "summary": "",
-            "published_utc": "2026-12-17T14:41:17+00:00"
         },
         {
             "source": "CSO Online",
@@ -2044,13 +2051,6 @@
             "link": "https://www.wired.com/story/security-flaws-across-uk-government-sites-exposed-god-tier-information/",
             "summary": "A researcher’s trawl through publicly available code found private information was at risk across multiple departments.",
             "published_utc": "2026-11-10T07:00:00+00:00"
-        },
-        {
-            "source": "WIRED Security",
-            "title": "A New AI Tool From Google DeepMind Proved the Signal Protocol Is Secure",
-            "link": "https://www.wired.com/story/a-new-ai-tool-from-google-deepmind-formally-verified-the-signal-protocol/",
-            "summary": "DeepMind researchers were able to formally verify that the widely used encryption protocol works as intended. Their stretch goal? Do the same for “all...",
-            "published_utc": "2026-11-10T05:01:00+00:00"
         },
         {
             "source": "InfosecurityMag",
