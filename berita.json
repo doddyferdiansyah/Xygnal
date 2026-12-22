@@ -1,9 +1,44 @@
 {
-    "lastUpdatedUTC": "2026-12-21T21:29:18.233675+00:00",
+    "lastUpdatedUTC": "2026-12-22T03:03:57.047483+00:00",
     "articles": [
         {
+            "source": "CSO Online",
+            "title": "Another ServiceNow sandbox escape raises questions about platform security",
+            "link": "https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html",
+            "summary": "",
+            "published_utc": "2026-12-22T02:04:53+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+            "link": "https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html",
+            "summary": "",
+            "published_utc": "2026-12-22T00:33:35+00:00"
+        },
+        {
+            "source": "KrebsOnSecurity",
+            "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+            "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+            "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific...",
+            "published_utc": "2026-12-21T23:05:56+00:00"
+        },
+        {
             "source": "BleepingComputer",
-            "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+            "title": "Yazio data breach exposes personal data of 26.5 million users",
+            "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+            "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 mil...",
+            "published_utc": "2026-12-21T23:00:16+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new",
+            "link": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/",
+            "summary": "Samsung’s CES 2027 home theater lineup came early — here’s what I’m looking forward to.",
+            "published_utc": "2026-12-21T23:00:10+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
             "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
             "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called the...",
             "published_utc": "2026-12-21T21:02:55+00:00"
@@ -345,13 +380,6 @@
             "published_utc": "2026-12-18T19:55:35+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Side-channel attack could leak 1Password vault data to any site",
-            "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-            "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to an...",
-            "published_utc": "2026-12-18T19:54:51+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
             "link": "https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay/",
@@ -653,13 +681,6 @@
             "published_utc": "2026-12-16T14:01:55+00:00"
         },
         {
-            "source": "ZDNet Security",
-            "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
-            "link": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
-            "summary": "AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.",
-            "published_utc": "2026-12-16T14:00:11+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
             "link": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/",
@@ -707,20 +728,6 @@
             "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
             "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate Amer...",
             "published_utc": "2026-12-16T03:00:29+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds",
-            "link": "https://www.csoonline.com/article/4261451/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds.html",
-            "summary": "",
-            "published_utc": "2026-12-16T01:59:38+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "AI-assisted attack poisons German engine software to hit hundreds of orgs",
-            "link": "https://www.csoonline.com/article/4261426/ai-assisted-attack-poisons-german-engine-software-to-hit-hundreds-of-orgs.html",
-            "summary": "",
-            "published_utc": "2026-12-16T00:39:46+00:00"
         },
         {
             "source": "WIRED Security",
@@ -2247,13 +2254,6 @@
             "link": "https://www.infosecurity-magazine.com/news/police-tech-firms-team-up-to/",
             "summary": "Google and partners have taken down the XCPE botnet attributed to Chinese device maker Videostrong",
             "published_utc": "2026-11-03T09:35:00+00:00"
-        },
-        {
-            "source": "KrebsOnSecurity",
-            "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-            "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-            "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with mali...",
-            "published_utc": "2026-11-03T02:24:31+00:00"
         },
         {
             "source": "InfosecurityMag",
