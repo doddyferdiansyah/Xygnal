@@ -1,6 +1,83 @@
 {
-    "lastUpdatedUTC": "2026-12-23T13:14:35.797893+00:00",
+    "lastUpdatedUTC": "2026-12-23T19:47:50.980872+00:00",
     "articles": [
+        {
+            "source": "BleepingComputer",
+            "title": "W3C resets all account passwords after hackers breach its systems",
+            "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+            "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, ...",
+            "published_utc": "2026-12-23T18:33:14+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "How to fight AI with AI",
+            "link": "https://www.csoonline.com/article/4265016/how-to-fight-ai-with-ai.html",
+            "summary": "",
+            "published_utc": "2026-12-23T18:23:27+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Village Roadshow fortifies entertainment empire with AI-powered cybersecurity",
+            "link": "https://www.csoonline.com/article/4265011/village-roadshow-fortifies-entertainment-empire-with-ai-powered-cybersecurity.html",
+            "summary": "",
+            "published_utc": "2026-12-23T18:14:26+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Transform your traditional SOC into a proactive agentic security force",
+            "link": "https://www.csoonline.com/article/4265006/transform-your-traditional-soc-into-a-proactive-agentic-security-force.html",
+            "summary": "",
+            "published_utc": "2026-12-23T18:05:22+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+            "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+            "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data ...",
+            "published_utc": "2026-12-23T17:40:49+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
+            "link": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
+            "summary": "Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.",
+            "published_utc": "2026-12-23T17:29:40+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+            "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actor...",
+            "published_utc": "2026-12-23T15:00:10+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
+            "link": "https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/",
+            "summary": "An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed",
+            "published_utc": "2026-12-23T15:00:00+00:00"
+        },
+        {
+            "source": "InfosecurityMag",
+            "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
+            "link": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/",
+            "summary": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
+            "published_utc": "2026-12-23T14:00:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Game marketplace itch.io discloses data breach affecting early users",
+            "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+            "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source cod...",
+            "published_utc": "2026-12-23T13:54:39+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+            "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+            "summary": "",
+            "published_utc": "2026-12-23T13:49:52+00:00"
+        },
         {
             "source": "Schneier",
             "title": "Anthropic’s Offer to Fund Biology Research",
@@ -164,7 +241,7 @@
         },
         {
             "source": "ZDNet Security",
-            "title": "This free tool blocks AI summaries from Google and Bing – how to try it",
+            "title": "This free EFF tool blocks AI summaries from Google and Bing – how to try it",
             "link": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
             "summary": "A new extension from the Electronic Freedom Foundation puts the kibosh on AI summaries in search results across most of the major browsers.",
             "published_utc": "2026-12-22T17:42:10+00:00"
@@ -254,13 +331,6 @@
             "published_utc": "2026-12-22T12:26:58+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-            "link": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-            "summary": "",
-            "published_utc": "2026-12-22T12:18:55+00:00"
-        },
-        {
             "source": "BleepingComputer",
             "title": "Archetyp dark web marketplace admin gets nine years in prison",
             "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
@@ -303,13 +373,6 @@
             "published_utc": "2026-12-22T09:15:00+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-            "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-            "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operatin...",
-            "published_utc": "2026-12-22T09:01:11+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "Another ServiceNow sandbox escape raises questions about platform security",
             "link": "https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html",
@@ -331,25 +394,11 @@
             "published_utc": "2026-12-21T23:05:56+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Yazio data breach exposes personal data of 26.5 million users",
-            "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-            "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 mil...",
-            "published_utc": "2026-12-21T23:00:16+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new",
             "link": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/",
             "summary": "Samsung’s CES 2027 home theater lineup came early — here’s what I’m looking forward to.",
             "published_utc": "2026-12-21T23:00:10+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-            "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-            "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called the...",
-            "published_utc": "2026-12-21T21:02:55+00:00"
         },
         {
             "source": "ZDNet Security",
@@ -371,13 +420,6 @@
             "link": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
             "summary": "The company said its six-week training pause did not apply to these releases.",
             "published_utc": "2026-12-21T19:42:34+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-            "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-            "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, an...",
-            "published_utc": "2026-12-21T19:02:59+00:00"
         },
         {
             "source": "ZDNet Security",
@@ -562,13 +604,6 @@
             "published_utc": "2026-12-18T16:33:50+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "PHP patches 15 more flaws, but not every server is in the line of fire",
-            "link": "https://www.csoonline.com/article/4263185/php-patches-15-more-flaws-but-not-every-server-is-in-the-line-of-fire.html",
-            "summary": "",
-            "published_utc": "2026-12-18T15:17:50+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Critical Cisco Vulnerability Under Active Exploitation",
             "link": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/",
@@ -595,20 +630,6 @@
             "link": "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/",
             "summary": "A Fortinet survey highlighted growing security concerns among IT leaders around employees use of AI tools, and ability to identify AI-driven attacks",
             "published_utc": "2026-12-18T09:45:00+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Attackers will know more about your software’s flaws than you do in 2027",
-            "link": "https://www.csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html",
-            "summary": "",
-            "published_utc": "2026-12-18T09:00:00+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December",
-            "link": "https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html",
-            "summary": "",
-            "published_utc": "2026-12-18T01:43:11+00:00"
         },
         {
             "source": "WIRED Security",
@@ -735,13 +756,6 @@
             "link": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
             "summary": "No longer just a social media app for runners, Strava now has an AI chatbot.",
             "published_utc": "2026-12-16T19:47:11+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
-            "link": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
-            "summary": "Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.",
-            "published_utc": "2026-12-16T17:27:15+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -2639,20 +2653,6 @@
             "link": "https://www.infosecurity-magazine.com/news/siemens-clickfix-exploiting-side/",
             "summary": "Siemens identified the activity to be from the Romulus multi-platform ClickFix campaign, with Siemens Software Center users urged to apply an update",
             "published_utc": "2026-10-20T10:45:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Exploited Vulnerabilities Typically Take Three Months to Patch, Moody’s Finds",
-            "link": "https://www.infosecurity-magazine.com/news/exploited-vulnerabilities-three/",
-            "summary": "Known exploited vulnerabilities take a median time of 87 days to be patched, according to a new Moody’s report",
-            "published_utc": "2026-10-19T15:25:00+00:00"
-        },
-        {
-            "source": "InfosecurityMag",
-            "title": "Conduent Agrees to Pay $80m to Settle Data Breach Class Action",
-            "link": "https://www.infosecurity-magazine.com/news/conduent-settle-data-breach-action/",
-            "summary": "The 2024 cyber incident affected the healthcare data of 62 million people, who launched a class action lawsuit against the business services firm",
-            "published_utc": "2026-10-19T14:15:00+00:00"
         },
         {
             "source": "WIRED Security",
