@@ -1,6 +1,104 @@
 {
-    "lastUpdatedUTC": "2026-12-28T07:48:01.383376+00:00",
+    "lastUpdatedUTC": "2026-12-28T18:40:39.688037+00:00",
     "articles": [
+        {
+            "source": "ZDNet Security",
+            "title": "Your Android phone’s USB-C port is surprisingly handy: 7 clever ways to use it",
+            "link": "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/",
+            "summary": "The ‘U’ in USB-C stands for universal, after all. Here are 7 ways to unlock the full power of your device’s port.",
+            "published_utc": "2026-12-28T16:59:42+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Mistral AI discloses breach, asks users to rotate credentials",
+            "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+            "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in e...",
+            "published_utc": "2026-12-28T15:45:22+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Anthropic removes Claude app system scanner after privacy backlash",
+            "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+            "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collec...",
+            "published_utc": "2026-12-28T15:23:54+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Microsoft to disable Exchange Online basic auth by default in January",
+            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+            "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+            "published_utc": "2026-12-28T14:39:18+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
+            "link": "https://www.csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html",
+            "summary": "",
+            "published_utc": "2026-12-28T14:01:20+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Microsoft Teams now lets admins block custom file extensions",
+            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+            "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security ...",
+            "published_utc": "2026-12-28T13:28:56+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Academic publishing giant Springer Nature hit by cyberattack",
+            "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+            "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas...",
+            "published_utc": "2026-12-28T12:23:41+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+            "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+            "summary": "",
+            "published_utc": "2026-12-28T12:15:22+00:00"
+        },
+        {
+            "source": "Schneier",
+            "title": "Backdoor in Debian Linux",
+            "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+            "summary": "",
+            "published_utc": "2026-12-28T12:03:41+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "The Most Dangerous People on the Internet in 2026",
+            "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+            "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+            "published_utc": "2026-12-28T10:00:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+            "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+            "summary": "",
+            "published_utc": "2026-12-28T09:57:23+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+            "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+            "summary": "",
+            "published_utc": "2026-12-28T09:04:53+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Security teams need AI tools — but don’t trust them yet",
+            "link": "https://www.csoonline.com/article/4262234/security-teams-need-ai-tools-but-dont-trust-them-yet.html",
+            "summary": "",
+            "published_utc": "2026-12-28T08:26:53+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+            "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+            "summary": "",
+            "published_utc": "2026-12-28T07:50:08+00:00"
+        },
         {
             "source": "SecurityWeek",
             "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
@@ -177,13 +275,6 @@
             "published_utc": "2026-12-24T10:30:00+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "MongoDB warns of critical flaw enabling admin password resets",
-            "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-            "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges...",
-            "published_utc": "2026-12-24T09:49:51+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365",
             "link": "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/",
@@ -191,46 +282,11 @@
             "published_utc": "2026-12-24T09:00:00+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-            "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-            "summary": "",
-            "published_utc": "2026-12-24T08:59:53+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-            "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-            "summary": "",
-            "published_utc": "2026-12-24T06:29:15+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
             "link": "https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems-2.html",
             "summary": "",
             "published_utc": "2026-12-24T00:32:02+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-            "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-            "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-            "published_utc": "2026-12-23T20:56:29+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Australian agencies pause online services over holidays to thwart hackers",
-            "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-            "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-            "published_utc": "2026-12-23T20:19:22+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "W3C resets all account passwords after hackers breach its systems",
-            "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-            "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, ...",
-            "published_utc": "2026-12-23T18:33:14+00:00"
         },
         {
             "source": "CSO Online",
@@ -254,13 +310,6 @@
             "published_utc": "2026-12-23T18:05:22+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-            "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-            "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data ...",
-            "published_utc": "2026-12-23T17:40:49+00:00"
-        },
-        {
             "source": "ZDNet Security",
             "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
             "link": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
@@ -282,25 +331,11 @@
             "published_utc": "2026-12-23T14:00:00+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-            "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-            "summary": "",
-            "published_utc": "2026-12-23T13:49:52+00:00"
-        },
-        {
             "source": "Schneier",
             "title": "Anthropic’s Offer to Fund Biology Research",
             "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
             "summary": "",
             "published_utc": "2026-12-23T12:01:00+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-            "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-            "summary": "",
-            "published_utc": "2026-12-23T11:49:58+00:00"
         },
         {
             "source": "CSO Online",
@@ -562,20 +597,6 @@
             "published_utc": "2026-12-21T12:02:10+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "Nadella warns AI could impose a ‘permanent tax’ on cyber defense",
-            "link": "https://www.csoonline.com/article/4263798/nadella-warns-ai-could-impose-a-permanent-tax-on-cyber-defense.html",
-            "summary": "",
-            "published_utc": "2026-12-21T11:50:49+00:00"
-        },
-        {
-            "source": "CSO Online",
-            "title": "Fake AI tool installers outrank official sites on Bing, putting developers at risk",
-            "link": "https://www.csoonline.com/article/4263784/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk.html",
-            "summary": "",
-            "published_utc": "2026-12-21T11:25:33+00:00"
-        },
-        {
             "source": "WIRED Security",
             "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
             "link": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
@@ -800,13 +821,6 @@
             "published_utc": "2026-12-17T08:23:00+00:00"
         },
         {
-            "source": "ZDNet Security",
-            "title": "Strava’s new chatbot will discuss your fitness data with you",
-            "link": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
-            "summary": "No longer just a social media app for runners, Strava now has an AI chatbot.",
-            "published_utc": "2026-12-16T19:47:11+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Oracle Patches Database Bug That Went Unnoticed Since 2002",
             "link": "https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/",
@@ -931,13 +945,6 @@
             "link": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
             "summary": "The STOP CSAM Act, attached to a defense bill the House hopes to pass this week, would let survivors sue platforms for reckless conduct but may also p...",
             "published_utc": "2026-12-14T17:55:49+00:00"
-        },
-        {
-            "source": "Schneier",
-            "title": "Upcoming Speaking Engagements",
-            "link": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-            "summary": "",
-            "published_utc": "2026-12-14T17:09:37+00:00"
         },
         {
             "source": "InfosecurityMag",
@@ -1890,13 +1897,6 @@
             "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
             "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulner...",
             "published_utc": "2026-11-18T02:52:04+00:00"
-        },
-        {
-            "source": "WIRED Security",
-            "title": "How to Tell If It’s a Cyberattack or Just an Outage",
-            "link": "https://www.wired.com/story/how-to-tell-if-its-a-cyberattack-or-just-an-outage/",
-            "summary": "Email, flights, banks; network failures are piling up. Here’s how WIRED investigates if they’re the result of hacker mayhem. (Hint: usually not.)",
-            "published_utc": "2026-11-17T19:40:57+00:00"
         },
         {
             "source": "InfosecurityMag",
