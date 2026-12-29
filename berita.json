@@ -1,6 +1,90 @@
 {
-    "lastUpdatedUTC": "2026-12-29T10:31:09.535140+00:00",
+    "lastUpdatedUTC": "2026-12-29T18:33:50.459764+00:00",
     "articles": [
+        {
+            "source": "SecurityWeek",
+            "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+            "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+            "summary": "",
+            "published_utc": "2026-12-29T17:58:28+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "How to back up and recover your Windows PC for free: 9 built-in tools to try",
+            "link": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options/",
+            "summary": "Regularly backing up your PC is always important. But how to navigate Windows’ confusing array of built-in options? Here’s my best advice.",
+            "published_utc": "2026-12-29T17:19:05+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Wyoming declares state of emergency after flood of cyberattacks",
+            "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+            "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems thi...",
+            "published_utc": "2026-12-29T16:32:43+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+            "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+            "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artifici...",
+            "published_utc": "2026-12-29T15:00:16+00:00"
+        },
+        {
+            "source": "CSO Online",
+            "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
+            "link": "https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html",
+            "summary": "",
+            "published_utc": "2026-12-29T14:52:32+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Hidden Claude Code data collector used on less than 10% of users",
+            "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+            "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+            "published_utc": "2026-12-29T14:43:10+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "CISO Conversations: James Blake, CISO of CISOs",
+            "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+            "summary": "",
+            "published_utc": "2026-12-29T13:02:30+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Red Hat Investigating Ansible Galaxy Hack",
+            "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+            "summary": "",
+            "published_utc": "2026-12-29T13:00:19+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Red Hat takes Ansible Galaxy offline following security breach",
+            "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+            "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the week...",
+            "published_utc": "2026-12-29T12:28:42+00:00"
+        },
+        {
+            "source": "Schneier",
+            "title": "On the AI Cryptography “Crisis”",
+            "link": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+            "summary": "",
+            "published_utc": "2026-12-29T12:04:28+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Microsoft Defender fails to block malicious sites on iPhones",
+            "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+            "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint W...",
+            "published_utc": "2026-12-29T10:56:50+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+            "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+            "summary": "",
+            "published_utc": "2026-12-29T10:50:00+00:00"
+        },
         {
             "source": "SecurityWeek",
             "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
@@ -156,67 +240,11 @@
             "published_utc": "2026-12-28T08:26:53+00:00"
         },
         {
-            "source": "SecurityWeek",
-            "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-            "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-            "summary": "",
-            "published_utc": "2026-12-28T07:50:08+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-            "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-            "summary": "",
-            "published_utc": "2026-12-28T07:27:09+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-            "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-            "summary": "",
-            "published_utc": "2026-12-28T05:41:08+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Vodafone data breach exposes banking details of some UK customers",
-            "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-            "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and pa...",
-            "published_utc": "2026-12-27T16:40:59+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Rogers warns of data breach impacting internet and TV customers",
-            "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-            "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system cont...",
-            "published_utc": "2026-12-27T15:37:46+00:00"
-        },
-        {
             "source": "WIRED Security",
             "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
             "link": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
             "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump ...",
             "published_utc": "2026-12-27T11:00:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-            "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-            "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the org...",
-            "published_utc": "2026-12-26T16:49:38+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-            "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-            "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds,...",
-            "published_utc": "2026-12-26T15:32:34+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-            "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-            "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous secur...",
-            "published_utc": "2026-12-26T14:31:40+00:00"
         },
         {
             "source": "WIRED Security",
@@ -231,13 +259,6 @@
             "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
             "summary": "",
             "published_utc": "2026-12-25T22:01:41+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-            "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-            "summary": "",
-            "published_utc": "2026-12-25T12:33:46+00:00"
         },
         {
             "source": "CSO Online",
@@ -590,13 +611,6 @@
             "published_utc": "2026-12-21T13:35:56+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "Security testing tripped Azure during mid-December Microsoft outages",
-            "link": "https://www.csoonline.com/article/4263809/security-testing-tripped-azure-during-mid-december-microsoft-outages.html",
-            "summary": "",
-            "published_utc": "2026-12-21T12:16:05+00:00"
-        },
-        {
             "source": "Schneier",
             "title": "Meta Spies on Muse Conversations",
             "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
@@ -786,13 +800,6 @@
             "published_utc": "2026-12-17T13:00:00+00:00"
         },
         {
-            "source": "ZDNet Security",
-            "title": "Oura’s year-end report reveals the workout that dominated 2026",
-            "link": "https://www.zdnet.com/tech/oura-year-end-report-top-exercise-2026/",
-            "summary": "According to Oura, New Yorkers took the most steps per day, and West Virginians took the fewest.",
-            "published_utc": "2026-12-17T13:00:00+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
             "link": "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/",
@@ -917,13 +924,6 @@
             "link": "https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/",
             "summary": "Elite hacking group Shahid Kaveh and three of its key operators have been sanctioned by the EU over the sabotage attacks on supermarket refrigeration ...",
             "published_utc": "2026-12-15T13:45:00+00:00"
-        },
-        {
-            "source": "Schneier",
-            "title": "AI Recovers Typing from Audio",
-            "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-            "summary": "",
-            "published_utc": "2026-12-15T12:03:49+00:00"
         },
         {
             "source": "InfosecurityMag",
