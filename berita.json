@@ -1,6 +1,48 @@
 {
-    "lastUpdatedUTC": "2026-12-29T02:12:55.861027+00:00",
+    "lastUpdatedUTC": "2026-12-29T10:31:09.535140+00:00",
     "articles": [
+        {
+            "source": "SecurityWeek",
+            "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+            "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+            "summary": "",
+            "published_utc": "2026-12-29T10:25:43+00:00"
+        },
+        {
+            "source": "WIRED Security",
+            "title": "The Worst Hacks of 2026",
+            "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+            "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+            "published_utc": "2026-12-29T10:00:00+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+            "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+            "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being...",
+            "published_utc": "2026-12-29T09:16:32+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+            "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+            "summary": "",
+            "published_utc": "2026-12-29T08:42:00+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+            "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+            "summary": "",
+            "published_utc": "2026-12-29T08:22:46+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Citrix discloses breach, urges customers to rotate credentials",
+            "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+            "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials...",
+            "published_utc": "2026-12-29T08:14:58+00:00"
+        },
         {
             "source": "BleepingComputer",
             "title": "Japan suspends some online services after My Number Portal breach",
@@ -35,13 +77,6 @@
             "link": "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/",
             "summary": "The ‘U’ in USB-C stands for universal, after all. Here are 7 ways to unlock the full power of your device’s port.",
             "published_utc": "2026-12-28T16:59:42+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Mistral AI discloses breach, asks users to rotate credentials",
-            "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-            "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in e...",
-            "published_utc": "2026-12-28T15:45:22+00:00"
         },
         {
             "source": "BleepingComputer",
@@ -198,13 +233,6 @@
             "published_utc": "2026-12-25T22:01:41+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-            "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-            "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to ...",
-            "published_utc": "2026-12-25T15:21:32+00:00"
-        },
-        {
             "source": "SecurityWeek",
             "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
             "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
@@ -219,39 +247,11 @@
             "published_utc": "2026-12-24T21:11:15+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Singapore healthcare data breach impacts 1.1 million people",
-            "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-            "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that thre...",
-            "published_utc": "2026-12-24T20:35:45+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks",
             "link": "https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html",
             "summary": "",
             "published_utc": "2026-12-24T15:23:47+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-            "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-            "summary": "",
-            "published_utc": "2026-12-24T12:34:14+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-            "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-            "summary": "",
-            "published_utc": "2026-12-24T12:25:47+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-            "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-            "summary": "",
-            "published_utc": "2026-12-24T12:19:04+00:00"
         },
         {
             "source": "Schneier",
@@ -1848,13 +1848,6 @@
             "link": "https://www.infosecurity-magazine.com/news/five-critical-vulnerabilities/",
             "summary": "Five critical NGINX vulnerabilities could allow unauthenticated attackers to remotely execute code and potentially take control of affected servers",
             "published_utc": "2026-11-18T16:55:00+00:00"
-        },
-        {
-            "source": "WIRED Security",
-            "title": "Artex Is Criminals’ New Favorite ‘Point-and-Shoot’ AI Hacking Tool",
-            "link": "https://www.wired.com/story/artex-ai-hacking-tools/",
-            "summary": "Artex and similar penetration testing tools allow newbie hackers to scan targeted systems for vulnerabilities and successfully wage attacks using prom...",
-            "published_utc": "2026-11-18T16:35:24+00:00"
         },
         {
             "source": "InfosecurityMag",
