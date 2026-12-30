@@ -1,6 +1,48 @@
 {
-    "lastUpdatedUTC": "2026-12-30T15:50:12.233204+00:00",
+    "lastUpdatedUTC": "2026-12-30T21:51:24.906779+00:00",
     "articles": [
+        {
+            "source": "CSO Online",
+            "title": "Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways",
+            "link": "https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html",
+            "summary": "",
+            "published_utc": "2026-12-30T20:27:38+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "This 100MB Linux distro is incredibly lightweight and fast – even on old PCs",
+            "link": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
+            "summary": "SliTaz delivers a fully functional Linux desktop that you can even carry around on a USB drive.",
+            "published_utc": "2026-12-30T19:00:03+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+            "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+            "summary": "",
+            "published_utc": "2026-12-30T17:34:33+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Princess Cruises phishing emails use real customer booking data",
+            "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+            "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipien...",
+            "published_utc": "2026-12-30T16:31:42+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
+            "link": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
+            "summary": "While the latest phones are chock full of cool tricks, many of these features have trickled down to older models, too.",
+            "published_utc": "2026-12-30T16:26:12+00:00"
+        },
+        {
+            "source": "ZDNet Security",
+            "title": "The best headphones we tested in 2026 aren’t from Sony or Bose",
+            "link": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
+            "summary": "From innovative ear cushions to easily replaceable batteries, two pairs of headphones stood out from the dozens we tested this year.",
+            "published_utc": "2026-12-30T15:29:43+00:00"
+        },
         {
             "source": "BleepingComputer",
             "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
@@ -10,7 +52,7 @@
         },
         {
             "source": "ZDNet Security",
-            "title": "New Oura Ring? Enable these 7 settings for the best tracking results",
+            "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
             "link": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
             "summary": "Spot illness, beat jet lag, track nutrition – there’s way more to the Oura Ring than sleep-tracking.",
             "published_utc": "2026-12-30T15:00:13+00:00"
@@ -101,9 +143,9 @@
         },
         {
             "source": "ZDNet Security",
-            "title": "ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter",
+            "title": "ZDNET is judging the official Best of CES 2027 awards – here’s how to enter",
             "link": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
-            "summary": "ZDNET is joining CNET, PCMag, Mashable, and Lifehacker to recognize the most innovative tech at CES 2027. Nominations are now open.",
+            "summary": "ZDNET, CNET, PCMag, Mashable, and Lifehacker will exclusively judge the official Best of CES 2027 awards. Nominations are open.",
             "published_utc": "2026-12-29T21:01:49+00:00"
         },
         {
@@ -224,20 +266,6 @@
             "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
             "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being...",
             "published_utc": "2026-12-29T09:16:32+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-            "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-            "summary": "",
-            "published_utc": "2026-12-29T08:42:00+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Citrix discloses breach, urges customers to rotate credentials",
-            "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-            "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials...",
-            "published_utc": "2026-12-29T08:14:58+00:00"
         },
         {
             "source": "WIRED Security",
@@ -555,13 +583,6 @@
             "published_utc": "2026-12-22T09:15:00+00:00"
         },
         {
-            "source": "CSO Online",
-            "title": "Another ServiceNow sandbox escape raises questions about platform security",
-            "link": "https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html",
-            "summary": "",
-            "published_utc": "2026-12-22T02:04:53+00:00"
-        },
-        {
             "source": "KrebsOnSecurity",
             "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
             "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
@@ -770,27 +791,6 @@
             "link": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
             "summary": "Does the future of computing include keyboards?",
             "published_utc": "2026-12-17T18:00:14+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Your favorite Android launchers just lost Google Discover – possibly for good",
-            "link": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
-            "summary": "Lawnchair, Smart Launcher, Nova Launcher, and Hyperion Launcher all appear affected. Here’s how you can still access Discover on Android.",
-            "published_utc": "2026-12-17T17:52:06+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "The fastest way to delete Android apps you don’t need – and why you must",
-            "link": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
-            "summary": "There are two sure-fire ways to remove unwanted apps safely and quickly. I’ll walk you through each method.",
-            "published_utc": "2026-12-17T16:29:12+00:00"
-        },
-        {
-            "source": "ZDNet Security",
-            "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
-            "link": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
-            "summary": "This upgrade sets the stage for Meta’s VR Glasses launch next spring.",
-            "published_utc": "2026-12-17T16:00:14+00:00"
         },
         {
             "source": "InfosecurityMag",
