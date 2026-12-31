@@ -1,6 +1,55 @@
 {
-    "lastUpdatedUTC": "2026-12-31T10:17:36.231252+00:00",
+    "lastUpdatedUTC": "2026-12-31T18:27:37.686011+00:00",
     "articles": [
+        {
+            "source": "ZDNet Security",
+            "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+            "link": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+            "summary": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes w...",
+            "published_utc": "2026-12-31T18:05:08+00:00"
+        },
+        {
+            "source": "Schneier",
+            "title": "Dutch Court Bans Meta Smart Glasses",
+            "link": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+            "summary": "",
+            "published_utc": "2026-12-31T17:03:09+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+            "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+            "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its ...",
+            "published_utc": "2026-12-31T16:14:11+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+            "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+            "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+            "published_utc": "2026-12-31T15:49:47+00:00"
+        },
+        {
+            "source": "BleepingComputer",
+            "title": "Zoho confirms data breach after hackers compromise employee accounts",
+            "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+            "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+            "published_utc": "2026-12-31T14:45:30+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+            "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+            "summary": "",
+            "published_utc": "2026-12-31T10:47:21+00:00"
+        },
+        {
+            "source": "SecurityWeek",
+            "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+            "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+            "summary": "",
+            "published_utc": "2026-12-31T10:30:44+00:00"
+        },
         {
             "source": "SecurityWeek",
             "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
@@ -24,7 +73,7 @@
         },
         {
             "source": "BleepingComputer",
-            "title": "Vim flaw lets a crafted text file run commands when opened",
+            "title": "New Vim flaw allows Linux, macOS command execution when opening files",
             "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
             "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system com...",
             "published_utc": "2026-12-31T08:15:23+00:00"
@@ -226,46 +275,11 @@
             "published_utc": "2026-12-29T16:32:43+00:00"
         },
         {
-            "source": "BleepingComputer",
-            "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-            "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-            "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artifici...",
-            "published_utc": "2026-12-29T15:00:16+00:00"
-        },
-        {
             "source": "CSO Online",
             "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
             "link": "https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html",
             "summary": "",
             "published_utc": "2026-12-29T14:52:32+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Hidden Claude Code data collector used on less than 10% of users",
-            "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-            "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-            "published_utc": "2026-12-29T14:43:10+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "CISO Conversations: James Blake, CISO of CISOs",
-            "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-            "summary": "",
-            "published_utc": "2026-12-29T13:02:30+00:00"
-        },
-        {
-            "source": "SecurityWeek",
-            "title": "Red Hat Investigating Ansible Galaxy Hack",
-            "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-            "summary": "",
-            "published_utc": "2026-12-29T13:00:19+00:00"
-        },
-        {
-            "source": "BleepingComputer",
-            "title": "Red Hat takes Ansible Galaxy offline following security breach",
-            "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-            "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the week...",
-            "published_utc": "2026-12-29T12:28:42+00:00"
         },
         {
             "source": "Schneier",
@@ -758,13 +772,6 @@
             "published_utc": "2026-12-18T16:54:16+00:00"
         },
         {
-            "source": "ZDNet Security",
-            "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
-            "link": "https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop/",
-            "summary": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
-            "published_utc": "2026-12-18T16:33:50+00:00"
-        },
-        {
             "source": "InfosecurityMag",
             "title": "Critical Cisco Vulnerability Under Active Exploitation",
             "link": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/",
@@ -889,13 +896,6 @@
             "link": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
             "summary": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
             "published_utc": "2026-12-16T12:16:00+00:00"
-        },
-        {
-            "source": "Schneier",
-            "title": "Hacking the Law",
-            "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-            "summary": "",
-            "published_utc": "2026-12-16T12:02:57+00:00"
         },
         {
             "source": "InfosecurityMag",
